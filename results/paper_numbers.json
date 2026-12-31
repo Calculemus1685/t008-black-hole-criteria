@@ -1,0 +1,1970 @@
+{
+ "sample_main": {
+  "printed": "62",
+  "value": 62.0,
+  "source": "CNT[\"counts\"][\"milky_way\"][\"L_M\"][\"n\"]",
+  "ok": true
+ },
+ "sample_old": {
+  "printed": "39",
+  "value": 39.0,
+  "source": "CNT[\"counts\"][\"milky_way_without_new_gaia\"][\"L_M\"][\"n\"]",
+  "ok": true
+ },
+ "sample_new_gaia": {
+  "printed": "23",
+  "value": 23.0,
+  "source": "CNT[\"counts\"][\"new_gaia\"][\"L_M\"][\"n\"]",
+  "ok": true
+ },
+ "sample_other_galaxies": {
+  "printed": "6",
+  "value": 6.0,
+  "source": "CNT[\"counts\"][\"other_galaxies\"][\"L_M\"][\"n\"]",
+  "ok": true
+ },
+ "entries_all": {
+  "printed": "127",
+  "value": 127.0,
+  "source": "CNT[\"O2_milky_way\"][\"all_entries\"]",
+  "ok": true
+ },
+ "candidates": {
+  "printed": "65",
+  "value": 65.0,
+  "source": "CNT[\"candidates_without_mass_milky_way\"]",
+  "ok": true
+ },
+ "heavy_LM": {
+  "printed": "49",
+  "value": 49.0,
+  "source": "h(\"all\", \"L_M\")",
+  "ok": true
+ },
+ "heavy_LM_old": {
+  "printed": "26",
+  "value": 26.0,
+  "source": "h(\"old\", \"L_M\")",
+  "ok": true
+ },
+ "class1_LM": {
+  "printed": "42",
+  "value": 42.0,
+  "source": "n(\"all\", \"L_M\", 1)",
+  "ok": true
+ },
+ "class1_LM_old": {
+  "printed": "21",
+  "value": 21.0,
+  "source": "n(\"old\", \"L_M\", 1)",
+  "ok": true
+ },
+ "class1s": {
+  "printed": "19",
+  "value": 19.0,
+  "source": "det(\"all\", \"1s\")",
+  "ok": true
+ },
+ "class1a": {
+  "printed": "23",
+  "value": 23.0,
+  "source": "det(\"all\", \"1a\")",
+  "ok": true
+ },
+ "class2": {
+  "printed": "7",
+  "value": 7.0,
+  "source": "n(\"all\", \"L_M\", 2)",
+  "ok": true
+ },
+ "class2q": {
+  "printed": "5",
+  "value": 5.0,
+  "source": "det(\"all\", \"2q\")",
+  "ok": true
+ },
+ "class2i": {
+  "printed": "2",
+  "value": 2.0,
+  "source": "det(\"all\", \"2i\")",
+  "ok": true
+ },
+ "class3": {
+  "printed": "10",
+  "value": 10.0,
+  "source": "n(\"all\", \"L_M\", 3)",
+  "ok": true
+ },
+ "class3K": {
+  "printed": "6",
+  "value": 6.0,
+  "source": "det(\"all\", \"3K\")",
+  "ok": true
+ },
+ "class3x": {
+  "printed": "3",
+  "value": 3.0,
+  "source": "det(\"all\", \"3x\")",
+  "ok": true
+ },
+ "class3L": {
+  "printed": "1",
+  "value": 1.0,
+  "source": "det(\"all\", \"3L\")",
+  "ok": true
+ },
+ "class4": {
+  "printed": "2",
+  "value": 2.0,
+  "source": "n(\"all\", \"L_M\", 4)",
+  "ok": true
+ },
+ "class5": {
+  "printed": "1",
+  "value": 1.0,
+  "source": "n(\"all\", \"L_M\", 5)",
+  "ok": true
+ },
+ "gaia_class1": {
+  "printed": "21",
+  "value": 21.0,
+  "source": "n(\"gaia\", \"L_M\", 1)",
+  "ok": true
+ },
+ "gaia_class2": {
+  "printed": "2",
+  "value": 2.0,
+  "source": "n(\"gaia\", \"L_M\", 2)",
+  "ok": true
+ },
+ "ext_class2": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "n(\"ext\", \"L_M\", 2)",
+  "ok": true
+ },
+ "ext_class3": {
+  "printed": "2",
+  "value": 2.0,
+  "source": "n(\"ext\", \"L_M\", 3)",
+  "ok": true
+ },
+ "heavy_LT": {
+  "printed": "46",
+  "value": 46.0,
+  "source": "h(\"all\", \"L_T\")",
+  "ok": true
+ },
+ "heavy_LT_old": {
+  "printed": "23",
+  "value": 23.0,
+  "source": "h(\"old\", \"L_T\")",
+  "ok": true
+ },
+ "class1_LT": {
+  "printed": "35",
+  "value": 35.0,
+  "source": "n(\"all\", \"L_T\", 1)",
+  "ok": true
+ },
+ "class1_LT_old": {
+  "printed": "14",
+  "value": 14.0,
+  "source": "n(\"old\", \"L_T\", 1)",
+  "ok": true
+ },
+ "heavy_2.2": {
+  "printed": "49",
+  "value": 49.0,
+  "source": "h(\"all\", \"L_T_2.2\")",
+  "ok": true
+ },
+ "heavy_2.9": {
+  "printed": "46",
+  "value": 46.0,
+  "source": "h(\"all\", \"L_T_2.9\")",
+  "ok": true
+ },
+ "heavy_3.2": {
+  "printed": "44",
+  "value": 44.0,
+  "source": "h(\"all\", \"L_T_3.2\")",
+  "ok": true
+ },
+ "heavy_4.0": {
+  "printed": "43",
+  "value": 43.0,
+  "source": "h(\"all\", \"L_T_4.0\")",
+  "ok": true
+ },
+ "heavy_LN1": {
+  "printed": "37",
+  "value": 37.0,
+  "source": "h(\"all\", \"L_N1\")",
+  "ok": true
+ },
+ "heavy_LN1_old": {
+  "printed": "18",
+  "value": 18.0,
+  "source": "h(\"old\", \"L_N1\")",
+  "ok": true
+ },
+ "class1_LN1": {
+  "printed": "17",
+  "value": 17.0,
+  "source": "n(\"all\", \"L_N1\", 1)",
+  "ok": true
+ },
+ "class1_LN1_old": {
+  "printed": "8",
+  "value": 8.0,
+  "source": "n(\"old\", \"L_N1\", 1)",
+  "ok": true
+ },
+ "heavy_LN2_1": {
+  "printed": "0",
+  "value": 0.0,
+  "source": "h(\"all\", \"L_N2_1nuc\")",
+  "ok": true
+ },
+ "heavy_LN2_2": {
+  "printed": "0",
+  "value": 0.0,
+  "source": "h(\"all\", \"L_N2_2nuc\")",
+  "ok": true
+ },
+ "heavy_share": {
+  "printed": "0.79",
+  "value": 0.7903225806451613,
+  "source": "VER[\"S2\"][\"all\"][\"share\"]",
+  "ok": true
+ },
+ "heavy_share_old": {
+  "printed": "0.667",
+  "value": 0.6666666666666666,
+  "source": "VER[\"S2\"][\"without_new_gaia\"][\"share\"]",
+  "ok": true
+ },
+ "no_secure_mass": {
+  "printed": "78",
+  "value": 78.0,
+  "source": "VER[\"O2\"][\"all_entries\"][\"classes_3_to_5_all\"]",
+  "ok": true
+ },
+ "no_secure_mass_share": {
+  "printed": "0.61",
+  "value": 0.6141732283464567,
+  "source": "VER[\"O2\"][\"all_entries\"][\"share_all\"]",
+  "ok": true
+ },
+ "no_secure_mass_share_old": {
+  "printed": "0.75",
+  "value": 0.75,
+  "source": "VER[\"O2\"][\"all_entries_without_new_gaia\"][\"share_all\"]",
+  "ok": true
+ },
+ "no_secure_mass_main": {
+  "printed": "13",
+  "value": 13.0,
+  "source": "VER[\"O2\"][\"all_entries\"][\"classes_3_to_5_main\"]",
+  "ok": true
+ },
+ "values_checked": {
+  "printed": "430",
+  "value": 430.0,
+  "source": "len(VC)",
+  "ok": true
+ },
+ "LM": {
+  "printed": "2.53",
+  "value": 2.5309500000000003,
+  "source": "CNT[\"limits\"][\"L_M\"]",
+  "ok": true
+ },
+ "LM_0740": {
+  "printed": "2.20",
+  "value": 2.19515,
+  "source": "CNT[\"limits\"][\"L_M_0740\"]",
+  "ok": true
+ },
+ "LN1": {
+  "printed": "5.73",
+  "value": 5.725537712483796,
+  "source": "LIM[\"chandrasekhar_free_neutrons_newton\"]",
+  "ok": true
+ },
+ "LN2_1": {
+  "printed": "57.2",
+  "value": 57.194587280140894,
+  "source": "NE(2.7e14)",
+  "ok": true
+ },
+ "LN2_2": {
+  "printed": "40.7",
+  "value": 40.68603270130549,
+  "source": "NE(5.4e14)",
+  "ok": true
+ },
+ "LN2_4.6": {
+  "printed": "44.0",
+  "value": 44.01213312346546,
+  "source": "NE(4.6e14)",
+  "ok": true
+ },
+ "GR_free": {
+  "printed": "0.71",
+  "value": 0.7098588863517064,
+  "source": "st(matter=\"free\", gravity=\"general relativity\")[\"M_max\"]",
+  "ok": true
+ },
+ "GR_4.6": {
+  "printed": "3.17",
+  "value": 3.1738001299843175,
+  "source": "GR(4.6e14)",
+  "ok": true
+ },
+ "GR_2.7": {
+  "printed": "4.12",
+  "value": 4.121462930901946,
+  "source": "GR(2.7e14)",
+  "ok": true
+ },
+ "GR_5.4": {
+  "printed": "2.93",
+  "value": 2.934878322612833,
+  "source": "GR(5.4e14)",
+  "ok": true
+ },
+ "N_free_energy": {
+  "printed": "1.65",
+  "value": 1.6484326211587597,
+  "source": "st(matter=\"free\", gravity=\"Newton\", density_used=\"energy\")[\"M_max\"]",
+  "ok": true
+ },
+ "LN2_compactness": {
+  "printed": "4.8",
+  "value": 4.800780378927994,
+  "source": "st(matter=\"matched\", gravity=\"Newton\", rho0_g_cm3=2.7e14)[\"2GM_over_Rc2\"]",
+  "ok": true
+ },
+ "N3_2.7": {
+  "printed": "8.7",
+  "value": 8.739389194531629,
+  "source": "VN(2.7e14)[\"M_at_2GM_over_Rc2_1.0\"]",
+  "ok": true
+ },
+ "N3_5.4": {
+  "printed": "6.5",
+  "value": 6.535567877197558,
+  "source": "VN(5.4e14)[\"M_at_2GM_over_Rc2_1.0\"]",
+  "ok": true
+ },
+ "N3_free": {
+  "printed": "2.8",
+  "value": 2.8430218600766253,
+  "source": "VN(None)[\"M_at_2GM_over_Rc2_1.0\"]",
+  "ok": true
+ },
+ "N3_2.7_heavy": {
+  "printed": "11",
+  "value": 11.0,
+  "source": "v(\"limit Newton, light can still leave the surface, stiffest matter from 2.7e+14\")",
+  "ok": true
+ },
+ "N3_2.7_heavy_old": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "v(\"limit Newton, light can still leave the surface, stiffest matter from 2.7e+14\", \"old\")",
+  "ok": true
+ },
+ "N3_5.4_heavy": {
+  "printed": "26",
+  "value": 26.0,
+  "source": "v(\"limit Newton, light can still leave the surface, stiffest matter from 5.4e+14\")",
+  "ok": true
+ },
+ "N3_5.4_heavy_old": {
+  "printed": "12",
+  "value": 12.0,
+  "source": "v(\"limit Newton, light can still leave the surface, stiffest matter from 5.4e+14\", \"old\")",
+  "ok": true
+ },
+ "N3_free_heavy": {
+  "printed": "46",
+  "value": 46.0,
+  "source": "v(\"limit Newton, light can still leave the surface, free\")",
+  "ok": true
+ },
+ "f_compared": {
+  "printed": "29",
+  "value": 29.0,
+  "source": "sum(r[\"agrees\"] in (\"yes\", \"NO\") for r in MF)",
+  "ok": true
+ },
+ "f_agree": {
+  "printed": "28",
+  "value": 28.0,
+  "source": "sum(r[\"agrees\"] == \"yes\" for r in MF)",
+  "ok": true
+ },
+ "f_recomputed": {
+  "printed": "64",
+  "value": 64.0,
+  "source": "len(MF)",
+  "ok": true
+ },
+ "mass_compared": {
+  "printed": "61",
+  "value": 61.0,
+  "source": "len(MC)",
+  "ok": true
+ },
+ "mass_agree": {
+  "printed": "59",
+  "value": 59.0,
+  "source": "sum(r[\"ranges_overlap\"] == \"yes\" for r in MC)",
+  "ok": true
+ },
+ "f_HD130298": {
+  "printed": "0.394",
+  "value": 0.3944,
+  "source": "f(\"HD 130298\")",
+  "ok": true
+ },
+ "f_A0620": {
+  "printed": "2.76",
+  "value": 2.7625,
+  "source": "f(\"A0620-00\")",
+  "ok": true
+ },
+ "M_A0620": {
+  "printed": "6.61",
+  "value": 6.61,
+  "source": "mc(\"A0620-00\")",
+  "ok": true
+ },
+ "f_GaiaBH1": {
+  "printed": "3.94",
+  "value": 3.9358,
+  "source": "f(\"Gaia BH1\")",
+  "ok": true
+ },
+ "f_GX339": {
+  "printed": "1.91",
+  "value": 1.9136,
+  "source": "f(\"GX 339-4\")",
+  "ok": true
+ },
+ "f_XTEJ1118": {
+  "printed": "6.30",
+  "value": 6.3021,
+  "source": "f(\"XTE J1118+480\")",
+  "ok": true
+ },
+ "f_GaiaBH3": {
+  "printed": "31.2",
+  "value": 31.218,
+  "source": "f(\"Gaia BH3\", \"fa\")",
+  "ok": true
+ },
+ "f_XTEJ1650": {
+  "printed": "2.73",
+  "value": 2.7327,
+  "source": "f(\"XTE J1650-500\")",
+  "ok": true
+ },
+ "f_J1727": {
+  "printed": "2.77",
+  "value": 2.7666,
+  "source": "f(\"Swift J1727.8-1613\")",
+  "ok": true
+ },
+ "p_GX339": {
+  "printed": "0.990",
+  "value": 0.99,
+  "source": "pr(\"GX 339-4\", \"2i\")",
+  "ok": true
+ },
+ "B2_meets": {
+  "printed": "10",
+  "value": 10.0,
+  "source": "QUI[\"n_meets\"]",
+  "ok": true
+ },
+ "B2_heavy": {
+  "printed": "8",
+  "value": 8.0,
+  "source": "QUI[\"n_meets_heavier_than_L_M\"]",
+  "ok": true
+ },
+ "B2_x1.5": {
+  "printed": "9",
+  "value": 9.0,
+  "source": "QUI[\"n_meets_x1.5\"]",
+  "ok": true
+ },
+ "any_horizon": {
+  "printed": "15",
+  "value": 15.0,
+  "source": "VER[\"objects_with_horizon_evidence\"][\"any\"]",
+  "ok": true
+ },
+ "any_horizon_heavy": {
+  "printed": "12",
+  "value": 12.0,
+  "source": "VER[\"objects_with_horizon_evidence\"][\"any_and_class_1_or_2\"]",
+  "ok": true
+ },
+ "none_horizon_heavy": {
+  "printed": "37",
+  "value": 37.0,
+  "source": "VER[\"objects_with_horizon_evidence\"][\"class_1_or_2_with_none\"]",
+  "ok": true
+ },
+ "two_or_more": {
+  "printed": "6",
+  "value": 6.0,
+  "source": "len(VER[\"objects_with_horizon_evidence\"][\"two_or_more\"])",
+  "ok": true
+ },
+ "var_n": {
+  "printed": "34",
+  "value": 34.0,
+  "source": "VM[\"summary\"][\"n_without_limits\"]",
+  "ok": true
+ },
+ "var_S2_met": {
+  "printed": "16",
+  "value": 16.0,
+  "source": "VM[\"summary\"][\"S2\"][\"met\"]",
+  "ok": true
+ },
+ "var_S2_undecided": {
+  "printed": "17",
+  "value": 17.0,
+  "source": "VM[\"summary\"][\"S2\"][\"undecided\"]",
+  "ok": true
+ },
+ "var_S2_not": {
+  "printed": "1",
+  "value": 1.0,
+  "source": "VM[\"summary\"][\"S2\"][\"not met\"]",
+  "ok": true
+ },
+ "var_O2_met": {
+  "printed": "34",
+  "value": 34.0,
+  "source": "VM[\"summary\"][\"O2\"][\"met\"]",
+  "ok": true
+ },
+ "var_heavy_lo": {
+  "printed": "42",
+  "value": 42.0,
+  "source": "VM[\"summary\"][\"heavy_all_range\"][0]",
+  "ok": true
+ },
+ "var_heavy_hi": {
+  "printed": "59",
+  "value": 59.0,
+  "source": "VM[\"summary\"][\"heavy_all_range\"][1]",
+  "ok": true
+ },
+ "var_old_lo": {
+  "printed": "21",
+  "value": 21.0,
+  "source": "VM[\"summary\"][\"heavy_old_range\"][0]",
+  "ok": true
+ },
+ "var_old_hi": {
+  "printed": "36",
+  "value": 36.0,
+  "source": "VM[\"summary\"][\"heavy_old_range\"][1]",
+  "ok": true
+ },
+ "var_62_two_thirds": {
+  "printed": "27",
+  "value": 27.0,
+  "source": "VV[\"S2_all_objects_two_thirds_in\"]",
+  "ok": true
+ },
+ "var_62_of": {
+  "printed": "27",
+  "value": 27.0,
+  "source": "VV[\"S2_all_objects_of\"]",
+  "ok": true
+ },
+ "var_39_two_thirds": {
+  "printed": "11",
+  "value": 11.0,
+  "source": "VV[\"S2_old_two_thirds_in\"]",
+  "ok": true
+ },
+ "var_99": {
+  "printed": "46",
+  "value": 46.0,
+  "source": "v(\"share of draws 0.99\")",
+  "ok": true
+ },
+ "var_99_old": {
+  "printed": "24",
+  "value": 24.0,
+  "source": "v(\"share of draws 0.99\", \"old\")",
+  "ok": true
+ },
+ "var_90": {
+  "printed": "49",
+  "value": 49.0,
+  "source": "v(\"share of draws 0.9\")",
+  "ok": true
+ },
+ "var_iso": {
+  "printed": "48",
+  "value": 48.0,
+  "source": "v(\"isotropic\")",
+  "ok": true
+ },
+ "var_iso_old": {
+  "printed": "25",
+  "value": 25.0,
+  "source": "v(\"isotropic\", \"old\")",
+  "ok": true
+ },
+ "var_noinc": {
+  "printed": "47",
+  "value": 47.0,
+  "source": "v(\"no measured inclination\")",
+  "ok": true
+ },
+ "var_noinc_old": {
+  "printed": "24",
+  "value": 24.0,
+  "source": "v(\"no measured inclination\", \"old\")",
+  "ok": true
+ },
+ "var_xinc": {
+  "printed": "48",
+  "value": 48.0,
+  "source": "v(\"inclinations from X-ray\")",
+  "ok": true
+ },
+ "var_xinc_old": {
+  "printed": "25",
+  "value": 25.0,
+  "source": "v(\"inclinations from X-ray\", \"old\")",
+  "ok": true
+ },
+ "var_inc10": {
+  "printed": "47",
+  "value": 47.0,
+  "source": "v(\"all inclinations +10\")",
+  "ok": true
+ },
+ "var_K95": {
+  "printed": "47",
+  "value": 47.0,
+  "source": "v(\"all velocities x 0.95\")",
+  "ok": true
+ },
+ "var_K90": {
+  "printed": "45",
+  "value": 45.0,
+  "source": "v(\"all velocities x 0.9\")",
+  "ok": true
+ },
+ "var_K90_old": {
+  "printed": "22",
+  "value": 22.0,
+  "source": "v(\"all velocities x 0.9\", \"old\")",
+  "ok": true
+ },
+ "var_Kalt": {
+  "printed": "48",
+  "value": 48.0,
+  "source": "v(\"smaller published velocity\")",
+  "ok": true
+ },
+ "var_err2": {
+  "printed": "45",
+  "value": 45.0,
+  "source": "v(\"all errors doubled\")",
+  "ok": true
+ },
+ "var_together": {
+  "printed": "46",
+  "value": 46.0,
+  "source": "v(\"unfavourable together\")",
+  "ok": true
+ },
+ "var_together_old": {
+  "printed": "23",
+  "value": 23.0,
+  "source": "v(\"unfavourable together\", \"old\")",
+  "ok": true
+ },
+ "var_together3": {
+  "printed": "44",
+  "value": 44.0,
+  "source": "v(\"the same with limit 3.0\")",
+  "ok": true
+ },
+ "var_together3_old": {
+  "printed": "21",
+  "value": 21.0,
+  "source": "v(\"the same with limit 3.0\", \"old\")",
+  "ok": true
+ },
+ "var_3K": {
+  "printed": "55",
+  "value": 55.0,
+  "source": "v(\"velocities from line widths accepted\")",
+  "ok": true
+ },
+ "var_class3": {
+  "printed": "59",
+  "value": 59.0,
+  "source": "v(\"all of class 3 accepted\")",
+  "ok": true
+ },
+ "var_xray_only": {
+  "printed": "19",
+  "value": 19.0,
+  "source": "v(\"only X-ray sources\")",
+  "ok": true
+ },
+ "var_xray_only_n": {
+  "printed": "31",
+  "value": 31.0,
+  "source": "v(\"only X-ray sources\", \"all\", \"n\")",
+  "ok": true
+ },
+ "var_blackcat": {
+  "printed": "18",
+  "value": 18.0,
+  "source": "v(\"only objects BlackCAT\")",
+  "ok": true
+ },
+ "var_blackcat_n": {
+  "printed": "20",
+  "value": 20.0,
+  "source": "v(\"only objects BlackCAT\", \"all\", \"n\")",
+  "ok": true
+ },
+ "pair_limit": {
+  "printed": "5.06",
+  "value": 5.0619000000000005,
+  "source": "2 * CNT[\"limits\"][\"L_M\"]",
+  "ok": true
+ },
+ "pair_all": {
+  "printed": "40",
+  "value": 40.0,
+  "source": "v(\"limit two of the heaviest neutron stars = 5.06\")",
+  "ok": true
+ },
+ "pair_detached": {
+  "printed": "45",
+  "value": 45.0,
+  "source": "v(\"limit two of the heaviest neutron stars = 5.06, only\")",
+  "ok": true
+ },
+ "limit_two_thirds_39": {
+  "printed": "2.63",
+  "value": 2.628140637411186,
+  "source": "VM[\"limit\"][\"largest_limit_with_two_thirds_of_39\"]",
+  "ok": true
+ },
+ "limit_two_thirds_62": {
+  "printed": "4.4",
+  "value": 4.405897718339278,
+  "source": "VM[\"limit\"][\"largest_limit_with_two_thirds_of_62\"]",
+  "ok": true
+ },
+ "limit_half_39": {
+  "printed": "4.8",
+  "value": 4.802710110222497,
+  "source": "VM[\"limit\"][\"largest_limit_with_half_of_39\"]",
+  "ok": true
+ },
+ "limit_half_62": {
+  "printed": "6.1",
+  "value": 6.109017078686208,
+  "source": "VM[\"limit\"][\"largest_limit_with_half_of_62\"]",
+  "ok": true
+ },
+ "GX339_78_mass": {
+  "printed": "2.85",
+  "value": 2.845868161244634,
+  "source": "VM[\"GX_339-4_share_and_median_mass_by_inclination\"][\"78\"][1]",
+  "ok": true
+ },
+ "GX339_78_share": {
+  "printed": "0.89",
+  "value": 0.888725,
+  "source": "VM[\"GX_339-4_share_and_median_mass_by_inclination\"][\"78\"][0]",
+  "ok": true
+ },
+ "GX339_74_share": {
+  "printed": "0.96",
+  "value": 0.959975,
+  "source": "VM[\"GX_339-4_share_and_median_mass_by_inclination\"][\"74\"][0]",
+  "ok": true
+ },
+ "GX339_37_mass": {
+  "printed": "12.2",
+  "value": 12.219090582478943,
+  "source": "VM[\"GX_339-4_share_and_median_mass_by_inclination\"][\"37\"][1]",
+  "ok": true
+ },
+ "O2_noC_entries": {
+  "printed": "101",
+  "value": 101.0,
+  "source": "VM[\"O2_other_lists\"][\"without WATCHDOG class C\"][\"entries\"]",
+  "ok": true
+ },
+ "O2_noC": {
+  "printed": "52",
+  "value": 52.0,
+  "source": "VM[\"O2_other_lists\"][\"without WATCHDOG class C\"][\"without_secure_mass\"]",
+  "ok": true
+ },
+ "O2_noC_share": {
+  "printed": "0.51",
+  "value": 0.5148514851485149,
+  "source": "VM[\"O2_other_lists\"][\"without WATCHDOG class C\"][\"share\"]",
+  "ok": true
+ },
+ "O2_noC_class3": {
+  "printed": "0.42",
+  "value": 0.4158415841584158,
+  "source": "VM[\"O2_other_lists\"][\"without WATCHDOG class C and all of class 3 accepted\"][\"share\"]",
+  "ok": true
+ },
+ "burst_A": {
+  "printed": "123",
+  "value": 122.85999999999999,
+  "source": "BUR[\"candidates\"][\"expected_A\"]",
+  "ok": true
+ },
+ "burst_B": {
+  "printed": "113",
+  "value": 113.28,
+  "source": "BUR[\"candidates\"][\"expected_B\"]",
+  "ok": true
+ },
+ "burst_meet_A": {
+  "printed": "8",
+  "value": 8.0,
+  "source": "BUR[\"candidates\"][\"meet_A\"]",
+  "ok": true
+ },
+ "burst_meet_B": {
+  "printed": "8",
+  "value": 8.0,
+  "source": "BUR[\"candidates\"][\"meet_B\"]",
+  "ok": true
+ },
+ "burst_ns_seen": {
+  "printed": "606",
+  "value": 606.0,
+  "source": "BUR[\"test_neutron_stars\"][\"seen\"]",
+  "ok": true
+ },
+ "burst_ns_A": {
+  "printed": "484",
+  "value": 483.56000000000006,
+  "source": "BUR[\"test_neutron_stars\"][\"expected_A\"]",
+  "ok": true
+ },
+ "burst_ns_B": {
+  "printed": "228",
+  "value": 227.91000000000003,
+  "source": "BUR[\"test_neutron_stars\"][\"expected_B\"]",
+  "ok": true
+ },
+ "burst_scatter": {
+  "printed": "6.6",
+  "value": 6.642833350260892,
+  "source": "10 ** BUR[\"test_neutron_stars\"][\"log10_seen_over_A_sd\"]",
+  "ok": true
+ },
+ "burst_0614_A": {
+  "printed": "122",
+  "value": 122.28,
+  "source": "b(\"4U 0614+09\", \"expected_A\")",
+  "ok": true
+ },
+ "burst_0614_B": {
+  "printed": "34",
+  "value": 34.39,
+  "source": "b(\"4U 0614+09\", \"expected_B\")",
+  "ok": true
+ },
+ "tournear_expected": {
+  "printed": "103",
+  "value": 102.975935828877,
+  "source": "BUR[\"published\"][\"tournear_expected_all\"]",
+  "ok": true
+ },
+ "burst_A_heavy": {
+  "printed": "18.9",
+  "value": 18.89705293638417,
+  "source": "sb(\"A, rate x 1.4/M\")[\"sum\"]",
+  "ok": true
+ },
+ "burst_B_heavy": {
+  "printed": "16.6",
+  "value": 16.61857787767207,
+  "source": "sb(\"B, rate x 1.4/M\")[\"sum\"]",
+  "ok": true
+ },
+ "burst_A_heavy_n": {
+  "printed": "2",
+  "value": 2.0,
+  "source": "sb(\"A, rate x 1.4/M\")[\"n_at_least_3\"]",
+  "ok": true
+ },
+ "burst_B_heavy_n": {
+  "printed": "1",
+  "value": 1.0,
+  "source": "sb(\"B, rate x 1.4/M\")[\"n_at_least_3\"]",
+  "ok": true
+ },
+ "burst_A_tenth": {
+  "printed": "12.3",
+  "value": 12.286197197469875,
+  "source": "sb(\"A, rate divided by ten\")[\"sum\"]",
+  "ok": true
+ },
+ "burst_B_tenth": {
+  "printed": "11.3",
+  "value": 11.327192233349365,
+  "source": "sb(\"B, rate divided by ten\")[\"sum\"]",
+  "ok": true
+ },
+ "burst_A_half": {
+  "printed": "61",
+  "value": 61.43098598734938,
+  "source": "sb(\"A, rate halved\")[\"sum\"]",
+  "ok": true
+ },
+ "burst_B_half": {
+  "printed": "57",
+  "value": 56.635961166746824,
+  "source": "sb(\"B, rate halved\")[\"sum\"]",
+  "ok": true
+ },
+ "burst_A_half_n": {
+  "printed": "6",
+  "value": 6.0,
+  "source": "sb(\"A, rate halved\")[\"n_at_least_3\"]",
+  "ok": true
+ },
+ "burst_B_half_n": {
+  "printed": "5",
+  "value": 5.0,
+  "source": "sb(\"B, rate halved\")[\"n_at_least_3\"]",
+  "ok": true
+ },
+ "burst_th_98": {
+  "printed": "108",
+  "value": 108.48956545822257,
+  "source": "th(\"9/8\")[\"sum\"]",
+  "ok": true
+ },
+ "burst_th_2": {
+  "printed": "95",
+  "value": 94.88667437980672,
+  "source": "th(\"2\")[\"sum\"]",
+  "ok": true
+ },
+ "burst_th_3": {
+  "printed": "33",
+  "value": 33.120142322693724,
+  "source": "th(\"3\")[\"sum\"]",
+  "ok": true
+ },
+ "burst_th_98_n": {
+  "printed": "6",
+  "value": 6.0,
+  "source": "th(\"9/8\")[\"n_at_least_3\"]",
+  "ok": true
+ },
+ "burst_th_2_n": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "th(\"2\")[\"n_at_least_3\"]",
+  "ok": true
+ },
+ "burst_th_3_n": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "th(\"3\")[\"n_at_least_3\"]",
+  "ok": true
+ },
+ "burst_th_3_dim": {
+  "printed": "7.9",
+  "value": 7.8532706634197496,
+  "source": "th(\"3\", \"lowest\", \"0.5\")[\"sum\"]",
+  "ok": true
+ },
+ "burst_th_3_dim_n": {
+  "printed": "1",
+  "value": 1.0,
+  "source": "th(\"3\", \"lowest\", \"0.5\")[\"n_at_least_3\"]",
+  "ok": true
+ },
+ "burst_allowed_A": {
+  "printed": "0.024",
+  "value": 0.02441764487239222,
+  "source": "sm(\"A\")[\"largest_allowed_fraction_95\"]",
+  "ok": true
+ },
+ "burst_allowed_B": {
+  "printed": "0.026",
+  "value": 0.02648493941126417,
+  "source": "sm(\"B\")[\"largest_allowed_fraction_95\"]",
+  "ok": true
+ },
+ "burst_scatter_chance_A": {
+  "printed": "2e-8",
+  "value": 1.956467066304299e-08,
+  "source": "sm(\"A\")[\"chance_of_none_with_scatter_and_silent_ones\"]",
+  "ok": true
+ },
+ "burst_scatter_chance_Bheavy": {
+  "printed": "3e-4",
+  "value": 0.00028050646370221804,
+  "source": "sm(\"B, rate x 1.4/M\")[\"chance_of_none_with_scatter_and_silent_ones\"]",
+  "ok": true
+ },
+ "burst_scatter_chance_th3": {
+  "printed": "5e-4",
+  "value": 0.00045725936627599966,
+  "source": "sm(\"calculated for a surface at 3\")[\"chance_of_none_with_scatter_and_silent_ones\"]",
+  "ok": true
+ },
+ "burst_B_without_two": {
+  "printed": "51",
+  "value": 50.98192233349364,
+  "source": "sm(\"B\")[\"without_Cyg_X-1_and_GRS_1915+105\"]",
+  "ok": true
+ },
+ "burst_th3_without_two": {
+  "printed": "13.5",
+  "value": 13.520142322693722,
+  "source": "sm(\"calculated for a surface at 3\")[\"without_Cyg_X-1_and_GRS_1915+105\"]",
+  "ok": true
+ },
+ "burst_always_n": {
+  "printed": "1",
+  "value": 1.0,
+  "source": "len(VV[\"B1_always\"])",
+  "ok": true
+ },
+ "burst_heavybody_n": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "len(VV[\"B1_heavy_body\"])",
+  "ok": true
+ },
+ "read_3_fig": {
+  "printed": "14.3",
+  "value": 14.310606817024738,
+  "source": "VB[\"check_of_reading\"][\"BHB, R/R_S 3\"][\"expected_from_figure\"][0]",
+  "ok": true
+ },
+ "read_3_print": {
+  "printed": "16.1",
+  "value": 16.11809565095832,
+  "source": "VB[\"check_of_reading\"][\"BHB, R/R_S 3\"][\"expected_from_printed_chance\"][0]",
+  "ok": true
+ },
+ "read_98_fig": {
+  "printed": "33.5",
+  "value": 33.4584628204088,
+  "source": "VB[\"check_of_reading\"][\"BHB, R/R_S 9/8\"][\"expected_from_figure\"][0]",
+  "ok": true
+ },
+ "read_98_print": {
+  "printed": "35.5",
+  "value": 35.45506712678484,
+  "source": "VB[\"check_of_reading\"][\"BHB, R/R_S 9/8\"][\"expected_from_printed_chance\"][0]",
+  "ok": true
+ },
+ "q_1118": {
+  "printed": "1.45",
+  "value": 1.45,
+  "source": "q(\"XTE J1118+480\")",
+  "ok": true
+ },
+ "q_1859": {
+  "printed": "0.45",
+  "value": 0.45,
+  "source": "q(\"XTE J1859+226\")",
+  "ok": true
+ },
+ "q14_fainter": {
+  "printed": "11",
+  "value": 11.0,
+  "source": "jq(\"2014; periods within a factor 2.0; without\")[\"fainter\"]",
+  "ok": true
+ },
+ "q14_heavy": {
+  "printed": "8",
+  "value": 8.0,
+  "source": "jq(\"2014; periods within a factor 2.0; without\")[\"fainter_class_1_2\"]",
+  "ok": true
+ },
+ "q_both": {
+  "printed": "13",
+  "value": 13.0,
+  "source": "jq(\"both, every neutron star, brighter value, largest distance; periods within a factor 2.0; without\")[\"fainter\"]",
+  "ok": true
+ },
+ "q_both_heavy": {
+  "printed": "9",
+  "value": 9.0,
+  "source": "jq(\"both, every neutron star, brighter value, largest distance; periods within a factor 2.0; without\")[\"fainter_class_1_2\"]",
+  "ok": true
+ },
+ "q_both_gap": {
+  "printed": "0.12",
+  "value": 0.12,
+  "source": "jq(\"both, every neutron star, brighter value, largest distance; periods within a factor 2.0; without\")[\"smallest_gap_dex\"]",
+  "ok": true
+ },
+ "q_both_x3lim": {
+  "printed": "11",
+  "value": 11.0,
+  "source": "jq(\"both, every neutron star, brighter value, largest distance; periods within a factor 3.0; with \")[\"fainter\"]",
+  "ok": true
+ },
+ "q_both_x3lim_n": {
+  "printed": "13",
+  "value": 13.0,
+  "source": "jq(\"both, every neutron star, brighter value, largest distance; periods within a factor 3.0; with \")[\"compared\"]",
+  "ok": true
+ },
+ "q_median_gap": {
+  "printed": "1.85",
+  "value": 1.8499999999999979,
+  "source": "VQ[\"without_periods\"][\"rank_test_2_to_20_h\"][\"median_gap_dex\"]",
+  "ok": true
+ },
+ "q_rank_p": {
+  "printed": "6e-6",
+  "value": 5.9537985234579665e-06,
+  "source": "VQ[\"without_periods\"][\"rank_test_2_to_20_h\"][\"p_one_sided\"]",
+  "ok": true
+ },
+ "q_rank_bh": {
+  "printed": "11",
+  "value": 11.0,
+  "source": "VQ[\"without_periods\"][\"rank_test_2_to_20_h\"][\"candidates\"]",
+  "ok": true
+ },
+ "q_rank_ns": {
+  "printed": "9",
+  "value": 9.0,
+  "source": "VQ[\"without_periods\"][\"rank_test_2_to_20_h\"][\"neutron_stars\"]",
+  "ok": true
+ },
+ "q_noperiod": {
+  "printed": "10",
+  "value": 10.0,
+  "source": "len(VQ[\"without_periods\"][\"fainter_than_every_measured_neutron_star\"])",
+  "ok": true
+ },
+ "q_noperiod_limits": {
+  "printed": "0",
+  "value": 0.0,
+  "source": "len(VQ[\"without_periods\"][\"fainter_than_every_neutron_star_with_limits\"])",
+  "ok": true
+ },
+ "q_tenfold": {
+  "printed": "7",
+  "value": 7.0,
+  "source": "VQ[\"without_periods\"][\"ten_times_brighter_still_fainter\"]",
+  "ok": true
+ },
+ "horizon_both": {
+  "printed": "18",
+  "value": 18.0,
+  "source": "VV[\"horizon_evidence\"][\"everything, faintness from both compilations\"][\"objects\"]",
+  "ok": true
+ },
+ "horizon_both_heavy": {
+  "printed": "13",
+  "value": 13.0,
+  "source": "VV[\"horizon_evidence\"][\"everything, faintness from both compilations\"][\"class_1_or_2\"]",
+  "ok": true
+ },
+ "horizon_strict": {
+  "printed": "14",
+  "value": 14.0,
+  "source": "VV[\"horizon_evidence\"][\"bursts only where every rate gives 3 or more\"][\"objects\"]",
+  "ok": true
+ },
+ "horizon_none_both": {
+  "printed": "36",
+  "value": 36.0,
+  "source": "VV[\"heavy_without_any_horizon_evidence\"]",
+  "ok": true
+ },
+ "size_xray_min": {
+  "printed": "9.2e4",
+  "value": 92300.0,
+  "source": "SIZ[\"xray_closest_approach_rg\"][\"min\"]",
+  "ok": true
+ },
+ "size_xray_n": {
+  "printed": "30",
+  "value": 30.0,
+  "source": "SIZ[\"xray_closest_approach_rg\"][\"n\"]",
+  "ok": true
+ },
+ "size_xray_max": {
+  "printed": "4.1e6",
+  "value": 4070000.0,
+  "source": "SIZ[\"xray_closest_approach_rg\"][\"max\"]",
+  "ok": true
+ },
+ "size_xray_Rsun_min": {
+  "printed": "1.6",
+  "value": 1.62,
+  "source": "SIZ[\"xray_closest_approach_Rsun\"][\"min\"]",
+  "ok": true
+ },
+ "size_xray_Rsun_max": {
+  "printed": "101",
+  "value": 101.0,
+  "source": "SIZ[\"xray_closest_approach_Rsun\"][\"max\"]",
+  "ok": true
+ },
+ "size_lobe_min": {
+  "printed": "6.05e4",
+  "value": 60500.0,
+  "source": "SIZ[\"xray_roche_lobe_rg\"][\"min\"]",
+  "ok": true
+ },
+ "size_det_min": {
+  "printed": "7.9e5",
+  "value": 790000.0,
+  "source": "SIZ[\"no_light_closest_approach_rg\"][\"min\"]",
+  "ok": true
+ },
+ "size_det_n": {
+  "printed": "31",
+  "value": 31.0,
+  "source": "SIZ[\"no_light_closest_approach_rg\"][\"n\"]",
+  "ok": true
+ },
+ "osc_1655": {
+  "printed": "4.8",
+  "value": 4.78,
+  "source": "osc(\"GRO J1655-40\")[2]",
+  "ok": true
+ },
+ "osc_1550": {
+  "printed": "5.5",
+  "value": 5.48,
+  "source": "osc(\"XTE J1550-564\")[2]",
+  "ok": true
+ },
+ "osc_1915": {
+  "printed": "6.45",
+  "value": 6.45,
+  "source": "osc(\"GRS 1915+105\")[2]",
+  "ok": true
+ },
+ "osc_1743": {
+  "printed": "5.2",
+  "value": 5.23,
+  "source": "osc(\"H 1743-322\")[2]",
+  "ok": true
+ },
+ "d98o_n": {
+  "printed": "10",
+  "value": 10.0,
+  "source": "dl(\"1998 orbit\")[\"n\"]",
+  "ok": true
+ },
+ "d98o_ok": {
+  "printed": "9",
+  "value": 9.0,
+  "source": "dl(\"1998 orbit\")[\"states\"][\"mass, class 1 or 2\"]",
+  "ok": true
+ },
+ "d98x_n": {
+  "printed": "18",
+  "value": 18.0,
+  "source": "dl(\"1998 X-ray\")[\"n\"]",
+  "ok": true
+ },
+ "d98x_ok": {
+  "printed": "5",
+  "value": 5.0,
+  "source": "dl(\"1998 X-ray\")[\"states\"][\"mass, class 1 or 2\"]",
+  "ok": true
+ },
+ "d98x_surface": {
+  "printed": "1",
+  "value": 1.0,
+  "source": "dl(\"1998 X-ray\")[\"states\"][\"surface\"]",
+  "ok": true
+ },
+ "d98x_open": {
+  "printed": "12",
+  "value": 12.0,
+  "source": "dl(\"1998 X-ray\")[\"not_decided\"]",
+  "ok": true
+ },
+ "dWA_ok": {
+  "printed": "18",
+  "value": 18.0,
+  "source": "dl(\"2016 WATCHDOG A\")[\"states\"][\"mass, class 1 or 2\"]",
+  "ok": true
+ },
+ "dWB_n": {
+  "printed": "30",
+  "value": 30.0,
+  "source": "dl(\"2016 WATCHDOG B\")[\"n\"]",
+  "ok": true
+ },
+ "dWB_open": {
+  "printed": "21",
+  "value": 21.0,
+  "source": "dl(\"2016 WATCHDOG B\")[\"states\"][\"open\"]",
+  "ok": true
+ },
+ "dWC_n": {
+  "printed": "26",
+  "value": 26.0,
+  "source": "dl(\"2016 WATCHDOG C\")[\"n\"]",
+  "ok": true
+ },
+ "dWC_surface": {
+  "printed": "2",
+  "value": 2.0,
+  "source": "dl(\"2016 WATCHDOG C\")[\"states\"][\"surface\"]",
+  "ok": true
+ },
+ "dWC_open": {
+  "printed": "24",
+  "value": 24.0,
+  "source": "dl(\"2016 WATCHDOG C\")[\"states\"][\"open\"]",
+  "ok": true
+ },
+ "gaia_list": {
+  "printed": "126",
+  "value": 126.0,
+  "source": "DAT[\"gaia_dr4\"][\"candidates\"]",
+  "ok": true
+ },
+ "gaia_refuted": {
+  "printed": "72",
+  "value": 72.0,
+  "source": "DAT[\"gaia_dr4\"][\"refuted\"]",
+  "ok": true
+ },
+ "sgr_theta": {
+  "printed": "5.12",
+  "value": 5.1243314714048225,
+  "source": "EXA[\"Sgr A*\"][\"theta_g_uas\"]",
+  "ok": true
+ },
+ "sgr_S2_rg": {
+  "printed": "2819",
+  "value": 2818.5082445574785,
+  "source": "EXA[\"Sgr A*\"][\"S2\"][\"R_over_rg\"]",
+  "ok": true
+ },
+ "sgr_S2_au": {
+  "printed": "119.5",
+  "value": 119.54446682849998,
+  "source": "EXA[\"Sgr A*\"][\"S2\"][\"R_au\"]",
+  "ok": true
+ },
+ "sgr_S29_rg": {
+  "printed": "2381",
+  "value": 2381.4325962513044,
+  "source": "EXA[\"Sgr A*\"][\"S29\"][\"R_over_rg\"]",
+  "ok": true
+ },
+ "sgr_ring_rg": {
+  "printed": "5.0",
+  "value": 5.005530993288403,
+  "source": "EXA[\"Sgr A*\"][\"ring\"][\"R_over_rg\"]",
+  "ok": true
+ },
+ "sgr_cluster_S2": {
+  "printed": "0.92",
+  "value": 0.9169387355903782,
+  "source": "EXA[\"Sgr A*\"][\"S2\"][\"cluster\"][\"lifetime_yr\"] / 1e6",
+  "ok": true
+ },
+ "sgr_cluster_S29": {
+  "printed": "0.71",
+  "value": 0.7121456011966376,
+  "source": "EXA[\"Sgr A*\"][\"S29\"][\"cluster\"][\"lifetime_yr\"] / 1e6",
+  "ok": true
+ },
+ "sgr_cluster_ring": {
+  "printed": "5",
+  "value": 4.644613051769736,
+  "source": "EXA[\"Sgr A*\"][\"ring\"][\"cluster\"][\"lifetime_yr\"]",
+  "ok": true
+ },
+ "m87_stars_rg": {
+  "printed": "5.8",
+  "value": 5.7701031107950165,
+  "source": "EXA[\"M87\"][\"stars\"][\"R_over_rg\"]",
+  "ok": true
+ },
+ "m87_gas_rg": {
+  "printed": "10.9",
+  "value": 10.8807658660706,
+  "source": "EXA[\"M87\"][\"gas\"][\"R_over_rg\"]",
+  "ok": true
+ },
+ "m87_stars_d": {
+  "printed": "11.5",
+  "value": 11.540206221590033,
+  "source": "EXA[\"M87\"][\"stars\"][\"diameter_over_theta_g\"]",
+  "ok": true
+ },
+ "m87_stars_d_err": {
+  "printed": "1.1",
+  "value": 1.0810368114426414,
+  "source": "EXA[\"M87\"][\"stars\"][\"diameter_error\"]",
+  "ok": true
+ },
+ "m87_gas_d": {
+  "printed": "21.8",
+  "value": 21.7615317321412,
+  "source": "EXA[\"M87\"][\"gas\"][\"diameter_over_theta_g\"]",
+  "ok": true
+ },
+ "m87_gas_d_err": {
+  "printed": "5.8",
+  "value": 5.807699462023421,
+  "source": "EXA[\"M87\"][\"gas\"][\"diameter_error\"]",
+  "ok": true
+ },
+ "m87_resolved": {
+  "printed": "2.2e4",
+  "value": 21981.345183981015,
+  "source": "EXA[\"M87\"][\"stars_only\"][\"R_over_rg\"]",
+  "ok": true
+ },
+ "m87_agree": {
+  "printed": "1.04",
+  "value": 1.0441138962390983,
+  "source": "EXA[\"M87\"][\"theta_g_from_ring_over_stars\"]",
+  "ok": true
+ },
+ "m87_shadow": {
+  "printed": "10.4",
+  "value": 10.392304845413264,
+  "source": "EXA[\"M87\"][\"schwarzschild_shadow_diameter\"]",
+  "ok": true
+ },
+ "gw_m": {
+  "printed": "34.5",
+  "value": 34.460950649911055,
+  "source": "EXA[\"GW150914\"][\"mass_ratio_1\"][\"m1\"]",
+  "ok": true
+ },
+ "gw_sep": {
+  "printed": "345",
+  "value": 345.35218390295654,
+  "source": "EXA[\"GW150914\"][\"mass_ratio_1\"][\"separation_km\"]",
+  "ok": true
+ },
+ "gw_ratio1": {
+  "printed": "1.70",
+  "value": 1.6966987242548406,
+  "source": "EXA[\"GW150914\"][\"mass_ratio_1\"][\"separation_over_sum_of_schwarzschild_radii\"]",
+  "ok": true
+ },
+ "gw_ratio4": {
+  "printed": "1.42",
+  "value": 1.4193082359296125,
+  "source": "EXA[\"GW150914\"][\"mass_ratio_4\"][\"separation_over_sum_of_schwarzschild_radii\"]",
+  "ok": true
+ },
+ "gw_ratio13": {
+  "printed": "1.00",
+  "value": 0.9979381883687027,
+  "source": "EXA[\"GW150914\"][\"mass_ratio_13\"][\"separation_over_sum_of_schwarzschild_radii\"]",
+  "ok": true
+ },
+ "gw_65": {
+  "printed": "2.26",
+  "value": 2.2611488998947142,
+  "source": "EXA[\"GW150914\"][\"chirp_mass_65pct\"][\"separation_over_sum_of_schwarzschild_radii\"]",
+  "ok": true
+ },
+ "GX339_78_verdict": {
+  "printed": "0.89",
+  "value": 0.888725,
+  "source": "VER[\"edge_cases\"][\"GX 339-4 at its largest inclination (78 deg)\"][\"prob\"][-1][1]",
+  "ok": true
+ },
+ "hns_1957_L": {
+  "printed": "2.60",
+  "value": 2.597,
+  "source": "HNS[\"B1957+20 2.4\"][\"limit\"]",
+  "ok": true
+ },
+ "hns_1957_n": {
+  "printed": "49",
+  "value": 49.0,
+  "source": "HNS[\"B1957+20 2.4\"][\"heavy_all\"]",
+  "ok": true
+ },
+ "hns_1748new_L": {
+  "printed": "2.63",
+  "value": 2.625,
+  "source": "HNS[\"J1748-2021B 2.548\"][\"limit\"]",
+  "ok": true
+ },
+ "hns_1748new_n": {
+  "printed": "49",
+  "value": 49.0,
+  "source": "HNS[\"J1748-2021B 2.548\"][\"heavy_all\"]",
+  "ok": true
+ },
+ "hns_1748_L": {
+  "printed": "3.09",
+  "value": 3.085,
+  "source": "HNS[\"J1748-2021B 2.74\"][\"limit\"]",
+  "ok": true
+ },
+ "hns_1748_n": {
+  "printed": "44",
+  "value": 44.0,
+  "source": "HNS[\"J1748-2021B 2.74\"][\"heavy_all\"]",
+  "ok": true
+ },
+ "hns_1748_old": {
+  "printed": "22",
+  "value": 22.0,
+  "source": "HNS[\"J1748-2021B 2.74\"][\"heavy_old\"]",
+  "ok": true
+ },
+ "rv_n": {
+  "printed": "41",
+  "value": 41.0,
+  "source": "FIG[\"gaia_bh1\"][\"n\"]",
+  "ok": true
+ },
+ "rv_K": {
+  "printed": "66.5",
+  "value": 66.46572839213209,
+  "source": "FIG[\"gaia_bh1\"][\"K\"]",
+  "ok": true
+ },
+ "rv_f": {
+  "printed": "4.04",
+  "value": 4.043852621924587,
+  "source": "FIG[\"gaia_bh1\"][\"f\"]",
+  "ok": true
+ },
+ "rv_Kmax0": {
+  "printed": "56.9",
+  "value": 56.85393350728567,
+  "source": "FIG[\"gaia_bh1\"][\"K_max_massless\"]",
+  "ok": true
+ },
+ "rv_Kmax": {
+  "printed": "46.1",
+  "value": 46.147978065921286,
+  "source": "FIG[\"gaia_bh1\"][\"K_max_star\"]",
+  "ok": true
+ },
+ "rv_rms": {
+  "printed": "0.07",
+  "value": 0.07230945965602459,
+  "source": "FIG[\"gaia_bh1\"][\"rms_hires\"]",
+  "ok": true
+ },
+ "ns_listed": {
+  "printed": "125",
+  "value": 125.0,
+  "source": "FIG[\"neutron_stars\"][\"listed\"]",
+  "ok": true
+ },
+ "ns_drawn": {
+  "printed": "74",
+  "value": 74.0,
+  "source": "FIG[\"neutron_stars\"][\"drawn\"]",
+  "ok": true
+ },
+ "var_noM2": {
+  "printed": "46",
+  "value": 46.0,
+  "source": "v(\"mass from the star's velocity only\")",
+  "ok": true
+ },
+ "var_catnoir": {
+  "printed": "47",
+  "value": 47.0,
+  "source": "v(\"only objects of CatNoir\")",
+  "ok": true
+ },
+ "var_catnoir_n": {
+  "printed": "58",
+  "value": 58.0,
+  "source": "v(\"only objects of CatNoir\", \"all\", \"n\")",
+  "ok": true
+ },
+ "var_nambena": {
+  "printed": "26",
+  "value": 26.0,
+  "source": "v(\"only objects of Nambena\")",
+  "ok": true
+ },
+ "var_nambena_n": {
+  "printed": "34",
+  "value": 34.0,
+  "source": "v(\"only objects of Nambena\", \"all\", \"n\")",
+  "ok": true
+ },
+ "var_GX78": {
+  "printed": "48",
+  "value": 48.0,
+  "source": "v(\"GX 339-4 at 78\")",
+  "ok": true
+ },
+ "var_GX78_old": {
+  "printed": "25",
+  "value": 25.0,
+  "source": "v(\"GX 339-4 at 78\", \"old\")",
+  "ok": true
+ },
+ "var_J0422": {
+  "printed": "50",
+  "value": 50.0,
+  "source": "v(\"GRO J0422+32 at 45\")",
+  "ok": true
+ },
+ "var_J0422_old": {
+  "printed": "27",
+  "value": 27.0,
+  "source": "v(\"GRO J0422+32 at 45\", \"old\")",
+  "ok": true
+ },
+ "pair_all_old": {
+  "printed": "19",
+  "value": 19.0,
+  "source": "v(\"limit two of the heaviest neutron stars = 5.06\", \"old\")",
+  "ok": true
+ },
+ "f_J0422": {
+  "printed": "1.19",
+  "value": 1.1878,
+  "source": "f(\"GRO J0422+32\")",
+  "ok": true
+ },
+ "f_CygX1": {
+  "printed": "0.25",
+  "value": 0.2467,
+  "source": "f(\"Cyg X-1\")",
+  "ok": true
+ },
+ "M_GRO1655": {
+  "printed": "6.86",
+  "value": 6.86,
+  "source": "mc(\"GRO J1655-40\")",
+  "ok": true
+ },
+ "B1_n": {
+  "printed": "8",
+  "value": 8.0,
+  "source": "len(VER[\"objects_with_horizon_evidence\"][\"B1\"])",
+  "ok": true
+ },
+ "B3_n": {
+  "printed": "5",
+  "value": 5.0,
+  "source": "len(VER[\"objects_with_horizon_evidence\"][\"B3\"])",
+  "ok": true
+ },
+ "O2_class3_share": {
+  "printed": "0.54",
+  "value": 0.5354330708661418,
+  "source": "next(x for a, x in VM[\"variations\"].items() if a.startswith(\"all of class 3 accepted\"))[\"O2_share\"]",
+  "ok": true
+ },
+ "gaia_solid": {
+  "printed": "26",
+  "value": 26.0,
+  "source": "DAT[\"gaia_dr4\"][\"solid\"]",
+  "ok": true
+ },
+ "gaia_uncertain": {
+  "printed": "28",
+  "value": 28.0,
+  "source": "DAT[\"gaia_dr4\"][\"uncertain\"]",
+  "ok": true
+ },
+ "gw_two_ns": {
+  "printed": "5.06",
+  "value": 5.0619000000000005,
+  "source": "2 * CNT[\"limits\"][\"L_M\"]",
+  "ok": true
+ },
+ "q08_strict": {
+  "printed": "2",
+  "value": 2.0,
+  "source": "QP[\"tally\"][\"2008\"][\"of_these_no_open_pair\"]",
+  "ok": true
+ },
+ "q08_open": {
+  "printed": "8",
+  "value": 8.0,
+  "source": "QP[\"tally\"][\"2008\"][\"pairs_open\"]",
+  "ok": true
+ },
+ "q14_strict": {
+  "printed": "11",
+  "value": 11.0,
+  "source": "QP[\"tally\"][\"2014\"][\"of_these_no_open_pair\"]",
+  "ok": true
+ },
+ "q14_strict_heavy": {
+  "printed": "8",
+  "value": 8.0,
+  "source": "QP[\"tally\"][\"2014\"][\"no_open_pair_heavy\"]",
+  "ok": true
+ },
+ "q14_pairs": {
+  "printed": "55",
+  "value": 55.0,
+  "source": "QP[\"tally\"][\"2014, largest distances\"][\"pairs_decided\"]",
+  "ok": true
+ },
+ "q_rest": {
+  "printed": "2",
+  "value": 2.0,
+  "source": "QP[\"tally\"][\"only in 2008, against neutron stars of 2014\"][\"of_these_no_open_pair\"]",
+  "ok": true
+ },
+ "horizon_strict08": {
+  "printed": "9",
+  "value": 9.0,
+  "source": "QP[\"any_evidence_2008_no_open_pair\"][\"objects\"]",
+  "ok": true
+ },
+ "horizon_strictboth": {
+  "printed": "18",
+  "value": 18.0,
+  "source": "QP[\"any_evidence_both_no_open_pair\"]",
+  "ok": true
+ },
+ "mxb_low": {
+  "printed": "31.88",
+  "value": 31.878523346286023,
+  "source": "QP[\"mxb_1659\"][\"log10_L_0.5_10_lowest_10kpc\"]",
+  "ok": true
+ },
+ "mxb_top": {
+  "printed": "31.5",
+  "value": 31.5,
+  "source": "QP[\"mxb_1659\"][\"brightest_candidate_compared\"]",
+  "ok": true
+ },
+ "mxb_equal": {
+  "printed": "6.5",
+  "value": 6.467528137966325,
+  "source": "QP[\"mxb_1659\"][\"distance_kpc_at_which_equal\"]",
+  "ok": true
+ },
+ "q_err_mean": {
+  "printed": "12.0",
+  "value": 11.99678,
+  "source": "QP[\"independent_errors_dex\"][\"0.3\"][\"mean_fainter\"]",
+  "ok": true
+ },
+ "q_err_p05": {
+  "printed": "10",
+  "value": 10.0,
+  "source": "QP[\"independent_errors_dex\"][\"0.3\"][\"p05\"]",
+  "ok": true
+ },
+ "gx_even": {
+  "printed": "0.99",
+  "value": 0.9906774235497714,
+  "source": "gx(\"as in masses.py\")",
+  "ok": true
+ },
+ "gx_joint_lo": {
+  "printed": "0.983",
+  "value": 0.9831795026035303,
+  "source": "min(joint)",
+  "ok": true
+ },
+ "gx_joint_hi": {
+  "printed": "0.987",
+  "value": 0.987352137917433,
+  "source": "max(joint)",
+  "ok": true
+ },
+ "gx_edge": {
+  "printed": "0.90",
+  "value": 0.9010781139388875,
+  "source": "gx(\"companion at most 1.1, always\")",
+  "ok": true
+ },
+ "gx_star37": {
+  "printed": "2.2",
+  "value": 2.2008669729416894,
+  "source": "GX[\"central_values\"][\"companion_at_37_deg\"]",
+  "ok": true
+ },
+ "gx_angle11": {
+  "printed": "49",
+  "value": 49.31798621551277,
+  "source": "GX[\"central_values\"][\"smallest_angle_for_1.1\"]",
+  "ok": true
+ },
+ "gx_mass11": {
+  "printed": "6.1",
+  "value": 6.111111111111112,
+  "source": "GX[\"central_values\"][\"mass_there\"]",
+  "ok": true
+ },
+ "gx_ecl": {
+  "printed": "76",
+  "value": 75.84824511536995,
+  "source": "GX[\"central_values\"][\"largest_angle_without_eclipse\"]",
+  "ok": true
+ },
+ "ge_heavy_lo": {
+  "printed": "23",
+  "value": 23.0,
+  "source": "min(v[\"heavy\"] for k, v in GE[\"variations\"].items() if k != \"errors doubled\")",
+  "ok": true
+ },
+ "ge_heavy_dbl": {
+  "printed": "22",
+  "value": 22.0,
+  "source": "GE[\"variations\"][\"errors doubled\"][\"heavy\"]",
+  "ok": true
+ },
+ "ge_class1_lo": {
+  "printed": "21",
+  "value": 21.0,
+  "source": "min(v[\"class_1\"] for k, v in GE[\"variations\"].items() if k != \"errors doubled\")",
+  "ok": true
+ },
+ "ge_class1_hi": {
+  "printed": "22",
+  "value": 22.0,
+  "source": "max(v[\"class_1\"] for k, v in GE[\"variations\"].items() if k != \"errors doubled\")",
+  "ok": true
+ },
+ "ge_sigma": {
+  "printed": "2.1",
+  "value": 2.14771875,
+  "source": "GE[\"smallest\"][1]",
+  "ok": true
+ },
+ "N_energy_heavy": {
+  "printed": "50",
+  "value": 50.0,
+  "source": "v(\"limit Newton, free neutrons, all energy\")",
+  "ok": true
+ },
+ "N_energy_heavy_old": {
+  "printed": "27",
+  "value": 27.0,
+  "source": "v(\"limit Newton, free neutrons, all energy\", \"old\")",
+  "ok": true
+ },
+ "N_energy_check": {
+  "printed": "50",
+  "value": 50.0,
+  "source": "nl(None, \"energy\")[\"heavy\"][0]",
+  "ok": true
+ },
+ "N_rest_light_1": {
+  "printed": "9.0",
+  "value": 8.960184539063574,
+  "source": "nl(2.7e14, \"rest\")[\"largest_mass_light_escapes\"]",
+  "ok": true
+ },
+ "N_rest_light_1_heavy": {
+  "printed": "11",
+  "value": 11.0,
+  "source": "nl(2.7e14, \"rest\")[\"heavy_light\"][0]",
+  "ok": true
+ },
+ "bs_lo": {
+  "printed": "8",
+  "value": 7.8532706634197496,
+  "source": "BS[\"sum_stress\"][0]",
+  "ok": true
+ },
+ "bs_grs_lo": {
+  "printed": "3.6",
+  "value": 3.58,
+  "source": "min(v for k, v in BS[\"GRS_1915+105\"].items() if BS[\"rates\"][k][\"set\"] == \"main\")",
+  "ok": true
+ },
+ "bs_grs_tenth": {
+  "printed": "2.6",
+  "value": 2.58,
+  "source": "BS[\"GRS_1915+105\"][\"A, rate divided by ten\"]",
+  "ok": true
+ },
+ "bs_every_main": {
+  "printed": "1",
+  "value": 1.0,
+  "source": "len(BS[\"every_main_rate\"])",
+  "ok": true
+ },
+ "bs_every_all": {
+  "printed": "0",
+  "value": 0.0,
+  "source": "len(BS[\"every_rate\"])",
+  "ok": true
+ },
+ "bs_mix_stress": {
+  "printed": "0.012",
+  "value": 0.0124419147938537,
+  "source": "BS[\"chance_mixture_stress\"][1]",
+  "ok": true
+ },
+ "bs_mix_main_lo": {
+  "printed": "2e-8",
+  "value": 1.956467066304299e-08,
+  "source": "BS[\"chance_mixture_main\"][0]",
+  "ok": true
+ },
+ "bs_mix_main_hi": {
+  "printed": "5e-4",
+  "value": 0.00045725936627599966,
+  "source": "BS[\"chance_mixture_main\"][1]",
+  "ok": true
+ },
+ "bs_one3": {
+  "printed": "0.32",
+  "value": 0.319683900166014,
+  "source": "BS[\"single_object\"][\"chance_mixture_expected_3\"]",
+  "ok": true
+ },
+ "bs_one_best": {
+  "printed": "0.10",
+  "value": 0.09647152705262907,
+  "source": "BS[\"single_object\"][\"chance_mixture_largest\"]",
+  "ok": true
+ },
+ "bs_silent": {
+  "printed": "0.08",
+  "value": 0.07692307692307693,
+  "source": "BS[\"single_object\"][\"silent_share\"]",
+  "ok": true
+ }
+}

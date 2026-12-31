@@ -1,0 +1,301 @@
+{
+ "tally": {
+  "2008": {
+   "compared": 10,
+   "fainter_than_every_measured": 10,
+   "heavy": 8,
+   "of_these_no_open_pair": 2,
+   "no_open_pair_heavy": 2,
+   "names_no_open_pair": [
+    "4U 1543-475",
+    "XTE J1550-564"
+   ],
+   "pairs": 41,
+   "pairs_decided": 33,
+   "pairs_open": 8,
+   "open_periods": [
+    7.08
+   ]
+  },
+  "2014": {
+   "compared": 11,
+   "fainter_than_every_measured": 11,
+   "heavy": 8,
+   "of_these_no_open_pair": 11,
+   "no_open_pair_heavy": 8,
+   "names_no_open_pair": [
+    "MAXI J1659-152",
+    "Swift J1357.2-0933",
+    "XTE J1118+480",
+    "GRO J0422+32",
+    "XTE J1859+226",
+    "GRS 1009-45",
+    "A0620-00",
+    "GS 2000+251",
+    "GS 1124-684",
+    "H 1705-250",
+    "4U 1543-475"
+   ],
+   "pairs": 55,
+   "pairs_decided": 55,
+   "pairs_open": 0,
+   "open_periods": []
+  },
+  "2014, largest distances": {
+   "compared": 11,
+   "fainter_than_every_measured": 11,
+   "heavy": 8,
+   "of_these_no_open_pair": 11,
+   "no_open_pair_heavy": 8,
+   "names_no_open_pair": [
+    "MAXI J1659-152",
+    "Swift J1357.2-0933",
+    "XTE J1118+480",
+    "GRO J0422+32",
+    "XTE J1859+226",
+    "GRS 1009-45",
+    "A0620-00",
+    "GS 2000+251",
+    "GS 1124-684",
+    "H 1705-250",
+    "4U 1543-475"
+   ],
+   "pairs": 55,
+   "pairs_decided": 55,
+   "pairs_open": 0,
+   "open_periods": []
+  },
+  "only in 2008, against neutron stars of 2014": {
+   "compared": 2,
+   "fainter_than_every_measured": 2,
+   "heavy": 1,
+   "of_these_no_open_pair": 2,
+   "no_open_pair_heavy": 1,
+   "names_no_open_pair": [
+    "XTE J1650-500",
+    "XTE J1550-564"
+   ],
+   "pairs": 7,
+   "pairs_decided": 7,
+   "pairs_open": 0,
+   "open_periods": []
+  }
+ },
+ "pairs_2008": {
+  "XTE J1118+480": {
+   "measured": 3,
+   "fainter": 3,
+   "open": [
+    7.08
+   ],
+   "candidate_is_limit": false
+  },
+  "GRO J0422+32": {
+   "measured": 3,
+   "fainter": 3,
+   "open": [
+    7.08
+   ],
+   "candidate_is_limit": false
+  },
+  "GRS 1009-45": {
+   "measured": 4,
+   "fainter": 4,
+   "open": [
+    7.08
+   ],
+   "candidate_is_limit": true
+  },
+  "XTE J1650-500": {
+   "measured": 4,
+   "fainter": 4,
+   "open": [
+    7.08
+   ],
+   "candidate_is_limit": true
+  },
+  "A0620-00": {
+   "measured": 4,
+   "fainter": 4,
+   "open": [
+    7.08
+   ],
+   "candidate_is_limit": false
+  },
+  "GS 2000+251": {
+   "measured": 4,
+   "fainter": 4,
+   "open": [
+    7.08
+   ],
+   "candidate_is_limit": false
+  },
+  "XTE J1859+226": {
+   "measured": 4,
+   "fainter": 4,
+   "open": [
+    7.08
+   ],
+   "candidate_is_limit": false
+  },
+  "GS 1124-684": {
+   "measured": 4,
+   "fainter": 4,
+   "open": [
+    7.08
+   ],
+   "candidate_is_limit": false
+  },
+  "4U 1543-475": {
+   "measured": 2,
+   "fainter": 2,
+   "open": [],
+   "candidate_is_limit": true
+  },
+  "XTE J1550-564": {
+   "measured": 1,
+   "fainter": 1,
+   "open": [],
+   "candidate_is_limit": false
+  }
+ },
+ "pairs_2014": {
+  "MAXI J1659-152": {
+   "measured": 3,
+   "fainter": 3,
+   "open": [],
+   "candidate_is_limit": false
+  },
+  "Swift J1357.2-0933": {
+   "measured": 4,
+   "fainter": 4,
+   "open": [],
+   "candidate_is_limit": false
+  },
+  "XTE J1118+480": {
+   "measured": 5,
+   "fainter": 5,
+   "open": [],
+   "candidate_is_limit": false
+  },
+  "GRO J0422+32": {
+   "measured": 5,
+   "fainter": 5,
+   "open": [],
+   "candidate_is_limit": false
+  },
+  "XTE J1859+226": {
+   "measured": 6,
+   "fainter": 6,
+   "open": [],
+   "candidate_is_limit": false
+  },
+  "GRS 1009-45": {
+   "measured": 6,
+   "fainter": 6,
+   "open": [],
+   "candidate_is_limit": true
+  },
+  "A0620-00": {
+   "measured": 7,
+   "fainter": 7,
+   "open": [],
+   "candidate_is_limit": false
+  },
+  "GS 2000+251": {
+   "measured": 6,
+   "fainter": 6,
+   "open": [],
+   "candidate_is_limit": false
+  },
+  "GS 1124-684": {
+   "measured": 6,
+   "fainter": 6,
+   "open": [],
+   "candidate_is_limit": false
+  },
+  "H 1705-250": {
+   "measured": 5,
+   "fainter": 5,
+   "open": [],
+   "candidate_is_limit": false
+  },
+  "4U 1543-475": {
+   "measured": 2,
+   "fainter": 2,
+   "open": [],
+   "candidate_is_limit": true
+  }
+ },
+ "any_evidence_2008_no_open_pair": {
+  "objects": 9,
+  "names": [
+   "4U 1543-475",
+   "Cyg X-1",
+   "GRO J1655-40",
+   "GRS 1915+105",
+   "GX 339-4",
+   "H 1743-322",
+   "XTE J1550-564",
+   "XTE J1650-500",
+   "XTE J1859+226"
+  ]
+ },
+ "any_evidence_both_no_open_pair": 18,
+ "S1_recalculated": {
+  "needed": 10,
+  "2008_no_open_pair": 2,
+  "2014_no_open_pair": 11
+ },
+ "swift_j1357_period": {
+  "2.5": {
+   "Swift J1357.2-0933": {
+    "measured": 3,
+    "fainter": 3,
+    "open": [],
+    "candidate_is_limit": false
+   }
+  },
+  "2.8": {
+   "Swift J1357.2-0933": {
+    "measured": 4,
+    "fainter": 4,
+    "open": [],
+    "candidate_is_limit": false
+   }
+  },
+  "3.1": {
+   "Swift J1357.2-0933": {
+    "measured": 5,
+    "fainter": 5,
+    "open": [],
+    "candidate_is_limit": false
+   }
+  }
+ },
+ "mxb_1659": {
+  "log10_L_bol_lowest_10kpc": 32.25400852409661,
+  "share_0.5_to_10_keV": 0.48602961077055623,
+  "log10_L_0.5_10_lowest_10kpc": 31.878523346286023,
+  "log10_L_0.5_10_highest_10kpc": 33.48426388868157,
+  "brightest_candidate_compared": 31.5,
+  "distance_kpc_at_which_equal": 6.467528137966325
+ },
+ "independent_errors_dex": {
+  "0.1": {
+   "mean_fainter": 12.83751,
+   "p05": 12.0,
+   "of": 13
+  },
+  "0.2": {
+   "mean_fainter": 12.44312,
+   "p05": 11.0,
+   "of": 13
+  },
+  "0.3": {
+   "mean_fainter": 11.99678,
+   "p05": 10.0,
+   "of": 13
+  }
+ }
+}

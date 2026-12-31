@@ -1,0 +1,189 @@
+{
+ "lists": {
+  "1998 orbit (van Paradijs, Table 2)": {
+   "source": "rec_menou pdf p. 27",
+   "objects": [
+    "Cyg X-1",
+    "LMC X-3",
+    "LMC X-1",
+    "A0620-00",
+    "V404 Cyg",
+    "GS 1124-684",
+    "GRO J0422+32",
+    "GRO J1655-40",
+    "GS 2000+251",
+    "H 1705-250"
+   ]
+  },
+  "1998 X-ray only (van Paradijs, Table 3 without Table 2)": {
+   "source": "rec_menou pdf p. 29",
+   "objects": [
+    "GRS 1009-45",
+    "GS 1354-64",
+    "3A 1524-617",
+    "4U 1543-475",
+    "4U 1630-472",
+    "GX 339-4",
+    "GRS 1716-249",
+    "GRS 1730-312",
+    "GRS 1737-31",
+    "1E 1740.7-2942",
+    "H 1743-322",
+    "SLX 1746-331",
+    "4U 1755-338",
+    "GRS 1758-258",
+    "GS 1826-238",
+    "EXO 1846-031",
+    "GRS 1915+105",
+    "4U 1957+115"
+   ]
+  }
+ },
+ "after_2015_in_blackcat": [
+  "AT 2019wey",
+  "EP260531a",
+  "MAXI J0637-430",
+  "MAXI J1348-630",
+  "MAXI J1535-571",
+  "MAXI J1631-479",
+  "MAXI J1744-294",
+  "MAXI J1750-327",
+  "MAXI J1810-222",
+  "MAXI J1813-095",
+  "MAXI J1803-298",
+  "MAXI J1820+070",
+  "Swift J151857.0-572147",
+  "Swift J1658.2-4242",
+  "Swift J1727.8-1613",
+  "Swift J1728.9-3613"
+ ],
+ "confirmed_after_2016_in_blackcat": [
+  "MAXI J1305-704",
+  "MAXI J1820+070",
+  "Swift J1727.8-1613"
+ ],
+ "reclassified": [
+  {
+   "object": "GS 1826-238",
+   "outcome": "surface",
+   "evidence": "70 X-ray bursts in 2.0 Ms",
+   "source": "rec_gs1826",
+   "pdf_page": 1,
+   "in_lists": "1998 X-ray (its footnote b already names the bursts)"
+  },
+  {
+   "object": "XTE J1812-182",
+   "outcome": "surface",
+   "evidence": "7 bursts in 2008",
+   "source": "rec_xtej1812",
+   "pdf_page": 1,
+   "in_lists": "WATCHDOG C"
+  },
+  {
+   "object": "IGR J17379-3747",
+   "outcome": "surface",
+   "evidence": "pulses of 2.1 ms, known burster",
+   "source": "rec_igrj17379",
+   "pdf_page": 1,
+   "in_lists": "WATCHDOG C"
+  },
+  {
+   "object": "MWC 656",
+   "outcome": "no black hole",
+   "evidence": "companion more probably a hot subdwarf",
+   "source": "rec_mwc656",
+   "pdf_page": 1,
+   "in_lists": "WATCHDOG B"
+  },
+  {
+   "object": "Cir X-1",
+   "outcome": "surface",
+   "evidence": "15 bursts in 2010",
+   "source": "rec_cirx1",
+   "pdf_page": 1,
+   "in_lists": ""
+  },
+  {
+   "object": "Swift J1858.6-0814",
+   "outcome": "surface",
+   "evidence": "5 bursts; an earlier paper fitted the X-ray spectrum as a black hole",
+   "source": "rec_swiftj1858",
+   "pdf_page": 1,
+   "in_lists": ""
+  },
+  {
+   "object": "2A 1822-371",
+   "outcome": "surface",
+   "evidence": "pulses of 0.59 s",
+   "source": "rec_2a1822",
+   "pdf_page": 1,
+   "in_lists": ""
+  },
+  {
+   "object": "NGC 300 ULX1",
+   "outcome": "surface",
+   "evidence": "pulses, 31.7 s",
+   "source": "rec_ngc300ulx1",
+   "pdf_page": 1,
+   "in_lists": ""
+  },
+  {
+   "object": "M82 X-2",
+   "outcome": "surface",
+   "evidence": "pulses",
+   "source": "rec_m82x2",
+   "pdf_page": 1,
+   "in_lists": ""
+  },
+  {
+   "object": "HR 6819",
+   "outcome": "no black hole",
+   "evidence": "binary of a Be star and a stripped star",
+   "source": "rec_strippedbe",
+   "pdf_page": 1,
+   "in_lists": ""
+  },
+  {
+   "object": "V723 Mon",
+   "outcome": "no black hole",
+   "evidence": "light of a second star found",
+   "source": "rec_v723mon",
+   "pdf_page": 1,
+   "in_lists": ""
+  },
+  {
+   "object": "2M04123153+6738486",
+   "outcome": "no black hole",
+   "evidence": "light of a second star found",
+   "source": "rec_v723mon",
+   "pdf_page": 1,
+   "in_lists": ""
+  }
+ ],
+ "disputed": [
+  {
+   "object": "1A 1742-289",
+   "why": "listed as a burster (3 bursts) in Table 1 of the MINBAR paper, but whether the bursting source is the transient of 1975 is disputed: another burster, AX J1745.6-2901, lies next to it",
+   "in_lists": "WATCHDOG B"
+  },
+  {
+   "object": "Cyg X-3",
+   "why": "mass 2.4 +2.1 -1.1, neutron star or light black hole (rec_cygx3_zdziarski, pdf p. 1)",
+   "in_lists": "WATCHDOG B"
+  },
+  {
+   "object": "IGR J17451-3022",
+   "why": "a paper derives a neutron star from the duration of the eclipses (DISCREPANCIES D22)",
+   "in_lists": "BlackCAT 2016"
+  }
+ ],
+ "gaia_dr4": {
+  "candidates": 126,
+  "solid": 26,
+  "uncertain": 28,
+  "refuted": 72,
+  "source": "gaia_dr4_mazeh",
+  "counted_from": "sections 2.1 to 2.3: astrometric 103 = 60 unreliable + 5 refuted + 17 uncertain + 21 solid; velocities 8 = 5 rejected + 2 uncertain + 1 solid; combined 15 = 2 unreliable + 9 uncertain + 4 solid",
+  "note": "rejected by the authors before announcement, not a failure rate of a published list"
+ }
+}

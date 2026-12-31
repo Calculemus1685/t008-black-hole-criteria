@@ -1,0 +1,182 @@
+{
+ "about": "Quiescent X-ray luminosities. Rule (METHOD section 7, B2): below every neutron star within a factor 2 in orbital period, same compilation.",
+ "nm08": {
+  "source": "hor_narayan2008 (arXiv:0803.0322) Fig. 9, pdf p. 15; points read from the vector file nsbh2.eps in its own units",
+  "calibration": "y: labels 30, 32, 34 of log10 L (erg/s, 0.5-10 keV) at 437.5, 1138, 1838. x: XTE J1118+480 (4.0784 h) at 766, V404 Cyg (155.3 h) at 2022, logarithmic",
+  "names": "the figure has no names; black-hole candidates are identified by their orbital period, neutron stars are left unnamed",
+  "points": [
+   {
+    "object": "XTE J1118+480",
+    "kind": "bh",
+    "x": 766,
+    "y": 612.5,
+    "limit": false
+   },
+   {
+    "object": "unidentified",
+    "kind": "bh",
+    "x": 764,
+    "y": 816,
+    "limit": true,
+    "note": "limit drawn separately at 4.1 h, not used"
+   },
+   {
+    "object": "GRO J0422+32",
+    "kind": "bh",
+    "x": 841.5,
+    "y": 752.5,
+    "limit": false
+   },
+   {
+    "object": "GRS 1009-45",
+    "kind": "bh",
+    "x": 946,
+    "y": 752.5,
+    "limit": true
+   },
+   {
+    "object": "XTE J1650-500",
+    "kind": "bh",
+    "x": 974.5,
+    "y": 787.5,
+    "limit": true,
+    "note": "later detected at 3e30 erg/s, qui_gallo2008"
+   },
+   {
+    "object": "A0620-00",
+    "kind": "bh",
+    "x": 988.5,
+    "y": 612.5,
+    "limit": false
+   },
+   {
+    "object": "GS 2000+251",
+    "kind": "bh",
+    "x": 1009.5,
+    "y": 577.5,
+    "limit": false
+   },
+   {
+    "object": "XTE J1859+226",
+    "kind": "bh",
+    "x": 1043.5,
+    "y": 962.5,
+    "limit": false
+   },
+   {
+    "object": "GS 1124-684",
+    "kind": "bh",
+    "x": 1087.5,
+    "y": 962.5,
+    "limit": false
+   },
+   {
+    "object": "4U 1543-475",
+    "kind": "bh",
+    "x": 1417.5,
+    "y": 962.5,
+    "limit": true
+   },
+   {
+    "object": "XTE J1550-564",
+    "kind": "bh",
+    "x": 1526.5,
+    "y": 1102.5,
+    "limit": false
+   },
+   {
+    "object": "GRO J1655-40",
+    "kind": "bh",
+    "x": 1709.5,
+    "y": 892.5,
+    "limit": false
+   },
+   {
+    "object": "V4641 Sgr",
+    "kind": "bh",
+    "x": 1734.5,
+    "y": 1067.5,
+    "limit": false
+   },
+   {
+    "object": "V404 Cyg",
+    "kind": "bh",
+    "x": 2022,
+    "y": 1558,
+    "limit": false
+   },
+   {
+    "object": "neutron star 1",
+    "kind": "ns",
+    "x": 518,
+    "y": 962.5,
+    "limit": false
+   },
+   {
+    "object": "neutron star 2",
+    "kind": "ns",
+    "x": 741.5,
+    "y": 1873,
+    "limit": false
+   },
+   {
+    "object": "neutron star 3",
+    "kind": "ns",
+    "x": 848,
+    "y": 1417.5,
+    "limit": false
+   },
+   {
+    "object": "neutron star 4",
+    "kind": "ns",
+    "x": 895.5,
+    "y": 1120.5,
+    "limit": false
+   },
+   {
+    "object": "neutron star 5",
+    "kind": "ns",
+    "x": 956.5,
+    "y": 1242.5,
+    "limit": true
+   },
+   {
+    "object": "neutron star 6",
+    "kind": "ns",
+    "x": 1137,
+    "y": 1593,
+    "limit": false
+   },
+   {
+    "object": "neutron star 7",
+    "kind": "ns",
+    "x": 1216.5,
+    "y": 1277.5,
+    "limit": false
+   },
+   {
+    "object": "neutron star 8",
+    "kind": "ns",
+    "x": 1296,
+    "y": 1558,
+    "limit": false
+   }
+  ]
+ },
+ "counter_cases": [
+  {
+   "object": "1H 1905+000",
+   "kind": "ns",
+   "L_max": 2e+30,
+   "P_h": null,
+   "why": "neutron star (bursts) as faint as the faintest candidates; period not measured, believed very short"
+  },
+  {
+   "object": "EXO 1747-214",
+   "kind": "ns",
+   "L_max": 7e+31,
+   "P_h": null,
+   "why": "period not measured"
+  }
+ ]
+}

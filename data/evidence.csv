@@ -1,0 +1,69 @@
+object,velocity_from,inclination_from,mass_from,dark_and_compact,deciding_step,limit_named,source,pdf_page,remark
+GRS 1915+105,star,jet,orbit,X-ray source,"mass from velocity, rotation of the companion and an inclination taken from the radio jet",not stated,obj_grs1915_steeghs,1,the inclination assumes that the jet stands at right angles to the orbit
+GS 1124-684,star,light curve,orbit,X-ray source,mass function alone,about 3 (Kalogera & Baym 1996),obj_gs1124_wu2015,6,
+XTE J1118+480,star,light curve,orbit,X-ray source,mass function alone,not stated as a number,obj_xtej1118_khargharia2013,3,
+A0620-00,star,light curve,orbit,X-ray source,"1986: mass function above the limit (3.18, later corrected to 2.76). Today: companion mass or inclination needed for a limit of 3",3 (Rhoades & Ruffini 1974 and Chitre & Hartle 1976),crit_mcclintock1986,1,the case that set the pattern for the class
+V404 Cyg,star,light curve,orbit,X-ray source,mass function alone,"""comfortably exceeding that of standard neutron stars""",obj_v404_casares2019,1,
+XTE J1550-564,star,light curve,orbit,X-ray source,mass function alone,not stated,obj_xtej1550_orosz2011,1,
+GS 2000+251,star,light curve,orbit,X-ray source,mass function alone,3.2 (Friedman et al. 1986),obj_gs2000_harlaftis1996,9,the paper itself says that extreme matter could allow neutron stars of 9 or more
+H 1705-250,star,light curve,orbit,X-ray source,mass function alone,3.2 (Friedman et al. 1986),obj_h1705_filippenko1997,1,
+GRS 1009-45,star,absence of eclipses,orbit,X-ray source,"mass function close to the limit, plus a companion mass and the absence of eclipses",3.0 to 3.2 (Friedman et al. 1986),obj_grs1009_filippenko1999,1,
+GRO J0422+32,star,dip in hydrogen line,orbit,X-ray source,"mass with inclination, the inclination is disputed (45 or 56 degrees)",2.9 (Kalogera & Baym 1996),obj_groj0422_webb2000,5,newest mass 2.7 +0.7 -0.5 lies between neutron stars and black holes
+GRO J1655-40,star,light curve,orbit,X-ray source,"mass function 2.7 to 3.2 depending on the epoch, plus inclination and mass ratio",not stated,obj_groj1655_beer2002,1,"two published velocities, 215.5 and 226.1 km/s"
+V4641 Sgr,star,light curve,orbit,X-ray source,mass with inclination,3 (Chitre & Hartle 1976),obj_v4641_orosz2001,12,
+XTE J1859+226,star,dip in hydrogen line,orbit,X-ray source,mass function alone,not stated,obj_xtej1859_corral2011,4,
+GX 339-4,star,absence of eclipses,orbit,X-ray source,"none reached: ""a (massive) neutron star accretor cannot be excluded""",theoretical range (Lattimer 2012),obj_gx339_heida2017,9,listed as dynamically confirmed in BlackCAT
+4U 1543-475,star,light curve,orbit,X-ray source,mass with companion mass and inclination,3,obj_4u1543_orosz1998,14,"two published inclinations that exclude each other (24 to 36, and 20.7 degrees)"
+3A 1524-617,line width,dip in hydrogen line,orbit,X-ray source,"mass from line width and line shape, companion not seen moving",not stated,obj_kytra_yanes2023,1,
+GRS 1716-249,line width,light curve,orbit,X-ray source,mass function from line width,3,obj_grs1716_casares2023,7,
+GS 1354-64,star,absence of eclipses,orbit,X-ray source,mass function alone,not stated,obj_gs1354_casares2004,1,
+Swift J1357.2-0933,line width,dip in hydrogen line,orbit,X-ray source,mass function from line width,not stated,obj_swj1357_mata2015,4,
+Swift J1753.5-0127,line width,dip in hydrogen line,orbit,X-ray source,"mass from line width and line shape, companion not securely seen",not stated,obj_swj1753_yanes2025,1,a velocity of 382 km/s from supposed companion lines (2014) is disputed
+MAXI J1659-152,line width,dips and no eclipse,orbit,X-ray source,mass function from line width,3.2 (Rhoades & Ruffini 1974),obj_maxij1659_torres2021,5,the authors: lower limit on the mass still agrees with the theoretical maximum
+MAXI J1305-704,star,light curve,orbit,X-ray source,mass function alone,3 (Kalogera & Baym 1996 and others),obj_maxij1305_mata2021,11,
+MAXI J1820+070,star,grazing eclipse of the disc,orbit,X-ray source,mass function alone,3,obj_maxij1820_torres2019,5,
+MAXI J1803-298,line width,X-ray dips,orbit,X-ray source,lower limit from line width in outburst,3,obj_maxij1803_mata2022,8,"""further support"", not a confirmation, in the words of the authors"
+Swift J1727.8-1613,star,jet,orbit,X-ray source,mass function 2.77 plus an upper limit on the inclination from the jet and the absence of dips,not stated,obj_swj1727_mata2025,1,
+XTE J1650-500,star,light curve,orbit,X-ray source,"mass function 2.73, with an error of 20 percent, plus the light curve",not stated,obj_xtej1650_orosz2004,1,
+MAXI J0637-430,none,none,X-ray spectrum,X-ray source,disc spectrum,-,obj_maxij0637_soria2022,1,no orbital velocity
+MAXI J1813-095,none,none,X-ray spectrum,X-ray source,X-ray spectrum fitted with a flow onto a black hole,-,obj_maxij1813_jana2021,1,no orbital velocity
+MAXI J1535-571,none,none,X-ray spectrum,X-ray source,X-ray spectrum fitted with a flow onto a black hole,-,obj_maxij1535_shang,1,no orbital velocity
+H 1743-322,none,none,X-ray spectrum,X-ray source,X-ray spectrum and variability,-,obj_h1743_molla2017,1,no orbital velocity
+Cyg X-1,star,light curve,orbit,X-ray source,mass with companion mass and inclination,3 (Kalogera & Baym 1996),obj_cygx1_orosz2011,2,"mass function 0.244, so the mass rests on the mass of the star"
+LMC X-1,star,light curve,orbit,X-ray source,mass with companion mass and inclination,not stated,obj_lmcx1_orosz2009,2,
+LMC X-3,star,light curve,orbit,X-ray source,mass with inclination and rotation of the companion,not stated,obj_lmcx3_orosz2014,1,
+M33 X-7,star,X-ray eclipse,orbit,X-ray source,mass with companion mass and inclination,not stated,obj_m33x7_orosz2007,11,mass lowered from 15.65 to 11.4 when the star was found to be lighter
+NGC 300 X-1,wind line,X-ray light curve,orbit,X-ray source,mass with companion mass and inclination,not stated,obj_ngc300_crowther2010,1,"the line comes from the wind, it is not shown to follow the star"
+IC 10 X-1,wind line,X-ray eclipse,orbit,X-ray source,"mass function alone (2008), withdrawn by others in 2015",2.9,obj_ic10_laycock2015,2,"Laycock et al.: the mass function is unknown, a neutron star is possible"
+VFTS 243,star,light curve,orbit,one star in the spectrum,companion of at least 8.7 without any light of its own,not stated,det_vfts243,8,
+HD 130298,star,brightness period of 2.8 days,orbit,one star in the spectrum,companion of at least 7.7 whose light should have been seen and is not,3 to 5,obj_hd130298_mahy2022,15,the inclination of 54 degrees holds only if the brightness period is the rotation of the star
+G3425,star,astrometry,orbit,one star in the spectrum,mass with companion mass and inclination,3,obj_g3425_wang2024,4,
+NGC 3201-1,star,none,orbit,one star in the spectrum,minimum mass from velocity and mass of the star,3 (Bombaci 1996),det_giesers2018,5,
+NGC 3201-2,star,none,orbit,one star in the spectrum,minimum mass from velocity and mass of the star,not stated,det_giesers2019,1,
+OGLE-2011-BLG-0462,none,none,lensing,no light from the lens,"mass from the bending and delay of starlight, and no light",not stated,ml_sahu2025,12,an earlier analysis by others allowed 1.6 to 4.4
+Gaia BH1,star,astrometry,orbit,no second light,mass function alone,2.5,obj_gaiabh1_nagarajan,1,
+Gaia BH2,star,astrometry,orbit,no second light,mass function from astrometry,not stated,gaia_bh2,2,the mass function from the velocities alone is 1.33
+Gaia BH3,star,astrometry,orbit,no second light,mass function from astrometry,not stated,gaia_bh3,7,
+Gaia BH4,star,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH5,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH6,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,visible star is a hot subdwarf
+Gaia BH7,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH8,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH9,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH10,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,visible star is a hot subdwarf
+Gaia BH11,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH12,star,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH13,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH14,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH15,star,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH16,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH17,star,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH18,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH19,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH20,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH21,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,visible star is a white dwarf
+Gaia BH22,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH23,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH24,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH25,none,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,
+Gaia BH26,star,astrometry,orbit,no second light,"mass function from astrometry, with the companion taken as dark",selection: companion above 5 and heavier than two stars,gaia_dr4_mazeh,1,

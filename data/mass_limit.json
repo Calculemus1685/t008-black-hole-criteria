@@ -1,0 +1,21 @@
+{
+ "about": "Where the number 3 comes from. Masses in solar masses. Quotes are checked against the cited pdf page.",
+ "with_general_relativity": [
+  {"value": 0.7, "what": "free neutrons (Oppenheimer and Volkoff)", "key": "lim_chamel2013", "page": null},
+  {"value": 3.2, "what": "Rhoades and Ruffini 1974, matter known up to 4.6e14 g/cm3; closed paper, read through Kalogera and Baym", "key": "lim_kalogera1996", "page": 3, "quote": "the equation of state that produces the maximum neutron star mass is the one for which the sound speed is equal to the speed of light"},
+  {"value": 2.9, "what": "matter known up to twice nuclear density", "key": "lim_kalogera1996", "page": 1, "quote": "we obtain a secure upper bound on the neutron star mass equal to 2.9"},
+  {"value": 2.2, "what": "matter known up to four times nuclear density", "key": "lim_kalogera1996", "page": 1, "quote": "in order to reach the lowest possible upper bound of 2.2"},
+  {"value": null, "what": "the equation used", "key": "lim_kalogera1996", "page": 4, "quote": "integrating the general relativistic equation of hydrostatic equilibrium"},
+  {"value": 4.0, "what": "or more, if matter is stiff below nuclear saturation", "key": "lim_2604_03204", "page": 1, "quote": "boost the upper limit of the theoretically possible maximum mass to 4"}
+ ],
+ "without_general_relativity": [
+  {"value": 1.8, "what": "estimate for free, very fast neutrons in Newtonian gravity (order of magnitude)", "key": "lim_chamel2013", "page": 3, "quote": "stable stars can only exist if"},
+  {"value": 5.7, "what": "free neutrons, Newtonian star, full calculation", "key": "lim_eksi2015", "page": 8, "quote": "5.7"},
+  {"value": null, "what": "no limit for matter that cannot be compressed", "key": "lim_chamel2013", "page": 6, "quote": "there is no such limit on the mass of incompressible-fluid stars in Newtonian gravitation"},
+  {"value": null, "what": "conclusion drawn in 1999 for the candidates of the time", "key": "rev_celotti1999", "page": 13, "quote": "all of the present stellar mass black hole candidates could easily be accounted for as neutron stars"}
+ ],
+ "measured": [
+  {"value": 2.35, "error": 0.11, "what": "PSR J0952-0607, heaviest measured neutron star; light-curve model of the heated companion enters", "key": "ns_romani2025", "page": 1, "quote": "an improved measurement of the mass of the neutron star"}
+ ],
+ "older_values_in_the_founding_paper": {"key": "crit_mcclintock1986", "page": 8, "what": "nonrotating 2.0 (realistic), 2.7 (stiffest); rotation at most 20 percent; 3 allowed by general relativity and causality"}
+}

@@ -1,0 +1,133 @@
+{
+ "Sgr A*": {
+  "theta_g_uas": 5.1243314714048225,
+  "S2": {
+   "R_m": 17883597691510.38,
+   "R_au": 119.54446682849998,
+   "R_over_rg": 2818.5082445574785,
+   "mean_density_g_cm3": 3.566300877896653e-07,
+   "newton_escape_speed_over_c": 0.02663822869209167,
+   "period_yr": 16.044683208015126,
+   "cluster": {
+    "density_Msun_pc3": 2634715400910709.5,
+    "evaporation_yr": 916938.7355903782,
+    "collision_yr": 49719659.75697629,
+    "lifetime_yr": 916938.7355903782
+   }
+  },
+  "S29": {
+   "R_m": 15110327444684.854,
+   "R_au": 101.00630024999984,
+   "R_over_rg": 2381.4325962513044,
+   "mean_density_g_cm3": 5.912362144704958e-07,
+   "newton_escape_speed_over_c": 0.028979831162483205,
+   "period_yr": 91.04004326584905,
+   "cluster": {
+    "density_Msun_pc3": 4367940937053781.5,
+    "evaporation_yr": 712145.6011966376,
+    "collision_yr": 32622380.598852705,
+    "lifetime_yr": 712145.6011966376
+   }
+  },
+  "ring": {
+   "R_m": 31760383418.857372,
+   "R_au": 0.21230505000000224,
+   "R_over_rg": 5.005530993288403,
+   "mean_density_g_cm3": 63.66862116881986,
+   "newton_escape_speed_over_c": 0.6321060112562313,
+   "diameter_over_theta_g": 10.011061986576804,
+   "diameter_error": 0.3902948142914933,
+   "cluster": {
+    "density_Msun_pc3": 4.7037168901793515e+23,
+    "evaporation_yr": 68.62566841861424,
+    "collision_yr": 4.644613051769736,
+    "lifetime_yr": 4.644613051769736
+   }
+  },
+  "outer_radius_max_over_theta_g": 8.586485914412853
+ },
+ "M87": {
+  "stars": {
+   "theta_g_uas": 3.6394496938385865,
+   "R_m": 56233839596130.59,
+   "R_au": 375.90000000000396,
+   "R_over_rg": 5.7701031107950165,
+   "mean_density_g_cm3": 1.761846318851738e-05,
+   "newton_escape_speed_over_c": 0.588739548999433,
+   "diameter_over_theta_g": 11.540206221590033,
+   "diameter_error": 1.0810368114426414,
+   "cluster_in_ring": {
+    "density_Msun_pc3": 1.3016186208759462e+17,
+    "evaporation_yr": 131540834.78605093,
+    "collision_yr": 16274940.61406854,
+    "lifetime_yr": 16274940.61406854
+   }
+  },
+  "gas": {
+   "theta_g_uas": 1.9300112012780388,
+   "R_m": 56233839596130.59,
+   "R_au": 375.90000000000396,
+   "R_over_rg": 10.8807658660706,
+   "mean_density_g_cm3": 9.343124418153155e-06,
+   "newton_escape_speed_over_c": 0.4287313734705083,
+   "diameter_over_theta_g": 21.7615317321412,
+   "diameter_error": 5.807699462023421,
+   "cluster_in_ring": {
+    "density_Msun_pc3": 6.902522989493654e+16,
+    "evaporation_yr": 98722544.29836272,
+    "collision_yr": 25579260.467269655,
+    "lifetime_yr": 25579260.467269655
+   }
+  },
+  "stars_only": {
+   "R_m": 2.1422415084240227e+17,
+   "R_au": 1432000.0000000151,
+   "R_over_rg": 21981.345183981015,
+   "mean_density_g_cm3": 3.1868083513449115e-16,
+   "newton_escape_speed_over_c": 0.009538670889907286,
+   "cluster": {
+    "density_Msun_pc3": 2354353.524986745,
+    "evaporation_yr": 30929053659882.26,
+    "collision_yr": 1.9936899289388664e+16,
+    "lifetime_yr": 30929053659882.26
+   }
+  },
+  "theta_g_from_ring_over_stars": 1.0441138962390983,
+  "schwarzschild_shadow_diameter": 10.392304845413264
+ },
+ "GW150914": {
+  "mass_ratio_1": {
+   "m1": 34.460950649911055,
+   "m2": 34.460950649911055,
+   "separation_km": 345.35218390295654,
+   "separation_over_sum_of_schwarzschild_radii": 1.6966987242548406,
+   "orbital_speed_over_c": 0.542853491589865,
+   "mean_density_if_touching_g_cm3": 3177224639547.391
+  },
+  "mass_ratio_4": {
+   "m1": 72.06746603888587,
+   "m2": 18.016866509721467,
+   "separation_km": 377.5949800329769,
+   "separation_over_sum_of_schwarzschild_radii": 1.4193082359296125,
+   "orbital_speed_over_c": 0.5935354194120445,
+   "mean_density_if_touching_g_cm3": 3177224639547.391
+  },
+  "mass_ratio_13": {
+   "m1": 141.88098758250229,
+   "m2": 10.913922121730945,
+   "separation_km": 450.3112036373211,
+   "separation_over_sum_of_schwarzschild_radii": 0.9979381883687027,
+   "orbital_speed_over_c": 0.7078368708542622,
+   "mean_density_if_touching_g_cm3": 3177224639547.391
+  },
+  "neutron_star_pair_total_mass_at_L_M": 5.06,
+  "touching_frequency_hz_two_1e4km_stars": 0.3403608312188443,
+  "chirp_mass_65pct": {
+   "separation_over_sum_of_schwarzschild_radii": 2.2611488998947142
+  },
+  "ringdown": {
+   "cycles_in_one_damping_time": 1.004,
+   "wavelength_over_2pi_over_rg_of_68": 1.8931628436742542
+  }
+ }
+}

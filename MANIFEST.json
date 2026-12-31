@@ -1,0 +1,1037 @@
+{
+ ".github/README.md": {
+  "bytes": 2800,
+  "sha256": "a52db397087130fed8d28f9426dbf91bf2451ff511aa04e46063fddb0a1986a6"
+ },
+ ".gitignore": {
+  "bytes": 162,
+  "sha256": "6321b41b08202fe33cc9b347c34895d9cfdbad3d397ab46238523b448bd304d1"
+ },
+ "ASSUMPTIONS.md": {
+  "bytes": 14175,
+  "sha256": "f7dc86d766988b9dd1e171c08c37c3da9e0574735ede7a1423b57d9199ce0296"
+ },
+ "DISCREPANCIES.md": {
+  "bytes": 12910,
+  "sha256": "da3e4a76b96b38f2be364f2b196ce39b5e3c45ac8c7b5189ef260e8f33930bf5"
+ },
+ "LICENSE": {
+  "bytes": 1103,
+  "sha256": "e80b312f2bdbee8e00ee575d992c12ad9f6d2085cad7021157d9f57ab47088db"
+ },
+ "METHOD.md": {
+  "bytes": 13592,
+  "sha256": "259d992fc74a7f6716e93ec1a6f352137eed87553f4af722f3001477ab1704cc"
+ },
+ "OBJECTIONS.md": {
+  "bytes": 8985,
+  "sha256": "d2de9cfc902607eebc9efb88ef613ac0365c29cb5fd34193e63e265cc3fad0cc"
+ },
+ "README.md": {
+  "bytes": 6255,
+  "sha256": "04ac0522d5d2531160ee59e44778802da43bb2cc22e049bb588b77cd94f05d80"
+ },
+ "code/CHECKSUMS.txt": {
+  "bytes": 7689,
+  "sha256": "eebaf29191dc976b9696f779e695507cac2b9b9c9253601e740f689836b4c3c2"
+ },
+ "code/build_sample.py": {
+  "bytes": 4614,
+  "sha256": "657ed194bba6768f6e9b9dafa9aafd06785e0cfdcefe7f4c30fb3a228c7af174"
+ },
+ "code/build_tables.py": {
+  "bytes": 9797,
+  "sha256": "c668afebf61f6db7d90d90e27f987c7485234c0c98e204df517ac8c4b24ebd35"
+ },
+ "code/burst_sets.py": {
+  "bytes": 3027,
+  "sha256": "65775bddeb5fb43a2777abb387797ec53eb3cf62c36003619fde931fc88cc57b"
+ },
+ "code/bursts.py": {
+  "bytes": 8234,
+  "sha256": "0460216d1aaafd4575ac0e6abb1031d078202fbcff7845f6faac8a1dd2b943b2"
+ },
+ "code/check_masses.py": {
+  "bytes": 1568,
+  "sha256": "a744fe827bf578356b776fcf359651a59885005f80e386f8658e83f58b212642"
+ },
+ "code/check_numbers.py": {
+  "bytes": 4305,
+  "sha256": "3fd161a1759bae4a14a931704bc36a74794529e8d29e18dcbebd114789333f8b"
+ },
+ "code/dated_lists.py": {
+  "bytes": 2446,
+  "sha256": "02b0020f9f7e5f104fd0d0525319f8faa12c05453537a3903655769e36cad83f"
+ },
+ "code/draft_template.tex": {
+  "bytes": 58288,
+  "sha256": "19aa4c2ab7f3b3112a4b7744962190df0ffdea2828392301dcace44648ecea71"
+ },
+ "code/examples.py": {
+  "bytes": 4631,
+  "sha256": "f3e7fff4eee8e64ad6e952503294cebcf3bb27a48afc835a7e6852dced119fa3"
+ },
+ "code/fetch_bursts.py": {
+  "bytes": 3629,
+  "sha256": "6c5d02e46ffd667c17165cb6f9226a0c9d6e109b002635df33366fd34ddf9a83"
+ },
+ "code/fetch_catalogues.py": {
+  "bytes": 3587,
+  "sha256": "3ecc462e8037b9334b3e4bb08478045822ff254c13d8eb75d546d9f57253038c"
+ },
+ "code/fetch_literature.py": {
+  "bytes": 2821,
+  "sha256": "139e4c8a429a4f40a33c10cebffd469f470d78df767defed7fe1fa548a984567"
+ },
+ "code/fetch_references.py": {
+  "bytes": 1615,
+  "sha256": "fa4d059be3af26cc8b4048bfb693343bae5c53777cf182deb2190d23a81d5c40"
+ },
+ "code/figure_inputs.py": {
+  "bytes": 2465,
+  "sha256": "9e2fa29afc3c063692c905c00f2558067394619d459607b9d25d76d9f2e4164e"
+ },
+ "code/gaia_errors.py": {
+  "bytes": 3023,
+  "sha256": "364e2cfcd17efcb2b03f93fcf7908a798d712934d9ba05f68027de77eda34e0c"
+ },
+ "code/gx339.py": {
+  "bytes": 3387,
+  "sha256": "1c6809e7b6abd73b9135701a9f6b87fc9149eb457c1e2ed41ce61a90277c0b8d"
+ },
+ "code/heaviest_neutron_star.py": {
+  "bytes": 2096,
+  "sha256": "29282f669fae8deeebe591012612335cf445d460b5f22a38cde7db0d4ceb8d16"
+ },
+ "code/make_draft.py": {
+  "bytes": 23177,
+  "sha256": "5131f038cd39843f35f239d1c0fe28cdf1c3a383acb957ed4ce3096fe191e030"
+ },
+ "code/make_figures.py": {
+  "bytes": 12732,
+  "sha256": "d8d056dfaa7dbd7048226bbc3d0afd4f404cd220cc8b673c8e0c983f57afadc8"
+ },
+ "code/mass_limits.py": {
+  "bytes": 5020,
+  "sha256": "11cfa407587f026e4e5b084ecaa474f7f43f782e9fbf2e805af07ffa35b3d485"
+ },
+ "code/masses.py": {
+  "bytes": 10946,
+  "sha256": "94a645c33313c23d1250610658a630f75dc7827751f851d95c2e617f0ec1c9f4"
+ },
+ "code/newton_limits.py": {
+  "bytes": 3448,
+  "sha256": "5dae9f0405893b4d61e038691ea6f8c97b087fc00169fdcd1c03a4746b36b86d"
+ },
+ "code/paper_claims.txt": {
+  "bytes": 19520,
+  "sha256": "9a7dd1687f21fdc0b20efc6e71bceb7275818f258005e40abfbdfe9f265b8e01"
+ },
+ "code/parse_blackcat.py": {
+  "bytes": 2160,
+  "sha256": "a5b1ed24fae21107d9f545a85b3c2617c87b7c5125aa92a035724ea1e2831bd5"
+ },
+ "code/quiescence.py": {
+  "bytes": 2338,
+  "sha256": "5dce5b1cedc6b60fcce741203e34b5e538cc62ca41904060fb3d2ea31d4239b9"
+ },
+ "code/quiescence_pairs.py": {
+  "bytes": 5606,
+  "sha256": "d34532be6ae9d0d7ed2ed9a5123e37313979c99cec9bfaeda97aab5d7d2cc22e"
+ },
+ "code/sizes.py": {
+  "bytes": 4313,
+  "sha256": "6b9c945e2cbbfc40c853d32242843abae3c413907b89924086667fb0ec13448d"
+ },
+ "code/sources.csv": {
+  "bytes": 24033,
+  "sha256": "34dc2feff79e83e6f62d975eb3c97c371c9391dcfe6c18accf17714f7e6c4ff8",
+  "columns": [
+   "key",
+   "url",
+   "file",
+   "what"
+  ],
+  "rows": 216
+ },
+ "code/variations_bursts.py": {
+  "bytes": 8440,
+  "sha256": "30d148691147fe5e6627f26712d94819a036acf41f49ddef2aedefa627d758e6"
+ },
+ "code/variations_limits.py": {
+  "bytes": 2587,
+  "sha256": "5110132bb1220fbd7ced36b01255cc7b1cd6592a42bf09f40079b39178734144"
+ },
+ "code/variations_mass.py": {
+  "bytes": 15776,
+  "sha256": "ddf9c242e98799b7c3d572dca0069dafacae36a4c0a57974b3ca05c812216444"
+ },
+ "code/variations_quiescence.py": {
+  "bytes": 6858,
+  "sha256": "8cb81e6d70c597d13175f0c40f02352f9eea57935281418d550cda55a09fc846"
+ },
+ "code/variations_verdict.py": {
+  "bytes": 3268,
+  "sha256": "06830715e63a565f89e30f217f1d52a59363d3cafed1f9319d1d17c0a72d32d7"
+ },
+ "code/verdict.py": {
+  "bytes": 4706,
+  "sha256": "1e32139eefb48e0985a5ab2b9cef95c420779d61f0c87adf991868c94678b4e1"
+ },
+ "data/blackcat.csv": {
+  "bytes": 28254,
+  "sha256": "e0f5e06337087b8fca8132b90225ed8845659cc895c6f17c1594fc47928d5660",
+  "columns": [
+   "id",
+   "name",
+   "year",
+   "confirmed",
+   "P_orb_h",
+   "K2_km_s",
+   "f_Msun",
+   "M1_Msun",
+   "q",
+   "i_deg",
+   "vsini_km_s",
+   "distance_kpc",
+   "notes"
+  ],
+  "rows": 75
+ },
+ "data/burst_sources.json": {
+  "bytes": 8955,
+  "sha256": "7cb9acaf7bd7231d9b7bad6014ba1a95b95918110ea31f0bc8a48ebe81f0a416",
+  "keys": [
+   "about",
+   "sources",
+   "remillard_tables"
+  ]
+ },
+ "data/candidates.csv": {
+  "bytes": 4543,
+  "sha256": "a8e0080e65a99c46d04722b8dd8a7d75fc9ea3ab7fef889b83192622d3ebac65",
+  "columns": [
+   "object",
+   "reason",
+   "source",
+   "pdf_page",
+   "remark"
+  ],
+  "rows": 65
+ },
+ "data/check_sample.json": {
+  "bytes": 1314,
+  "sha256": "a50d69529953047d1ed65d4d33b0b91bcd448821250278c4230ac3324901b543",
+  "keys": [
+   "seed",
+   "rule",
+   "order",
+   "order_gaia_dr4"
+  ]
+ },
+ "data/criteria.json": {
+  "bytes": 7454,
+  "sha256": "f74493acd680cf4f08d04f96abc1315090c8b6675181a25f4f322b0972d2128f",
+  "keys": [
+   "about",
+   "criteria"
+  ]
+ },
+ "data/dated_lists.json": {
+  "bytes": 4473,
+  "sha256": "3ca60bdd9dd4cca13a23597a67b0363791ed6bb5df35aa979e741c51e946e8a6",
+  "keys": [
+   "lists",
+   "after_2015_in_blackcat",
+   "confirmed_after_2016_in_blackcat",
+   "reclassified",
+   "disputed",
+   "gaia_dr4"
+  ]
+ },
+ "data/download_log.json": {
+  "bytes": 112581,
+  "sha256": "5b3d720686e1033edb80d6465eb634c1e5e9c5890843f5f4d3cfa381fa5cbe81",
+  "keys": [
+   "blackcat_list",
+   "blackcat_references",
+   "catnoir_table",
+   "catnoir_version",
+   "catnoir_index_js",
+   "vizier_blackcat_2016",
+   "blackcat_01",
+   "blackcat_02",
+   "blackcat_03",
+   "blackcat_04",
+   "blackcat_05",
+   "blackcat_06",
+   "blackcat_07",
+   "blackcat_08",
+   "blackcat_09",
+   "blackcat_10",
+   "blackcat_11",
+   "blackcat_12",
+   "blackcat_13",
+   "blackcat_14",
+   "blackcat_15",
+   "blackcat_16",
+   "blackcat_17",
+   "blackcat_18",
+   "blackcat_19",
+   "blackcat_20",
+   "blackcat_21",
+   "blackcat_22",
+   "blackcat_23",
+   "blackcat_24",
+   "blackcat_25",
+   "blackcat_26",
+   "blackcat_27",
+   "blackcat_28",
+   "blackcat_29",
+   "blackcat_30",
+   "blackcat_31",
+   "blackcat_32",
+   "blackcat_33",
+   "blackcat_34"
+  ]
+ },
+ "data/evidence.csv": {
+  "bytes": 11987,
+  "sha256": "c54de76881be4fff9ee9f3de2b73450ba85d5ecb321bc37bfbf69ae8d1eded14",
+  "columns": [
+   "object",
+   "velocity_from",
+   "inclination_from",
+   "mass_from",
+   "dark_and_compact",
+   "deciding_step",
+   "limit_named",
+   "source",
+   "pdf_page",
+   "remark"
+  ],
+  "rows": 68
+ },
+ "data/examples.json": {
+  "bytes": 4317,
+  "sha256": "35c1ce38a4e8c3ea5655eff2bd4d4a83d5eca075d9962c3f349b1b9548886ac0",
+  "keys": [
+   "about",
+   "Sgr A*",
+   "M87",
+   "GW150914"
+  ]
+ },
+ "data/gaia_bh1_velocities.csv": {
+  "bytes": 1233,
+  "sha256": "4f0a8bfdedcb74bc13248b1dd95e0beeb0783bd3c9d749ca71c7e32cf2b5fe7e",
+  "columns": [
+   "hjd_utc",
+   "rv_km_s",
+   "error_km_s",
+   "instrument"
+  ],
+  "rows": 41
+ },
+ "data/mass_limit.json": {
+  "bytes": 2596,
+  "sha256": "18cf3416b1ba7f29f46367a0520ad142ed4776d03fe97cc2f51e256e57afc2d5",
+  "keys": [
+   "about",
+   "with_general_relativity",
+   "without_general_relativity",
+   "measured",
+   "older_values_in_the_founding_paper"
+  ]
+ },
+ "data/neutron_star_masses.csv": {
+  "bytes": 4376,
+  "sha256": "bef29274976b8ef25268a1f8d9e27fdd52fe68c3b662f0f27964672fb32ccabf",
+  "columns": [
+   "object",
+   "kind",
+   "mass_msun",
+   "error_msun",
+   "pdf_page"
+  ],
+  "rows": 125
+ },
+ "data/objects.csv": {
+  "bytes": 6168,
+  "sha256": "c8bc29778f98b3c8dabdb2cc44f4a19f1a0dbc803516a1a01c1ac636c249054c",
+  "columns": [
+   "object",
+   "galaxy",
+   "main",
+   "catnoir",
+   "nambena",
+   "blackcat",
+   "watchdog"
+  ],
+  "rows": 133
+ },
+ "data/orbit_values.csv": {
+  "bytes": 24365,
+  "sha256": "6d061394052e449ddd05dfe67b3e42145763cb8fd54a9dc1a0ea1cd8346bac5e",
+  "columns": [
+   "object",
+   "quantity",
+   "printed",
+   "unit",
+   "source",
+   "pdf_page",
+   "note"
+  ],
+  "rows": 430
+ },
+ "data/quiescence.json": {
+  "bytes": 3493,
+  "sha256": "c1aa212a89fd1a33843a376c54da5776e72009b76adfb716436515d4cb387dfe",
+  "keys": [
+   "about",
+   "nm08",
+   "counter_cases"
+  ]
+ },
+ "data/references.json": {
+  "bytes": 168413,
+  "sha256": "484e7b1500eab7d40dfb493755e6d08f58caaa3b6aa316212a3cad254fa1eca0",
+  "keys": [
+   "cat_blackcat2016",
+   "cat_rocha2026",
+   "cat_nambena2026",
+   "cat_2301_07780",
+   "cat_watchdog",
+   "rev_casares2014",
+   "rev_casares2017",
+   "rev_2606_19952",
+   "rev_cardosopani",
+   "rev_bambi2025",
+   "rev_narayan_mcclintock2013",
+   "rev_casares2006",
+   "rev_remillard2006",
+   "rev_2311_15778",
+   "rev_celotti1999",
+   "hor_narayanheyl2002",
+   "hor_narayanheyl_conf",
+   "hor_abramowicz2002",
+   "hor_narayan2003",
+   "hor_tournear2003",
+   "hor_remillard2006",
+   "hor_done2003",
+   "hor_0510162",
+   "hor_garcia2001",
+   "hor_narayan2008",
+   "hor_lasota_xnovae",
+   "hor_broderick2009",
+   "hor_broderick2015",
+   "hor_carballo2023",
+   "hor_carballo2022",
+   "hor_lu2017",
+   "lim_kalogera1996",
+   "lim_2604_03204",
+   "lim_astashenok2021",
+   "lim_fR_1602_03880",
+   "lim_chamel2013",
+   "lim_koranda1997",
+   "lim_2209_08101",
+   "ns_romani2022",
+   "ns_romani2025"
+  ]
+ },
+ "paper/figures/limit.png": {
+  "bytes": 57650,
+  "sha256": "0ca23dd61ff714968c065a476fd7ae1eb963f9b78ef0e0725da766de91f338e6"
+ },
+ "paper/figures/masses.png": {
+  "bytes": 201920,
+  "sha256": "b1bdcfc69124ec181a755b71527de89b9a2785bd7e35cdd120e43925edf6da2a"
+ },
+ "paper/figures/quiescence.png": {
+  "bytes": 46864,
+  "sha256": "b2481c66d9bec840d31a48edcd65b8223838988902dd9e0a92dce1f6d38cc30c"
+ },
+ "paper/figures/velocity.png": {
+  "bytes": 65063,
+  "sha256": "d513cb9d8df95c82e4b993b08a11eecbd360230638f9d09ed28839c0dc901dc3"
+ },
+ "paper/paper.md": {
+  "bytes": 89611,
+  "sha256": "7c092700799ff1525851f690e5281d96c26f3a3d75641a6c589c698350916cf1"
+ },
+ "paper/paper.pdf": {
+  "bytes": 577228,
+  "sha256": "81f89994941b2b68b4246a68fbd4c2987f413c61b9b6aaad2a431d1a70885175"
+ },
+ "paper/paper.tex": {
+  "bytes": 95440,
+  "sha256": "093a2c1be56ab033f9ea7b589a9f6916d9820d6930acc3a0fec8d5fdbac71d12"
+ },
+ "paper.json": {
+  "bytes": 6231,
+  "sha256": "d32e178f7ee90bbcae41e7771e90b5b7a04ee20da0c87774893a447dd25bd6e5",
+  "keys": [
+   "title",
+   "date",
+   "version_of",
+   "authors",
+   "produced_with",
+   "responsible_researcher",
+   "contact",
+   "repository",
+   "review",
+   "review_verdicts",
+   "field",
+   "further_fields",
+   "keywords",
+   "licence",
+   "method",
+   "environment",
+   "recompute",
+   "data",
+   "findings",
+   "not_included"
+  ]
+ },
+ "report/REPLY.md": {
+  "bytes": 9937,
+  "sha256": "ae91c6dafdf853ec2299804c030f79c5081809439848b75e686a417b53f38400"
+ },
+ "results/burst_models.csv": {
+  "bytes": 8862,
+  "sha256": "c006340aaed3f4fb963099744bf5db4d07ce1da9319a74ca4e15e22b2dbce29c",
+  "columns": [
+   "radius_over_schwarzschild_radius",
+   "curve",
+   "log10_L_over_LEdd",
+   "bursts_per_second"
+  ],
+  "rows": 389
+ },
+ "results/burst_objects.csv": {
+  "bytes": 2529,
+  "sha256": "8900f4795f5e8c42265afb6ee21e50bd2c37c0ab228c616314f3ebc51c82d2f3",
+  "columns": [
+   "object",
+   "kind",
+   "searched_ks",
+   "listed_ks",
+   "scale",
+   "ks_at_-2.5_to_0",
+   "share_without_monitor_data",
+   "seen",
+   "expected_A",
+   "expected_B",
+   "expected_A_L_x0.5",
+   "expected_B_L_x0.5",
+   "expected_A_L_x2.0",
+   "expected_B_L_x2.0",
+   "meets_B1_A",
+   "meets_B1_B"
+  ],
+  "rows": 25
+ },
+ "results/burst_sets.json": {
+  "bytes": 4427,
+  "sha256": "03fdb659309eb8b3980142dba2fdea9022e34eb9aff0a2269a581fc309ab83da",
+  "keys": [
+   "rates",
+   "every_main_rate",
+   "every_rate",
+   "GRS_1915+105",
+   "sum_main",
+   "sum_stress",
+   "chance_mixture_main",
+   "chance_mixture_stress",
+   "single_object"
+  ]
+ },
+ "results/bursts.json": {
+  "bytes": 1902,
+  "sha256": "96fce46ba2cbaf27ddd76a5f356f5fb5d470ed344da28bf3badcb24f58081424",
+  "keys": [
+   "published",
+   "crab_counts",
+   "rate_curve_per_hour",
+   "rate_B_per_hour",
+   "candidates",
+   "test_neutron_stars"
+  ]
+ },
+ "results/check_sample.csv": {
+  "bytes": 5114,
+  "sha256": "37902f2605cf480cdcd3e4b84cb04b0901d5d2e731422f7a4131a6a1a8868c76",
+  "columns": [
+   "object",
+   "quantity",
+   "catnoir",
+   "original",
+   "original_source",
+   "verdict"
+  ],
+  "rows": 60
+ },
+ "results/classes.csv": {
+  "bytes": 13040,
+  "sha256": "d131a8eac2c971fc09939955121a8ff61d57d72e0ea5ab4db33bac967865d17c",
+  "columns": [
+   "object",
+   "galaxy",
+   "new_gaia",
+   "class_L_M",
+   "class_L_M_0740",
+   "class_L_T",
+   "class_L_T_2.2",
+   "class_L_T_2.9",
+   "class_L_T_3.2",
+   "class_L_T_4.0",
+   "class_L_N1",
+   "class_L_N2_1nuc",
+   "class_L_N2_2nuc",
+   "M_3K_p05",
+   "M_3K_median",
+   "M_3K_p95",
+   "prob_L_M",
+   "prob_L_T",
+   "prob_L_N1",
+   "note",
+   "f_p05",
+   "f_median",
+   "f_p95",
+   "M_2q_p05",
+   "M_2q_median",
+   "M_2q_p95",
+   "M_2i_p05",
+   "M_2i_median",
+   "M_2i_p95",
+   "M_3d_p05",
+   "M_3d_median",
+   "M_3d_p95",
+   "M_3j_p05",
+   "M_3j_median",
+   "M_3j_p95",
+   "fa_p05",
+   "fa_median",
+   "fa_p95",
+   "M_3x_p05",
+   "M_3x_median",
+   "M_3x_p95",
+   "M_3L_p05",
+   "M_3L_median",
+   "M_3L_p95"
+  ],
+  "rows": 68
+ },
+ "results/counts.json": {
+  "bytes": 11879,
+  "sha256": "2677a50d9f2581eed95b2f5e7866c01bbf2a9120154e7bf1bcfecff1f227fbb1",
+  "keys": [
+   "limits",
+   "level",
+   "candidates_without_mass_milky_way",
+   "counts",
+   "O2_milky_way",
+   "S2_milky_way",
+   "O2_milky_way_without_new_gaia",
+   "S2_milky_way_without_new_gaia"
+  ]
+ },
+ "results/dated_lists.csv": {
+  "bytes": 8799,
+  "sha256": "82686943898f2a3ec867c0998fc65140629c36b18010e65c982f6844698c1f73",
+  "columns": [
+   "list",
+   "object",
+   "state_2026",
+   "class_L_M"
+  ],
+  "rows": 164
+ },
+ "results/dated_lists.json": {
+  "bytes": 2022,
+  "sha256": "8cc08291b015bff612f7b166ea27699d6781e53ab0e012a7a968d6f941a940f1",
+  "keys": [
+   "1998 orbit (van Paradijs, Table 2)",
+   "1998 X-ray only (van Paradijs, Table 3 without Table 2)",
+   "2016 WATCHDOG A",
+   "2016 WATCHDOG B",
+   "2016 WATCHDOG C",
+   "2016 BlackCAT dynamical",
+   "2016 BlackCAT candidates",
+   "gaia_dr4",
+   "class_1_or_2_later_with_surface"
+  ]
+ },
+ "results/examples.json": {
+  "bytes": 4286,
+  "sha256": "f71c1ec48a7546a30eeb902ba655095ffeb088aa995b8be8dd33c9814a5ac3e3",
+  "keys": [
+   "Sgr A*",
+   "M87",
+   "GW150914"
+  ]
+ },
+ "results/figure_values.json": {
+  "bytes": 738,
+  "sha256": "b802274b5288c71c523ee92144bcfe9091c070bc719f69dee838ea0f65831bac",
+  "keys": [
+   "gaia_bh1",
+   "neutron_stars",
+   "masses"
+  ]
+ },
+ "results/gaia_errors.json": {
+  "bytes": 3596,
+  "sha256": "debb520d33b450b11f1db5d62cfb729803b1bba9e1699194352e743a1ff20681",
+  "keys": [
+   "variations",
+   "printed_masses_sigma_above_limit",
+   "smallest",
+   "n_above_1.645_sigma"
+  ]
+ },
+ "results/gx339.json": {
+  "bytes": 4831,
+  "sha256": "b3e87803e84a9f181b18d6edec3f5ea6b9b48ef7761ec5e2ffc2399ab7b41891",
+  "keys": [
+   "central_values",
+   "weightings"
+  ]
+ },
+ "results/heaviest_neutron_star.json": {
+  "bytes": 1041,
+  "sha256": "8ccafb67fa7f93e68a90b6a447c96f6f90c9123e90564598c954d3720328b906",
+  "keys": [
+   "J0952-0607 2.35",
+   "B1957+20 2.4",
+   "J1748-2021B 2.548",
+   "J1748-2021B 2.74"
+  ]
+ },
+ "results/limit_scan.csv": {
+  "bytes": 8182,
+  "sha256": "9b1e1f2ede8e97d94bf67878ee031620b5f8c0858653ffea92dcf07f44a9a165",
+  "columns": [
+   "limit_msun",
+   "all_class_1",
+   "all_class_2",
+   "all_class_3",
+   "all_class_4",
+   "all_class_5",
+   "all_heavy",
+   "old_class_1",
+   "old_class_2",
+   "old_class_3",
+   "old_class_4",
+   "old_class_5",
+   "old_heavy",
+   "O2_share"
+  ],
+  "rows": 201
+ },
+ "results/main_sample.csv": {
+  "bytes": 29468,
+  "sha256": "953fa067b424f9dc848c1f248001cd4393148a8b1b82814daf1394aff13607af",
+  "columns": [
+   "object",
+   "galaxy",
+   "P_d",
+   "P_source",
+   "K_km_s",
+   "K_source",
+   "e",
+   "e_source",
+   "f_Msun",
+   "f_source",
+   "fa_Msun",
+   "fa_source",
+   "plx_mas",
+   "plx_source",
+   "a0_mas",
+   "a0_source",
+   "i_deg",
+   "i_source",
+   "q",
+   "q_source",
+   "Q",
+   "Q_source",
+   "M2_Msun",
+   "M2_source",
+   "Mmin_Msun",
+   "Mmin_source",
+   "M_Msun",
+   "M_source",
+   "other_values",
+   "velocity_from",
+   "inclination_from",
+   "mass_from",
+   "dark_and_compact",
+   "deciding_step",
+   "limit_named",
+   "remark",
+   "deciding_source"
+  ],
+  "rows": 68
+ },
+ "results/mass_check.csv": {
+  "bytes": 4080,
+  "sha256": "391067e35ea336377ea8a7eefbdf046517a3217b5b3c99b9657968342a08fd6a",
+  "columns": [
+   "object",
+   "way",
+   "recomputed",
+   "p16",
+   "p84",
+   "printed",
+   "source",
+   "ranges_overlap"
+  ],
+  "rows": 61
+ },
+ "results/mass_functions.csv": {
+  "bytes": 3546,
+  "sha256": "12ddb9ec1777c5b907f6fc29ba5babed29a09be591fd8423f56c0686c0f7daf7",
+  "columns": [
+   "object",
+   "quantity",
+   "recomputed",
+   "minus",
+   "plus",
+   "p05",
+   "printed",
+   "difference",
+   "agrees"
+  ],
+  "rows": 64
+ },
+ "results/mass_limits.json": {
+  "bytes": 7144,
+  "sha256": "c8ab09ec1642b017ddaf62655c7c1454d55c98eefc76e33089fac36003fc2e66",
+  "keys": [
+   "units",
+   "chandrasekhar_free_neutrons_newton",
+   "omega_n3",
+   "stars"
+  ]
+ },
+ "results/newton_limits.json": {
+  "bytes": 2150,
+  "sha256": "c8042d6ee911d754e83006d514e1df2e4c426aab3ca2b290dc941c184eb89557",
+  "entries": 6
+ },
+ "results/paper_numbers.json": {
+  "bytes": 43822,
+  "sha256": "1d3d1e64f013a50fcdab69607ea847d1db691f84d9b5b5afcdb15ebadc7ae58c",
+  "keys": [
+   "sample_main",
+   "sample_old",
+   "sample_new_gaia",
+   "sample_other_galaxies",
+   "entries_all",
+   "candidates",
+   "heavy_LM",
+   "heavy_LM_old",
+   "class1_LM",
+   "class1_LM_old",
+   "class1s",
+   "class1a",
+   "class2",
+   "class2q",
+   "class2i",
+   "class3",
+   "class3K",
+   "class3x",
+   "class3L",
+   "class4",
+   "class5",
+   "gaia_class1",
+   "gaia_class2",
+   "ext_class2",
+   "ext_class3",
+   "heavy_LT",
+   "heavy_LT_old",
+   "class1_LT",
+   "class1_LT_old",
+   "heavy_2.2",
+   "heavy_2.9",
+   "heavy_3.2",
+   "heavy_4.0",
+   "heavy_LN1",
+   "heavy_LN1_old",
+   "class1_LN1",
+   "class1_LN1_old",
+   "heavy_LN2_1",
+   "heavy_LN2_2",
+   "heavy_share"
+  ]
+ },
+ "results/quiescence.json": {
+  "bytes": 4703,
+  "sha256": "3c0e90fb962ca8758e65ce21adc62b468d68193f05aace60bb9f07b996803b12",
+  "keys": [
+   "neutron_stars",
+   "candidates",
+   "n_meets",
+   "n_meets_heavier_than_L_M",
+   "n_meets_x1.5",
+   "n_meets_x3",
+   "n_meets_x1.5_heavier",
+   "n_meets_x3_heavier",
+   "n_compared",
+   "exceptions"
+  ]
+ },
+ "results/quiescence_pairs.json": {
+  "bytes": 5374,
+  "sha256": "bf88e00c056459ec6861aaf70370c096316c5e21aa67b861108726fffacd7a4f",
+  "keys": [
+   "tally",
+   "pairs_2008",
+   "pairs_2014",
+   "any_evidence_2008_no_open_pair",
+   "any_evidence_both_no_open_pair",
+   "S1_recalculated",
+   "swift_j1357_period",
+   "mxb_1659",
+   "independent_errors_dex"
+  ]
+ },
+ "results/sizes.csv": {
+  "bytes": 4043,
+  "sha256": "e112b857fc52053702adcbd02372d3fa339a657506b4264835018f8bddd96863",
+  "columns": [
+   "object",
+   "class_L_M",
+   "M",
+   "dark_evidence",
+   "closest_approach_Rsun",
+   "closest_approach_rg",
+   "roche_lobe_Rsun",
+   "roche_lobe_rg",
+   "oscillation_Hz",
+   "oscillation_radius_rg",
+   "oscillation_radius_km"
+  ],
+  "rows": 65
+ },
+ "results/sizes.json": {
+  "bytes": 1162,
+  "sha256": "1d5dbe3cc57f354450a0deea3f084a6b47cfc6eef9cb22e2554603405c4271c6",
+  "keys": [
+   "n_classes_1_to_3",
+   "without_evidence_of_darkness",
+   "by_kind_of_evidence",
+   "no_size",
+   "xray_closest_approach_Rsun",
+   "xray_closest_approach_rg",
+   "xray_roche_lobe_Rsun",
+   "xray_roche_lobe_rg",
+   "no_light_closest_approach_Rsun",
+   "no_light_closest_approach_rg",
+   "oscillation"
+  ]
+ },
+ "results/value_check.csv": {
+  "bytes": 34934,
+  "sha256": "fa6c0effa5f5576cfa1daa0b9af5c7c6a5a21cd05eaf6d200d183f37f96848bb",
+  "columns": [
+   "object",
+   "quantity",
+   "printed",
+   "unit",
+   "source",
+   "pdf_page",
+   "note",
+   "kind",
+   "value",
+   "plus_or_upper",
+   "minus_or_lower",
+   "check"
+  ],
+  "rows": 430
+ },
+ "results/variations_bursts.json": {
+  "bytes": 22061,
+  "sha256": "e760d15c4965ca220d08f8e59ea257bbec8bde62ad59fbd7e52673bd5de14df3",
+  "keys": [
+   "check_of_reading",
+   "variations",
+   "summary",
+   "neutron_stars_seen_A_B",
+   "candidate_masses"
+  ]
+ },
+ "results/variations_limits.json": {
+  "bytes": 1956,
+  "sha256": "c2203a892694ecfcd62f27c41e5ab822352032bdf64f0abfe05bcf93dbc0034f",
+  "keys": [
+   "stars",
+   "incompressible"
+  ]
+ },
+ "results/variations_mass.json": {
+  "bytes": 38389,
+  "sha256": "8509a85f6e02044d3b70b0f73d0f4b19618b4bd1b490d4cb4a280866e0cf47b2",
+  "keys": [
+   "summary",
+   "variations",
+   "objects_that_change_side",
+   "limit",
+   "GX_339-4_share_and_median_mass_by_inclination",
+   "isotropic_share_above_limit",
+   "O2_other_lists"
+  ]
+ },
+ "results/variations_quiescence.json": {
+  "bytes": 15573,
+  "sha256": "bed49e7da94faecde1e231100b220048328349ff6134ca2f77bb01639e67c11a",
+  "keys": [
+   "source",
+   "neutron_stars_2014",
+   "candidates_2014",
+   "points_left_out",
+   "judgement",
+   "without_periods"
+  ]
+ },
+ "results/variations_verdict.json": {
+  "bytes": 6042,
+  "sha256": "a59038fac878b69e5c04b01527ca0d070986eef42bb9a31e5652e171684a5d7d",
+  "keys": [
+   "S2_by_group",
+   "S2_all_objects_two_thirds_in",
+   "S2_all_objects_of",
+   "S2_old_two_thirds_in",
+   "B1_objects",
+   "B1_always",
+   "B1_heavy_body",
+   "B1_sum_range_without_divided_by_ten",
+   "B2_objects",
+   "horizon_evidence",
+   "heavy_without_any_horizon_evidence"
+  ]
+ },
+ "results/verdict.json": {
+  "bytes": 3457,
+  "sha256": "14c12c967a831e9d3f890db1a8cdab0bc634979dec5f6b295d30f499ccd5b6f3",
+  "keys": [
+   "edge_cases",
+   "S2",
+   "criteria",
+   "S1",
+   "O1",
+   "O2",
+   "objects_with_horizon_evidence",
+   "statement_A",
+   "statement_B"
+  ]
+ },
+ "review/reply.md": {
+  "bytes": 9937,
+  "sha256": "ae91c6dafdf853ec2299804c030f79c5081809439848b75e686a417b53f38400"
+ },
+ "review/review.md": {
+  "bytes": 11534,
+  "sha256": "26abee9318b5d251690e0c0da0468b168ec39d7dfb38f73e46672ea2a6401e40"
+ }
+}

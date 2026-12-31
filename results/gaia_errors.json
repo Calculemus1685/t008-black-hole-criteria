@@ -1,0 +1,238 @@
+{
+ "variations": {
+  "as in masses.py": {
+   "class_1": 21,
+   "heavy": 23,
+   "class_2": [
+    "Gaia BH4",
+    "Gaia BH13"
+   ],
+   "not_heavy": [],
+   "BH13": [
+    0.94795,
+    1.0
+   ],
+   "BH4": [
+    0.873375,
+    0.97222
+   ]
+  },
+  "correlation -1.0": {
+   "class_1": 21,
+   "heavy": 23,
+   "class_2": [
+    "Gaia BH4",
+    "Gaia BH13"
+   ],
+   "not_heavy": [],
+   "BH13": [
+    0.895515,
+    0.99998
+   ],
+   "BH4": [
+    0.862245,
+    0.967305
+   ]
+  },
+  "correlation -0.5": {
+   "class_1": 21,
+   "heavy": 23,
+   "class_2": [
+    "Gaia BH4",
+    "Gaia BH13"
+   ],
+   "not_heavy": [],
+   "BH13": [
+    0.919965,
+    1.0
+   ],
+   "BH4": [
+    0.86767,
+    0.970005
+   ]
+  },
+  "correlation +0.5": {
+   "class_1": 22,
+   "heavy": 23,
+   "class_2": [
+    "Gaia BH4"
+   ],
+   "not_heavy": [],
+   "BH13": [
+    0.977165,
+    1.0
+   ],
+   "BH4": [
+    0.8791,
+    0.974545
+   ]
+  },
+  "correlation +1.0": {
+   "class_1": 22,
+   "heavy": 23,
+   "class_2": [
+    "Gaia BH4"
+   ],
+   "not_heavy": [],
+   "BH13": [
+    0.99793,
+    1.0
+   ],
+   "BH4": [
+    0.884345,
+    0.977465
+   ]
+  },
+  "parallaxes -0.020 mas": {
+   "class_1": 22,
+   "heavy": 23,
+   "class_2": [
+    "Gaia BH4"
+   ],
+   "not_heavy": [],
+   "BH13": [
+    0.98032,
+    1.0
+   ],
+   "BH4": [
+    0.884355,
+    0.974845
+   ]
+  },
+  "parallaxes -0.007 mas": {
+   "class_1": 22,
+   "heavy": 23,
+   "class_2": [
+    "Gaia BH4"
+   ],
+   "not_heavy": [],
+   "BH13": [
+    0.962495,
+    1.0
+   ],
+   "BH4": [
+    0.877265,
+    0.973115
+   ]
+  },
+  "parallaxes +0.007 mas": {
+   "class_1": 21,
+   "heavy": 23,
+   "class_2": [
+    "Gaia BH4",
+    "Gaia BH13"
+   ],
+   "not_heavy": [],
+   "BH13": [
+    0.92946,
+    1.0
+   ],
+   "BH4": [
+    0.86941,
+    0.971315
+   ]
+  },
+  "parallaxes +0.020 mas": {
+   "class_1": 21,
+   "heavy": 23,
+   "class_2": [
+    "Gaia BH4",
+    "Gaia BH13"
+   ],
+   "not_heavy": [],
+   "BH13": [
+    0.882425,
+    1.0
+   ],
+   "BH4": [
+    0.86181,
+    0.96957
+   ]
+  },
+  "parallaxes +0.040 mas": {
+   "class_1": 21,
+   "heavy": 23,
+   "class_2": [
+    "Gaia BH4",
+    "Gaia BH13"
+   ],
+   "not_heavy": [],
+   "BH13": [
+    0.772545,
+    1.0
+   ],
+   "BH4": [
+    0.849505,
+    0.96674
+   ]
+  },
+  "errors doubled": {
+   "class_1": 18,
+   "heavy": 22,
+   "class_2": [
+    "Gaia BH5",
+    "Gaia BH6",
+    "Gaia BH13",
+    "Gaia BH23"
+   ],
+   "not_heavy": [
+    "Gaia BH4"
+   ],
+   "BH13": [
+    0.792555,
+    0.996115
+   ],
+   "BH4": [
+    0.716385,
+    0.83114
+   ]
+  },
+  "correlation -1.0, parallaxes +0.020 mas": {
+   "class_1": 21,
+   "heavy": 23,
+   "class_2": [
+    "Gaia BH4",
+    "Gaia BH13"
+   ],
+   "not_heavy": [],
+   "BH13": [
+    0.820325,
+    0.9999
+   ],
+   "BH4": [
+    0.850015,
+    0.96433
+   ]
+  }
+ },
+ "printed_masses_sigma_above_limit": {
+  "Gaia BH4": 22.710892857142856,
+  "Gaia BH5": 2.14771875,
+  "Gaia BH6": 4.629968152866242,
+  "Gaia BH7": 7.4962101910828025,
+  "Gaia BH8": 13.900081967213113,
+  "Gaia BH9": 3.318556034482759,
+  "Gaia BH10": 4.2327,
+  "Gaia BH11": 5.8033152173913045,
+  "Gaia BH12": 16.753780487804878,
+  "Gaia BH13": 3.1809545454545454,
+  "Gaia BH14": 9.875410958904109,
+  "Gaia BH15": 20.511205882352943,
+  "Gaia BH16": 5.748920454545454,
+  "Gaia BH17": 4.100038759689922,
+  "Gaia BH18": 21.616249999999997,
+  "Gaia BH19": 6.847045454545454,
+  "Gaia BH20": 7.449366197183099,
+  "Gaia BH21": 10.560342465753424,
+  "Gaia BH22": 5.398342696629213,
+  "Gaia BH23": 2.7859831460674154,
+  "Gaia BH24": 5.86641592920354,
+  "Gaia BH25": 7.932868852459017,
+  "Gaia BH26": 7.087405063291139
+ },
+ "smallest": [
+  "Gaia BH5",
+  2.14771875
+ ],
+ "n_above_1.645_sigma": 23
+}

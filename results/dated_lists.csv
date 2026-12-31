@@ -1,0 +1,165 @@
+list,object,state_2026,class_L_M
+"1998 orbit (van Paradijs, Table 2)",Cyg X-1,"mass, class 1 or 2",2q
+"1998 orbit (van Paradijs, Table 2)",LMC X-3,"mass, class 1 or 2",2q
+"1998 orbit (van Paradijs, Table 2)",LMC X-1,"mass, class 1 or 2",2q
+"1998 orbit (van Paradijs, Table 2)",A0620-00,"mass, class 1 or 2",1s
+"1998 orbit (van Paradijs, Table 2)",V404 Cyg,"mass, class 1 or 2",1s
+"1998 orbit (van Paradijs, Table 2)",GS 1124-684,"mass, class 1 or 2",1s
+"1998 orbit (van Paradijs, Table 2)",GRO J0422+32,"orbit, limit not passed",4
+"1998 orbit (van Paradijs, Table 2)",GRO J1655-40,"mass, class 1 or 2",1s
+"1998 orbit (van Paradijs, Table 2)",GS 2000+251,"mass, class 1 or 2",1s
+"1998 orbit (van Paradijs, Table 2)",H 1705-250,"mass, class 1 or 2",1s
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",GRS 1009-45,"mass, class 1 or 2",1s
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",GS 1354-64,"mass, class 1 or 2",1s
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",3A 1524-617,"mass, class 3 only",3K
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",4U 1543-475,"mass, class 1 or 2",2i
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",4U 1630-472,open,
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",GX 339-4,"mass, class 1 or 2",2i
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",GRS 1716-249,"mass, class 3 only",3K
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",GRS 1730-312,open,
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",GRS 1737-31,open,
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",1E 1740.7-2942,open,
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",H 1743-322,"mass, class 3 only",3x
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",SLX 1746-331,open,
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",4U 1755-338,open,
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",GRS 1758-258,open,
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",GS 1826-238,surface,
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",EXO 1846-031,open,
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",GRS 1915+105,"mass, class 1 or 2",1s
+"1998 X-ray only (van Paradijs, Table 3 without Table 2)",4U 1957+115,open,
+2016 WATCHDOG A,4U 1543-475,"mass, class 1 or 2",2i
+2016 WATCHDOG A,A0620-00,"mass, class 1 or 2",1s
+2016 WATCHDOG A,Cyg X-1,"mass, class 1 or 2",2q
+2016 WATCHDOG A,GRO J0422+32,"orbit, limit not passed",4
+2016 WATCHDOG A,GRO J1655-40,"mass, class 1 or 2",1s
+2016 WATCHDOG A,GRS 1009-45,"mass, class 1 or 2",1s
+2016 WATCHDOG A,GRS 1915+105,"mass, class 1 or 2",1s
+2016 WATCHDOG A,GS 1124-684,"mass, class 1 or 2",1s
+2016 WATCHDOG A,GS 1354-64,"mass, class 1 or 2",1s
+2016 WATCHDOG A,GS 2000+251,"mass, class 1 or 2",1s
+2016 WATCHDOG A,GX 339-4,"mass, class 1 or 2",2i
+2016 WATCHDOG A,H 1705-250,"mass, class 1 or 2",1s
+2016 WATCHDOG A,LMC X-1,"mass, class 1 or 2",2q
+2016 WATCHDOG A,LMC X-3,"mass, class 1 or 2",2q
+2016 WATCHDOG A,Swift J1357.2-0933,"mass, class 3 only",3K
+2016 WATCHDOG A,V404 Cyg,"mass, class 1 or 2",1s
+2016 WATCHDOG A,V4641 Sgr,"mass, class 1 or 2",1s
+2016 WATCHDOG A,XTE J1118+480,"mass, class 1 or 2",1s
+2016 WATCHDOG A,XTE J1550-564,"mass, class 1 or 2",1s
+2016 WATCHDOG A,XTE J1650-500,"orbit, limit not passed",4
+2016 WATCHDOG A,XTE J1859+226,"mass, class 1 or 2",1s
+2016 WATCHDOG B,1A 1742-289,disputed,
+2016 WATCHDOG B,1E 1740.7-2942,open,
+2016 WATCHDOG B,3A 1524-617,"mass, class 3 only",3K
+2016 WATCHDOG B,4U 1630-472,open,
+2016 WATCHDOG B,4U 1755-338,open,
+2016 WATCHDOG B,CXOGC J174540.0-290031,open,
+2016 WATCHDOG B,Cyg X-3,disputed,
+2016 WATCHDOG B,GRS 1716-249,"mass, class 3 only",3K
+2016 WATCHDOG B,GRS 1739-278,open,
+2016 WATCHDOG B,GRS 1758-258,open,
+2016 WATCHDOG B,GS 1734-275,open,
+2016 WATCHDOG B,H 1743-322,"mass, class 3 only",3x
+2016 WATCHDOG B,IGR J17091-3624,open,
+2016 WATCHDOG B,IGR J17098-3628,open,
+2016 WATCHDOG B,MAXI J1305-704,"mass, class 1 or 2",1s
+2016 WATCHDOG B,MAXI J1543-564,open,
+2016 WATCHDOG B,MAXI J1659-152,"mass, class 3 only",3K
+2016 WATCHDOG B,MAXI J1836-194,open,
+2016 WATCHDOG B,MWC 656,no black hole,
+2016 WATCHDOG B,SLX 1746-331,open,
+2016 WATCHDOG B,Swift J1539.2-6227,open,
+2016 WATCHDOG B,Swift J174510.8-262411,open,
+2016 WATCHDOG B,Swift J1753.5-0127,"mass, class 3 only",3K
+2016 WATCHDOG B,XTE J1652-453,open,
+2016 WATCHDOG B,XTE J1720-318,open,
+2016 WATCHDOG B,XTE J1748-288,open,
+2016 WATCHDOG B,XTE J1752-223,open,
+2016 WATCHDOG B,XTE J1817-330,open,
+2016 WATCHDOG B,XTE J1818-245,open,
+2016 WATCHDOG B,XTE J1908+094,open,
+2016 WATCHDOG C,4U 1957+115,open,
+2016 WATCHDOG C,EXO 1846-031,open,
+2016 WATCHDOG C,GRS 1730-312,open,
+2016 WATCHDOG C,GRS 1737-31,open,
+2016 WATCHDOG C,IGR J11321-5311,open,
+2016 WATCHDOG C,IGR J17285-2922,open,
+2016 WATCHDOG C,IGR J17379-3747,surface,
+2016 WATCHDOG C,IGR J17454-2919,open,
+2016 WATCHDOG C,IGR J17497-2821,open,
+2016 WATCHDOG C,IGR J18175-1530,open,
+2016 WATCHDOG C,IGR J18539+0727,open,
+2016 WATCHDOG C,SAX J1711.6-3808,open,
+2016 WATCHDOG C,SS 433,open,
+2016 WATCHDOG C,Swift J1713.4-4219,open,
+2016 WATCHDOG C,Swift J1842.5-1124,open,
+2016 WATCHDOG C,Swift J1910.2-0546,open,
+2016 WATCHDOG C,XMMSL1 J171900.4-353217,open,
+2016 WATCHDOG C,XTE J0421+560,open,
+2016 WATCHDOG C,XTE J1637-498,open,
+2016 WATCHDOG C,XTE J1719-291,open,
+2016 WATCHDOG C,XTE J1726-476,open,
+2016 WATCHDOG C,XTE J1755-324,open,
+2016 WATCHDOG C,XTE J1812-182,surface,
+2016 WATCHDOG C,XTE J1856+053,open,
+2016 WATCHDOG C,XTE J1901+014,open,
+2016 WATCHDOG C,XTE J2012+381,open,
+2016 BlackCAT dynamical,4U 1543-475,"mass, class 1 or 2",2i
+2016 BlackCAT dynamical,A0620-00,"mass, class 1 or 2",1s
+2016 BlackCAT dynamical,GRO J0422+32,"orbit, limit not passed",4
+2016 BlackCAT dynamical,GRO J1655-40,"mass, class 1 or 2",1s
+2016 BlackCAT dynamical,GRS 1009-45,"mass, class 1 or 2",1s
+2016 BlackCAT dynamical,GRS 1915+105,"mass, class 1 or 2",1s
+2016 BlackCAT dynamical,GS 1124-684,"mass, class 1 or 2",1s
+2016 BlackCAT dynamical,GS 1354-64,"mass, class 1 or 2",1s
+2016 BlackCAT dynamical,GS 2000+251,"mass, class 1 or 2",1s
+2016 BlackCAT dynamical,GX 339-4,"mass, class 1 or 2",2i
+2016 BlackCAT dynamical,H 1705-250,"mass, class 1 or 2",1s
+2016 BlackCAT dynamical,V404 Cyg,"mass, class 1 or 2",1s
+2016 BlackCAT dynamical,V4641 Sgr,"mass, class 1 or 2",1s
+2016 BlackCAT dynamical,XTE J1118+480,"mass, class 1 or 2",1s
+2016 BlackCAT dynamical,XTE J1550-564,"mass, class 1 or 2",1s
+2016 BlackCAT dynamical,XTE J1650-500,"orbit, limit not passed",4
+2016 BlackCAT dynamical,XTE J1859+226,"mass, class 1 or 2",1s
+2016 BlackCAT candidates,3A 1524-617,"mass, class 3 only",3K
+2016 BlackCAT candidates,4U 1630-472,open,
+2016 BlackCAT candidates,4U 1755-338,open,
+2016 BlackCAT candidates,Cen X-2,open,
+2016 BlackCAT candidates,EXO 1846-031,open,
+2016 BlackCAT candidates,GRS 1716-249,"mass, class 3 only",3K
+2016 BlackCAT candidates,GRS 1730-312,open,
+2016 BlackCAT candidates,GRS 1737-31,open,
+2016 BlackCAT candidates,GRS 1739-278,open,
+2016 BlackCAT candidates,GS 1734-275,open,
+2016 BlackCAT candidates,H 1743-322,"mass, class 3 only",3x
+2016 BlackCAT candidates,IGR J17091-3624,open,
+2016 BlackCAT candidates,IGR J17098-3628,open,
+2016 BlackCAT candidates,IGR J17451-3022,disputed,
+2016 BlackCAT candidates,IGR J17454-2919,open,
+2016 BlackCAT candidates,IGR J17497-2821,open,
+2016 BlackCAT candidates,MAXI J1305-704,"mass, class 1 or 2",1s
+2016 BlackCAT candidates,MAXI J1543-564,open,
+2016 BlackCAT candidates,MAXI J1659-152,"mass, class 3 only",3K
+2016 BlackCAT candidates,MAXI J1828-249,open,
+2016 BlackCAT candidates,MAXI J1836-194,open,
+2016 BlackCAT candidates,SAX J1711.6-3808,open,
+2016 BlackCAT candidates,SLX 1746-331,open,
+2016 BlackCAT candidates,Swift J1357.2-0933,"mass, class 3 only",3K
+2016 BlackCAT candidates,Swift J1539.2-6227,open,
+2016 BlackCAT candidates,Swift J174510.8-262411,open,
+2016 BlackCAT candidates,Swift J174540.2-290005,open,
+2016 BlackCAT candidates,Swift J1753.5-0127,"mass, class 3 only",3K
+2016 BlackCAT candidates,Swift J1753.7-2544,open,
+2016 BlackCAT candidates,Swift J1842.5-1124,open,
+2016 BlackCAT candidates,Swift J1910.2-0546,open,
+2016 BlackCAT candidates,XTE J1652-453,open,
+2016 BlackCAT candidates,XTE J1720-318,open,
+2016 BlackCAT candidates,XTE J1726-476,open,
+2016 BlackCAT candidates,XTE J1748-288,open,
+2016 BlackCAT candidates,XTE J1752-223,open,
+2016 BlackCAT candidates,XTE J1755-324,open,
+2016 BlackCAT candidates,XTE J1817-330,open,
+2016 BlackCAT candidates,XTE J1818-245,open,
+2016 BlackCAT candidates,XTE J1856+053,open,
+2016 BlackCAT candidates,XTE J1908+094,open,
+2016 BlackCAT candidates,XTE J2012+381,open,

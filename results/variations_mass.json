@@ -1,0 +1,1975 @@
+{
+ "summary": {
+  "n_variations": 49,
+  "n_without_limits": 34,
+  "S2": {
+   "met": 16,
+   "undecided": 17,
+   "not met": 1
+  },
+  "O2": {
+   "met": 34
+  },
+  "heavy_all_range": [
+   42,
+   59
+  ],
+  "heavy_old_range": [
+   21,
+   36
+  ],
+  "groups": {
+   "main": 1,
+   "limit": 15,
+   "level": 3,
+   "inclination": 12,
+   "velocity": 7,
+   "rule": 4,
+   "choice": 6,
+   "together": 2
+  }
+ },
+ "variations": {
+  "main result": {
+   "group": "main",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 7,
+    "class_3": 10,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 49,
+    "share": 0.7903225806451613
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 5,
+    "class_3": 10,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 26,
+    "share": 0.6666666666666666
+   },
+   "S2": "met",
+   "O2_share": 0.6141732283464567,
+   "O2": "met"
+  },
+  "limit L_M_0740 = 2.20": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 43,
+    "class_2": 6,
+    "class_3": 11,
+    "class_4": 2,
+    "class_5": 0,
+    "heavy": 49,
+    "share": 0.7903225806451613
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 5,
+    "class_3": 11,
+    "class_4": 2,
+    "class_5": 0,
+    "heavy": 26,
+    "share": 0.6666666666666666
+   },
+   "S2": "met",
+   "O2_share": 0.6141732283464567,
+   "O2": "met"
+  },
+  "limit L_T = 3.00": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 35,
+    "class_2": 11,
+    "class_3": 8,
+    "class_4": 7,
+    "class_5": 1,
+    "heavy": 46,
+    "share": 0.7419354838709677
+   },
+   "old": {
+    "n": 39,
+    "class_1": 14,
+    "class_2": 9,
+    "class_3": 8,
+    "class_4": 7,
+    "class_5": 1,
+    "heavy": 23,
+    "share": 0.5897435897435898
+   },
+   "S2": "undecided",
+   "O2_share": 0.6377952755905512,
+   "O2": "met"
+  },
+  "limit L_T_2.2 = 2.20": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 43,
+    "class_2": 6,
+    "class_3": 11,
+    "class_4": 2,
+    "class_5": 0,
+    "heavy": 49,
+    "share": 0.7903225806451613
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 5,
+    "class_3": 11,
+    "class_4": 2,
+    "class_5": 0,
+    "heavy": 26,
+    "share": 0.6666666666666666
+   },
+   "S2": "met",
+   "O2_share": 0.6141732283464567,
+   "O2": "met"
+  },
+  "limit L_T_2.9 = 2.90": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 37,
+    "class_2": 9,
+    "class_3": 10,
+    "class_4": 5,
+    "class_5": 1,
+    "heavy": 46,
+    "share": 0.7419354838709677
+   },
+   "old": {
+    "n": 39,
+    "class_1": 16,
+    "class_2": 7,
+    "class_3": 10,
+    "class_4": 5,
+    "class_5": 1,
+    "heavy": 23,
+    "share": 0.5897435897435898
+   },
+   "S2": "undecided",
+   "O2_share": 0.6377952755905512,
+   "O2": "met"
+  },
+  "limit L_T_3.2 = 3.20": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 34,
+    "class_2": 10,
+    "class_3": 8,
+    "class_4": 9,
+    "class_5": 1,
+    "heavy": 44,
+    "share": 0.7096774193548387
+   },
+   "old": {
+    "n": 39,
+    "class_1": 13,
+    "class_2": 9,
+    "class_3": 8,
+    "class_4": 8,
+    "class_5": 1,
+    "heavy": 22,
+    "share": 0.5641025641025641
+   },
+   "S2": "undecided",
+   "O2_share": 0.6535433070866141,
+   "O2": "met"
+  },
+  "limit L_T_4.0 = 4.00": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 32,
+    "class_2": 11,
+    "class_3": 6,
+    "class_4": 12,
+    "class_5": 1,
+    "heavy": 43,
+    "share": 0.6935483870967742
+   },
+   "old": {
+    "n": 39,
+    "class_1": 12,
+    "class_2": 9,
+    "class_3": 6,
+    "class_4": 11,
+    "class_5": 1,
+    "heavy": 21,
+    "share": 0.5384615384615384
+   },
+   "S2": "undecided",
+   "O2_share": 0.6614173228346457,
+   "O2": "met"
+  },
+  "limit L_N1 = 5.73": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 17,
+    "class_2": 20,
+    "class_3": 5,
+    "class_4": 18,
+    "class_5": 2,
+    "heavy": 37,
+    "share": 0.5967741935483871
+   },
+   "old": {
+    "n": 39,
+    "class_1": 8,
+    "class_2": 10,
+    "class_3": 5,
+    "class_4": 14,
+    "class_5": 2,
+    "heavy": 18,
+    "share": 0.46153846153846156
+   },
+   "S2": "not met",
+   "O2_share": 0.7086614173228346,
+   "O2": "met"
+  },
+  "limit L_N2_1nuc = 57.19": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 0,
+    "class_2": 0,
+    "class_3": 0,
+    "class_4": 57,
+    "class_5": 5,
+    "heavy": 0,
+    "share": 0.0
+   },
+   "old": {
+    "n": 39,
+    "class_1": 0,
+    "class_2": 0,
+    "class_3": 0,
+    "class_4": 34,
+    "class_5": 5,
+    "heavy": 0,
+    "share": 0.0
+   },
+   "S2": "not met",
+   "O2_share": 1.0,
+   "O2": "met"
+  },
+  "limit L_N2_2nuc = 40.69": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 0,
+    "class_2": 0,
+    "class_3": 0,
+    "class_4": 57,
+    "class_5": 5,
+    "heavy": 0,
+    "share": 0.0
+   },
+   "old": {
+    "n": 39,
+    "class_1": 0,
+    "class_2": 0,
+    "class_3": 0,
+    "class_4": 34,
+    "class_5": 5,
+    "heavy": 0,
+    "share": 0.0
+   },
+   "S2": "not met",
+   "O2_share": 1.0,
+   "O2": "met"
+  },
+  "limit Newton, light can still leave the surface, stiffest matter from 2.7e+14 g/cm3 = 8.74": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 4,
+    "class_2": 7,
+    "class_3": 2,
+    "class_4": 44,
+    "class_5": 5,
+    "heavy": 11,
+    "share": 0.1774193548387097
+   },
+   "old": {
+    "n": 39,
+    "class_1": 1,
+    "class_2": 3,
+    "class_3": 2,
+    "class_4": 28,
+    "class_5": 5,
+    "heavy": 4,
+    "share": 0.10256410256410256
+   },
+   "S2": "not met",
+   "O2_share": 0.9133858267716536,
+   "O2": "met"
+  },
+  "limit Newton, light can still leave the surface, stiffest matter from 5.4e+14 g/cm3 = 6.54": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 11,
+    "class_2": 15,
+    "class_3": 5,
+    "class_4": 28,
+    "class_5": 3,
+    "heavy": 26,
+    "share": 0.41935483870967744
+   },
+   "old": {
+    "n": 39,
+    "class_1": 3,
+    "class_2": 9,
+    "class_3": 5,
+    "class_4": 19,
+    "class_5": 3,
+    "heavy": 12,
+    "share": 0.3076923076923077
+   },
+   "S2": "not met",
+   "O2_share": 0.7952755905511811,
+   "O2": "met"
+  },
+  "limit Newton, light can still leave the surface, free neutrons = 2.84": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 37,
+    "class_2": 9,
+    "class_3": 10,
+    "class_4": 5,
+    "class_5": 1,
+    "heavy": 46,
+    "share": 0.7419354838709677
+   },
+   "old": {
+    "n": 39,
+    "class_1": 16,
+    "class_2": 7,
+    "class_3": 10,
+    "class_4": 5,
+    "class_5": 1,
+    "heavy": 23,
+    "share": 0.5897435897435898
+   },
+   "S2": "undecided",
+   "O2_share": 0.6377952755905512,
+   "O2": "met"
+  },
+  "limit Newton, free neutrons, all energy attracts = 1.65": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 45,
+    "class_2": 5,
+    "class_3": 12,
+    "class_4": 0,
+    "class_5": 0,
+    "heavy": 50,
+    "share": 0.8064516129032258
+   },
+   "old": {
+    "n": 39,
+    "class_1": 23,
+    "class_2": 4,
+    "class_3": 12,
+    "class_4": 0,
+    "class_5": 0,
+    "heavy": 27,
+    "share": 0.6923076923076923
+   },
+   "S2": "met",
+   "O2_share": 0.6062992125984252,
+   "O2": "met"
+  },
+  "limit two of the heaviest neutron stars = 5.06": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 23,
+    "class_2": 17,
+    "class_3": 5,
+    "class_4": 15,
+    "class_5": 2,
+    "heavy": 40,
+    "share": 0.6451612903225806
+   },
+   "old": {
+    "n": 39,
+    "class_1": 9,
+    "class_2": 10,
+    "class_3": 5,
+    "class_4": 13,
+    "class_5": 2,
+    "heavy": 19,
+    "share": 0.48717948717948717
+   },
+   "S2": "not met",
+   "O2_share": 0.6850393700787402,
+   "O2": "met"
+  },
+  "limit two of the heaviest neutron stars = 5.06, only for objects without X-rays": {
+   "group": "limit",
+   "all": {
+    "n": 62,
+    "class_1": 33,
+    "class_2": 12,
+    "class_3": 10,
+    "class_4": 6,
+    "class_5": 1,
+    "heavy": 45,
+    "share": 0.7258064516129032
+   },
+   "old": {
+    "n": 39,
+    "class_1": 19,
+    "class_2": 5,
+    "class_3": 10,
+    "class_4": 4,
+    "class_5": 1,
+    "heavy": 24,
+    "share": 0.6153846153846154
+   },
+   "S2": "undecided",
+   "O2_share": 0.6456692913385826,
+   "O2": "met"
+  },
+  "share of draws 0.9": {
+   "group": "level",
+   "all": {
+    "n": 62,
+    "class_1": 43,
+    "class_2": 6,
+    "class_3": 11,
+    "class_4": 2,
+    "class_5": 0,
+    "heavy": 49,
+    "share": 0.7903225806451613
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 5,
+    "class_3": 11,
+    "class_4": 2,
+    "class_5": 0,
+    "heavy": 26,
+    "share": 0.6666666666666666
+   },
+   "S2": "met",
+   "O2_share": 0.6141732283464567,
+   "O2": "met"
+  },
+  "share of draws 0.99": {
+   "group": "level",
+   "all": {
+    "n": 62,
+    "class_1": 40,
+    "class_2": 6,
+    "class_3": 8,
+    "class_4": 7,
+    "class_5": 1,
+    "heavy": 46,
+    "share": 0.7419354838709677
+   },
+   "old": {
+    "n": 39,
+    "class_1": 19,
+    "class_2": 5,
+    "class_3": 8,
+    "class_4": 6,
+    "class_5": 1,
+    "heavy": 24,
+    "share": 0.6153846153846154
+   },
+   "S2": "undecided",
+   "O2_share": 0.6377952755905512,
+   "O2": "met"
+  },
+  "share of draws 0.5": {
+   "group": "level",
+   "all": {
+    "n": 62,
+    "class_1": 45,
+    "class_2": 5,
+    "class_3": 12,
+    "class_4": 0,
+    "class_5": 0,
+    "heavy": 50,
+    "share": 0.8064516129032258
+   },
+   "old": {
+    "n": 39,
+    "class_1": 22,
+    "class_2": 5,
+    "class_3": 12,
+    "class_4": 0,
+    "class_5": 0,
+    "heavy": 27,
+    "share": 0.6923076923076923
+   },
+   "S2": "met",
+   "O2_share": 0.6062992125984252,
+   "O2": "met"
+  },
+  "all inclinations -10 degrees": {
+   "group": "inclination",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 7,
+    "class_3": 11,
+    "class_4": 1,
+    "class_5": 1,
+    "heavy": 49,
+    "share": 0.7903225806451613
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 5,
+    "class_3": 11,
+    "class_4": 1,
+    "class_5": 1,
+    "heavy": 26,
+    "share": 0.6666666666666666
+   },
+   "S2": "met",
+   "O2_share": 0.6141732283464567,
+   "O2": "met"
+  },
+  "all inclinations -5 degrees": {
+   "group": "inclination",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 7,
+    "class_3": 10,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 49,
+    "share": 0.7903225806451613
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 5,
+    "class_3": 10,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 26,
+    "share": 0.6666666666666666
+   },
+   "S2": "met",
+   "O2_share": 0.6141732283464567,
+   "O2": "met"
+  },
+  "all inclinations +5 degrees": {
+   "group": "inclination",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 7,
+    "class_3": 10,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 49,
+    "share": 0.7903225806451613
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 5,
+    "class_3": 10,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 26,
+    "share": 0.6666666666666666
+   },
+   "S2": "met",
+   "O2_share": 0.6141732283464567,
+   "O2": "met"
+  },
+  "all inclinations +10 degrees": {
+   "group": "inclination",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 5,
+    "class_3": 10,
+    "class_4": 4,
+    "class_5": 1,
+    "heavy": 47,
+    "share": 0.7580645161290323
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 3,
+    "class_3": 10,
+    "class_4": 4,
+    "class_5": 1,
+    "heavy": 24,
+    "share": 0.6153846153846154
+   },
+   "S2": "undecided",
+   "O2_share": 0.6299212598425197,
+   "O2": "met"
+  },
+  "errors of inclinations doubled": {
+   "group": "inclination",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 7,
+    "class_3": 10,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 49,
+    "share": 0.7903225806451613
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 5,
+    "class_3": 10,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 26,
+    "share": 0.6666666666666666
+   },
+   "S2": "met",
+   "O2_share": 0.6141732283464567,
+   "O2": "met"
+  },
+  "ranges of inclination at the end that gives the smallest mass": {
+   "group": "inclination",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 6,
+    "class_3": 10,
+    "class_4": 3,
+    "class_5": 1,
+    "heavy": 48,
+    "share": 0.7741935483870968
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 4,
+    "class_3": 10,
+    "class_4": 3,
+    "class_5": 1,
+    "heavy": 25,
+    "share": 0.6410256410256411
+   },
+   "S2": "undecided",
+   "O2_share": 0.6220472440944882,
+   "O2": "met"
+  },
+  "no measured inclination used": {
+   "group": "inclination",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 5,
+    "class_3": 10,
+    "class_4": 4,
+    "class_5": 1,
+    "heavy": 47,
+    "share": 0.7580645161290323
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 3,
+    "class_3": 10,
+    "class_4": 4,
+    "class_5": 1,
+    "heavy": 24,
+    "share": 0.6153846153846154
+   },
+   "S2": "undecided",
+   "O2_share": 0.6299212598425197,
+   "O2": "met"
+  },
+  "inclinations from X-ray eclipses, dips or jets not used": {
+   "group": "inclination",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 6,
+    "class_3": 10,
+    "class_4": 3,
+    "class_5": 1,
+    "heavy": 48,
+    "share": 0.7741935483870968
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 4,
+    "class_3": 10,
+    "class_4": 3,
+    "class_5": 1,
+    "heavy": 25,
+    "share": 0.6410256410256411
+   },
+   "S2": "undecided",
+   "O2_share": 0.6220472440944882,
+   "O2": "met"
+  },
+  "isotropic inclinations instead of measured ones": {
+   "group": "inclination",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 6,
+    "class_3": 10,
+    "class_4": 3,
+    "class_5": 1,
+    "heavy": 48,
+    "share": 0.7741935483870968
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 4,
+    "class_3": 10,
+    "class_4": 3,
+    "class_5": 1,
+    "heavy": 25,
+    "share": 0.6410256410256411
+   },
+   "S2": "undecided",
+   "O2_share": 0.6220472440944882,
+   "O2": "met"
+  },
+  "4U 1543-475 at 24 to 36 degrees": {
+   "group": "inclination",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 6,
+    "class_3": 10,
+    "class_4": 3,
+    "class_5": 1,
+    "heavy": 48,
+    "share": 0.7741935483870968
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 4,
+    "class_3": 10,
+    "class_4": 3,
+    "class_5": 1,
+    "heavy": 25,
+    "share": 0.6410256410256411
+   },
+   "S2": "undecided",
+   "O2_share": 0.6220472440944882,
+   "O2": "met"
+  },
+  "GRO J0422+32 at 45 degrees": {
+   "group": "inclination",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 8,
+    "class_3": 10,
+    "class_4": 1,
+    "class_5": 1,
+    "heavy": 50,
+    "share": 0.8064516129032258
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 6,
+    "class_3": 10,
+    "class_4": 1,
+    "class_5": 1,
+    "heavy": 27,
+    "share": 0.6923076923076923
+   },
+   "S2": "met",
+   "O2_share": 0.6062992125984252,
+   "O2": "met"
+  },
+  "GX 339-4 at 78 degrees": {
+   "group": "inclination",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 6,
+    "class_3": 10,
+    "class_4": 3,
+    "class_5": 1,
+    "heavy": 48,
+    "share": 0.7741935483870968
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 4,
+    "class_3": 10,
+    "class_4": 3,
+    "class_5": 1,
+    "heavy": 25,
+    "share": 0.6410256410256411
+   },
+   "S2": "undecided",
+   "O2_share": 0.6220472440944882,
+   "O2": "met"
+  },
+  "smaller published velocity where two exist": {
+   "group": "velocity",
+   "all": {
+    "n": 62,
+    "class_1": 41,
+    "class_2": 7,
+    "class_3": 11,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 48,
+    "share": 0.7741935483870968
+   },
+   "old": {
+    "n": 39,
+    "class_1": 20,
+    "class_2": 5,
+    "class_3": 11,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 25,
+    "share": 0.6410256410256411
+   },
+   "S2": "undecided",
+   "O2_share": 0.6220472440944882,
+   "O2": "met",
+   "objects": [
+    "GRO J1655-40",
+    "XTE J1118+480",
+    "XTE J1859+226"
+   ]
+  },
+  "all velocities x 0.9": {
+   "group": "velocity",
+   "all": {
+    "n": 62,
+    "class_1": 34,
+    "class_2": 11,
+    "class_3": 8,
+    "class_4": 8,
+    "class_5": 1,
+    "heavy": 45,
+    "share": 0.7258064516129032
+   },
+   "old": {
+    "n": 39,
+    "class_1": 13,
+    "class_2": 9,
+    "class_3": 8,
+    "class_4": 8,
+    "class_5": 1,
+    "heavy": 22,
+    "share": 0.5641025641025641
+   },
+   "S2": "undecided",
+   "O2_share": 0.6456692913385826,
+   "O2": "met"
+  },
+  "all velocities x 0.95": {
+   "group": "velocity",
+   "all": {
+    "n": 62,
+    "class_1": 36,
+    "class_2": 11,
+    "class_3": 10,
+    "class_4": 4,
+    "class_5": 1,
+    "heavy": 47,
+    "share": 0.7580645161290323
+   },
+   "old": {
+    "n": 39,
+    "class_1": 15,
+    "class_2": 9,
+    "class_3": 10,
+    "class_4": 4,
+    "class_5": 1,
+    "heavy": 24,
+    "share": 0.6153846153846154
+   },
+   "S2": "undecided",
+   "O2_share": 0.6299212598425197,
+   "O2": "met"
+  },
+  "all velocities x 1.05": {
+   "group": "velocity",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 7,
+    "class_3": 10,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 49,
+    "share": 0.7903225806451613
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 5,
+    "class_3": 10,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 26,
+    "share": 0.6666666666666666
+   },
+   "S2": "met",
+   "O2_share": 0.6141732283464567,
+   "O2": "met"
+  },
+  "errors of velocities doubled": {
+   "group": "velocity",
+   "all": {
+    "n": 62,
+    "class_1": 38,
+    "class_2": 9,
+    "class_3": 8,
+    "class_4": 6,
+    "class_5": 1,
+    "heavy": 47,
+    "share": 0.7580645161290323
+   },
+   "old": {
+    "n": 39,
+    "class_1": 17,
+    "class_2": 7,
+    "class_3": 8,
+    "class_4": 6,
+    "class_5": 1,
+    "heavy": 24,
+    "share": 0.6153846153846154
+   },
+   "S2": "undecided",
+   "O2_share": 0.6299212598425197,
+   "O2": "met"
+  },
+  "all errors doubled": {
+   "group": "velocity",
+   "all": {
+    "n": 62,
+    "class_1": 35,
+    "class_2": 10,
+    "class_3": 8,
+    "class_4": 8,
+    "class_5": 1,
+    "heavy": 45,
+    "share": 0.7258064516129032
+   },
+   "old": {
+    "n": 39,
+    "class_1": 17,
+    "class_2": 6,
+    "class_3": 8,
+    "class_4": 7,
+    "class_5": 1,
+    "heavy": 23,
+    "share": 0.5897435897435898
+   },
+   "S2": "undecided",
+   "O2_share": 0.6456692913385826,
+   "O2": "met"
+  },
+  "masses of the visible stars 20 percent smaller": {
+   "group": "velocity",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 7,
+    "class_3": 10,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 49,
+    "share": 0.7903225806451613
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 5,
+    "class_3": 10,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 26,
+    "share": 0.6666666666666666
+   },
+   "S2": "met",
+   "O2_share": 0.6141732283464567,
+   "O2": "met"
+  },
+  "velocities from line widths accepted (3K as class 2)": {
+   "group": "rule",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 13,
+    "class_3": 4,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 55,
+    "share": 0.8870967741935484
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 11,
+    "class_3": 4,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 32,
+    "share": 0.8205128205128205
+   },
+   "S2": "met",
+   "O2_share": 0.5669291338582677,
+   "O2": "met"
+  },
+  "all of class 3 accepted": {
+   "group": "rule",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 17,
+    "class_3": 0,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 59,
+    "share": 0.9516129032258065
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 15,
+    "class_3": 0,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 36,
+    "share": 0.9230769230769231
+   },
+   "S2": "met",
+   "O2_share": 0.5354330708661418,
+   "O2": "met"
+  },
+  "mass from the star's velocity only, without the mass of the star (2q dropped)": {
+   "group": "rule",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 4,
+    "class_3": 11,
+    "class_4": 4,
+    "class_5": 1,
+    "heavy": 46,
+    "share": 0.7419354838709677
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 4,
+    "class_3": 11,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 25,
+    "share": 0.6410256410256411
+   },
+   "S2": "undecided",
+   "O2_share": 0.6377952755905512,
+   "O2": "met"
+  },
+  "mass function alone (class 2 not accepted)": {
+   "group": "rule",
+   "all": {
+    "n": 62,
+    "class_1": 42,
+    "class_2": 0,
+    "class_3": 0,
+    "class_4": 20,
+    "class_5": 0,
+    "heavy": 42,
+    "share": 0.6774193548387096
+   },
+   "old": {
+    "n": 39,
+    "class_1": 21,
+    "class_2": 0,
+    "class_3": 0,
+    "class_4": 18,
+    "class_5": 0,
+    "heavy": 21,
+    "share": 0.5384615384615384
+   },
+   "S2": "undecided",
+   "O2_share": 0.6692913385826772,
+   "O2": "met"
+  },
+  "objects with a velocity from line widths removed": {
+   "group": "choice",
+   "all": {
+    "n": 56,
+    "class_1": 42,
+    "class_2": 7,
+    "class_3": 4,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 49,
+    "share": 0.875
+   },
+   "old": {
+    "n": 33,
+    "class_1": 21,
+    "class_2": 5,
+    "class_3": 4,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 26,
+    "share": 0.7878787878787878
+   },
+   "S2": "met",
+   "O2_share": 0.5950413223140496,
+   "O2": "met"
+  },
+  "objects without any orbit removed": {
+   "group": "choice",
+   "all": {
+    "n": 57,
+    "class_1": 42,
+    "class_2": 7,
+    "class_3": 6,
+    "class_4": 2,
+    "class_5": 0,
+    "heavy": 49,
+    "share": 0.8596491228070176
+   },
+   "old": {
+    "n": 34,
+    "class_1": 21,
+    "class_2": 5,
+    "class_3": 6,
+    "class_4": 2,
+    "class_5": 0,
+    "heavy": 26,
+    "share": 0.7647058823529411
+   },
+   "S2": "met",
+   "O2_share": 0.5983606557377049,
+   "O2": "met"
+  },
+  "only objects BlackCAT calls dynamically confirmed": {
+   "group": "choice",
+   "all": {
+    "n": 20,
+    "class_1": 16,
+    "class_2": 2,
+    "class_3": 0,
+    "class_4": 2,
+    "class_5": 0,
+    "heavy": 18,
+    "share": 0.9
+   },
+   "old": {
+    "n": 20,
+    "class_1": 16,
+    "class_2": 2,
+    "class_3": 0,
+    "class_4": 2,
+    "class_5": 0,
+    "heavy": 18,
+    "share": 0.9
+   },
+   "S2": "met",
+   "O2_share": 0.788235294117647,
+   "O2": "met"
+  },
+  "only objects of CatNoir": {
+   "group": "choice",
+   "all": {
+    "n": 58,
+    "class_1": 40,
+    "class_2": 7,
+    "class_3": 8,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 47,
+    "share": 0.8103448275862069
+   },
+   "old": {
+    "n": 35,
+    "class_1": 19,
+    "class_2": 5,
+    "class_3": 8,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 24,
+    "share": 0.6857142857142857
+   },
+   "S2": "met",
+   "O2_share": 0.6178861788617886,
+   "O2": "met"
+  },
+  "only objects of Nambena et al.": {
+   "group": "choice",
+   "all": {
+    "n": 34,
+    "class_1": 21,
+    "class_2": 5,
+    "class_3": 6,
+    "class_4": 2,
+    "class_5": 0,
+    "heavy": 26,
+    "share": 0.7647058823529411
+   },
+   "old": {
+    "n": 34,
+    "class_1": 21,
+    "class_2": 5,
+    "class_3": 6,
+    "class_4": 2,
+    "class_5": 0,
+    "heavy": 26,
+    "share": 0.7647058823529411
+   },
+   "S2": "met",
+   "O2_share": 0.7373737373737373,
+   "O2": "met"
+  },
+  "only X-ray sources": {
+   "group": "choice",
+   "all": {
+    "n": 31,
+    "class_1": 16,
+    "class_2": 3,
+    "class_3": 9,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 19,
+    "share": 0.6129032258064516
+   },
+   "old": {
+    "n": 31,
+    "class_1": 16,
+    "class_2": 3,
+    "class_3": 9,
+    "class_4": 2,
+    "class_5": 1,
+    "heavy": 19,
+    "share": 0.6129032258064516
+   },
+   "S2": "not met",
+   "O2_share": 0.8020833333333334,
+   "O2": "met"
+  },
+  "unfavourable together: smaller velocities, 5 percent off all, +5 degrees, range ends": {
+   "group": "together",
+   "all": {
+    "n": 62,
+    "class_1": 36,
+    "class_2": 10,
+    "class_3": 9,
+    "class_4": 6,
+    "class_5": 1,
+    "heavy": 46,
+    "share": 0.7419354838709677
+   },
+   "old": {
+    "n": 39,
+    "class_1": 15,
+    "class_2": 8,
+    "class_3": 9,
+    "class_4": 6,
+    "class_5": 1,
+    "heavy": 23,
+    "share": 0.5897435897435898
+   },
+   "S2": "undecided",
+   "O2_share": 0.6377952755905512,
+   "O2": "met"
+  },
+  "the same with limit 3.0": {
+   "group": "together",
+   "all": {
+    "n": 62,
+    "class_1": 34,
+    "class_2": 10,
+    "class_3": 6,
+    "class_4": 11,
+    "class_5": 1,
+    "heavy": 44,
+    "share": 0.7096774193548387
+   },
+   "old": {
+    "n": 39,
+    "class_1": 13,
+    "class_2": 8,
+    "class_3": 6,
+    "class_4": 11,
+    "class_5": 1,
+    "heavy": 21,
+    "share": 0.5384615384615384
+   },
+   "S2": "undecided",
+   "O2_share": 0.6535433070866141,
+   "O2": "met"
+  }
+ },
+ "objects_that_change_side": {
+  "main result": {},
+  "limit L_M_0740 = 2.20": {},
+  "limit L_T = 3.00": {
+   "G3425": "2->4",
+   "GX 339-4": "2->4",
+   "Swift J1727.8-1613": "1->4"
+  },
+  "limit L_T_2.2 = 2.20": {},
+  "limit L_T_2.9 = 2.90": {
+   "G3425": "2->4",
+   "GX 339-4": "2->4",
+   "Swift J1727.8-1613": "1->3"
+  },
+  "limit L_T_3.2 = 3.20": {
+   "G3425": "2->4",
+   "GX 339-4": "2->4",
+   "Gaia BH4": "2->4",
+   "Swift J1727.8-1613": "1->4",
+   "XTE J1859+226": "1->3"
+  },
+  "limit L_T_4.0 = 4.00": {
+   "G3425": "2->4",
+   "GRS 1009-45": "1->4",
+   "GX 339-4": "2->4",
+   "Gaia BH4": "2->4",
+   "Swift J1727.8-1613": "1->4",
+   "XTE J1859+226": "1->4"
+  },
+  "limit L_N1 = 5.73": {
+   "4U 1543-475": "2->4",
+   "G3425": "2->4",
+   "GRS 1009-45": "1->4",
+   "GX 339-4": "2->4",
+   "Gaia BH13": "2->4",
+   "Gaia BH23": "1->4",
+   "Gaia BH4": "2->4",
+   "Gaia BH6": "1->4",
+   "H 1705-250": "1->4",
+   "NGC 3201-1": "1->4",
+   "Swift J1727.8-1613": "1->4",
+   "XTE J1859+226": "1->4"
+  },
+  "limit L_N2_1nuc = 57.19": {
+   "4U 1543-475": "2->4",
+   "A0620-00": "1->4",
+   "Cyg X-1": "2->4",
+   "G3425": "2->4",
+   "GRO J1655-40": "1->4",
+   "GRS 1009-45": "1->4",
+   "GRS 1915+105": "1->4",
+   "GS 1124-684": "1->4",
+   "GS 1354-64": "1->4",
+   "GS 2000+251": "1->4",
+   "GX 339-4": "2->4",
+   "Gaia BH1": "1->4",
+   "Gaia BH10": "1->4",
+   "Gaia BH11": "1->4",
+   "Gaia BH12": "1->4",
+   "Gaia BH13": "2->4",
+   "Gaia BH14": "1->4",
+   "Gaia BH15": "1->4",
+   "Gaia BH16": "1->4",
+   "Gaia BH17": "1->4",
+   "Gaia BH18": "1->4",
+   "Gaia BH19": "1->4",
+   "Gaia BH2": "1->4",
+   "Gaia BH20": "1->4",
+   "Gaia BH21": "1->4",
+   "Gaia BH22": "1->4",
+   "Gaia BH23": "1->4",
+   "Gaia BH24": "1->4",
+   "Gaia BH25": "1->4",
+   "Gaia BH26": "1->4",
+   "Gaia BH3": "1->4",
+   "Gaia BH4": "2->4",
+   "Gaia BH5": "1->4",
+   "Gaia BH6": "1->4",
+   "Gaia BH7": "1->4",
+   "Gaia BH8": "1->4",
+   "Gaia BH9": "1->4",
+   "H 1705-250": "1->4",
+   "HD 130298": "2->4",
+   "MAXI J1305-704": "1->4",
+   "MAXI J1820+070": "1->4",
+   "NGC 3201-1": "1->4",
+   "NGC 3201-2": "1->4",
+   "Swift J1727.8-1613": "1->4",
+   "V404 Cyg": "1->4",
+   "V4641 Sgr": "1->4",
+   "XTE J1118+480": "1->4",
+   "XTE J1550-564": "1->4",
+   "XTE J1859+226": "1->4"
+  },
+  "limit L_N2_2nuc = 40.69": {
+   "4U 1543-475": "2->4",
+   "A0620-00": "1->4",
+   "Cyg X-1": "2->4",
+   "G3425": "2->4",
+   "GRO J1655-40": "1->4",
+   "GRS 1009-45": "1->4",
+   "GRS 1915+105": "1->4",
+   "GS 1124-684": "1->4",
+   "GS 1354-64": "1->4",
+   "GS 2000+251": "1->4",
+   "GX 339-4": "2->4",
+   "Gaia BH1": "1->4",
+   "Gaia BH10": "1->4",
+   "Gaia BH11": "1->4",
+   "Gaia BH12": "1->4",
+   "Gaia BH13": "2->4",
+   "Gaia BH14": "1->4",
+   "Gaia BH15": "1->4",
+   "Gaia BH16": "1->4",
+   "Gaia BH17": "1->4",
+   "Gaia BH18": "1->4",
+   "Gaia BH19": "1->4",
+   "Gaia BH2": "1->4",
+   "Gaia BH20": "1->4",
+   "Gaia BH21": "1->4",
+   "Gaia BH22": "1->4",
+   "Gaia BH23": "1->4",
+   "Gaia BH24": "1->4",
+   "Gaia BH25": "1->4",
+   "Gaia BH26": "1->4",
+   "Gaia BH3": "1->4",
+   "Gaia BH4": "2->4",
+   "Gaia BH5": "1->4",
+   "Gaia BH6": "1->4",
+   "Gaia BH7": "1->4",
+   "Gaia BH8": "1->4",
+   "Gaia BH9": "1->4",
+   "H 1705-250": "1->4",
+   "HD 130298": "2->4",
+   "MAXI J1305-704": "1->4",
+   "MAXI J1820+070": "1->4",
+   "NGC 3201-1": "1->4",
+   "NGC 3201-2": "1->4",
+   "Swift J1727.8-1613": "1->4",
+   "V404 Cyg": "1->4",
+   "V4641 Sgr": "1->4",
+   "XTE J1118+480": "1->4",
+   "XTE J1550-564": "1->4",
+   "XTE J1859+226": "1->4"
+  },
+  "limit Newton, light can still leave the surface, stiffest matter from 2.7e+14 g/cm3 = 8.74": {
+   "4U 1543-475": "2->4",
+   "A0620-00": "1->4",
+   "G3425": "2->4",
+   "GRO J1655-40": "1->4",
+   "GRS 1009-45": "1->4",
+   "GRS 1915+105": "1->3",
+   "GS 1354-64": "1->4",
+   "GS 2000+251": "1->4",
+   "GX 339-4": "2->4",
+   "Gaia BH10": "1->4",
+   "Gaia BH11": "1->4",
+   "Gaia BH13": "2->4",
+   "Gaia BH14": "1->4",
+   "Gaia BH16": "1->4",
+   "Gaia BH17": "1->4",
+   "Gaia BH19": "1->4",
+   "Gaia BH2": "1->4",
+   "Gaia BH20": "1->4",
+   "Gaia BH23": "1->4",
+   "Gaia BH24": "1->4",
+   "Gaia BH25": "1->4",
+   "Gaia BH26": "1->4",
+   "Gaia BH4": "2->4",
+   "Gaia BH5": "1->4",
+   "Gaia BH6": "1->4",
+   "Gaia BH9": "1->4",
+   "H 1705-250": "1->4",
+   "HD 130298": "2->4",
+   "MAXI J1305-704": "1->4",
+   "MAXI J1820+070": "1->4",
+   "NGC 3201-1": "1->4",
+   "NGC 3201-2": "1->4",
+   "Swift J1727.8-1613": "1->4",
+   "V404 Cyg": "1->4",
+   "V4641 Sgr": "1->4",
+   "XTE J1118+480": "1->4",
+   "XTE J1550-564": "1->4",
+   "XTE J1859+226": "1->4"
+  },
+  "limit Newton, light can still leave the surface, stiffest matter from 5.4e+14 g/cm3 = 6.54": {
+   "4U 1543-475": "2->4",
+   "A0620-00": "1->4",
+   "G3425": "2->4",
+   "GRO J1655-40": "1->4",
+   "GRS 1009-45": "1->4",
+   "GS 2000+251": "1->4",
+   "GX 339-4": "2->4",
+   "Gaia BH10": "1->4",
+   "Gaia BH11": "1->4",
+   "Gaia BH13": "2->4",
+   "Gaia BH16": "1->4",
+   "Gaia BH19": "1->4",
+   "Gaia BH23": "1->4",
+   "Gaia BH4": "2->4",
+   "Gaia BH5": "1->4",
+   "Gaia BH6": "1->4",
+   "H 1705-250": "1->4",
+   "HD 130298": "2->3",
+   "MAXI J1820+070": "1->4",
+   "NGC 3201-1": "1->4",
+   "Swift J1727.8-1613": "1->4",
+   "V4641 Sgr": "1->4",
+   "XTE J1859+226": "1->4"
+  },
+  "limit Newton, light can still leave the surface, free neutrons = 2.84": {
+   "G3425": "2->4",
+   "GX 339-4": "2->4",
+   "Swift J1727.8-1613": "1->3"
+  },
+  "limit Newton, free neutrons, all energy attracts = 1.65": {
+   "XTE J1650-500": "4->1"
+  },
+  "limit two of the heaviest neutron stars = 5.06": {
+   "G3425": "2->4",
+   "GRS 1009-45": "1->4",
+   "GX 339-4": "2->4",
+   "Gaia BH13": "2->4",
+   "Gaia BH4": "2->4",
+   "H 1705-250": "1->4",
+   "NGC 3201-1": "1->4",
+   "Swift J1727.8-1613": "1->4",
+   "XTE J1859+226": "1->4"
+  },
+  "limit two of the heaviest neutron stars = 5.06, only for objects without X-rays": {
+   "G3425": "2->4",
+   "Gaia BH13": "2->4",
+   "Gaia BH4": "2->4",
+   "NGC 3201-1": "1->4"
+  },
+  "share of draws 0.9": {},
+  "share of draws 0.99": {
+   "G3425": "2->4",
+   "Gaia BH4": "2->4",
+   "XTE J1859+226": "1->3"
+  },
+  "share of draws 0.5": {
+   "XTE J1650-500": "4->1"
+  },
+  "all inclinations -10 degrees": {},
+  "all inclinations -5 degrees": {},
+  "all inclinations +5 degrees": {},
+  "all inclinations +10 degrees": {
+   "4U 1543-475": "2->4",
+   "GX 339-4": "2->4"
+  },
+  "errors of inclinations doubled": {},
+  "ranges of inclination at the end that gives the smallest mass": {
+   "GX 339-4": "2->4"
+  },
+  "no measured inclination used": {
+   "4U 1543-475": "2->4",
+   "GX 339-4": "2->4"
+  },
+  "inclinations from X-ray eclipses, dips or jets not used": {
+   "GX 339-4": "2->4"
+  },
+  "isotropic inclinations instead of measured ones": {
+   "4U 1543-475": "2->4"
+  },
+  "4U 1543-475 at 24 to 36 degrees": {
+   "4U 1543-475": "2->4"
+  },
+  "GRO J0422+32 at 45 degrees": {
+   "GRO J0422+32": "4->2"
+  },
+  "GX 339-4 at 78 degrees": {
+   "GX 339-4": "2->4"
+  },
+  "smaller published velocity where two exist": {
+   "XTE J1859+226": "1->3"
+  },
+  "all velocities x 0.9": {
+   "G3425": "2->4",
+   "GX 339-4": "2->4",
+   "Swift J1727.8-1613": "1->4",
+   "XTE J1859+226": "1->3"
+  },
+  "all velocities x 0.95": {
+   "GX 339-4": "2->4",
+   "Swift J1727.8-1613": "1->3"
+  },
+  "all velocities x 1.05": {},
+  "errors of velocities doubled": {
+   "Swift J1727.8-1613": "1->3",
+   "XTE J1859+226": "1->4"
+  },
+  "all errors doubled": {
+   "G3425": "2->4",
+   "Gaia BH4": "2->4",
+   "Swift J1727.8-1613": "1->3",
+   "XTE J1859+226": "1->4"
+  },
+  "masses of the visible stars 20 percent smaller": {},
+  "velocities from line widths accepted (3K as class 2)": {
+   "3A 1524-617": "3->2",
+   "GRS 1716-249": "3->2",
+   "MAXI J1659-152": "3->2",
+   "MAXI J1803-298": "3->2",
+   "Swift J1357.2-0933": "3->2",
+   "Swift J1753.5-0127": "3->2"
+  },
+  "all of class 3 accepted": {
+   "3A 1524-617": "3->2",
+   "GRS 1716-249": "3->2",
+   "H 1743-322": "3->2",
+   "MAXI J1535-571": "3->2",
+   "MAXI J1659-152": "3->2",
+   "MAXI J1803-298": "3->2",
+   "MAXI J1813-095": "3->2",
+   "OGLE-2011-BLG-0462": "3->2",
+   "Swift J1357.2-0933": "3->2",
+   "Swift J1753.5-0127": "3->2"
+  },
+  "mass from the star's velocity only, without the mass of the star (2q dropped)": {
+   "Gaia BH13": "2->4",
+   "Gaia BH4": "2->4",
+   "HD 130298": "2->3"
+  },
+  "mass function alone (class 2 not accepted)": {
+   "4U 1543-475": "2->4",
+   "Cyg X-1": "2->4",
+   "G3425": "2->4",
+   "GX 339-4": "2->4",
+   "Gaia BH13": "2->4",
+   "Gaia BH4": "2->4",
+   "HD 130298": "2->4"
+  },
+  "objects with a velocity from line widths removed": {},
+  "objects without any orbit removed": {},
+  "only objects BlackCAT calls dynamically confirmed": {},
+  "only objects of CatNoir": {},
+  "only objects of Nambena et al.": {},
+  "only X-ray sources": {},
+  "unfavourable together: smaller velocities, 5 percent off all, +5 degrees, range ends": {
+   "GX 339-4": "2->4",
+   "Swift J1727.8-1613": "1->4",
+   "XTE J1859+226": "1->3"
+  },
+  "the same with limit 3.0": {
+   "4U 1543-475": "2->4",
+   "G3425": "2->4",
+   "GX 339-4": "2->4",
+   "Swift J1727.8-1613": "1->4",
+   "XTE J1859+226": "1->4"
+  }
+ },
+ "limit": {
+  "largest_limit_with_two_thirds_of_39": 2.628140637411186,
+  "largest_limit_with_two_thirds_of_62": 4.405897718339278,
+  "largest_limit_with_half_of_39": 4.802710110222497,
+  "largest_limit_with_half_of_62": 6.109017078686208,
+  "largest_limit_passed_by_any": 30.9598855578437,
+  "limit_passed": {
+   "Gaia BH15": 30.96,
+   "Gaia BH3": 28.966,
+   "Cyg X-1": 17.38,
+   "Gaia BH18": 16.017,
+   "Gaia BH7": 11.826,
+   "Gaia BH8": 9.878,
+   "Gaia BH12": 9.855,
+   "Gaia BH22": 9.205,
+   "Gaia BH1": 9.118,
+   "GS 1124-684": 9.101,
+   "Gaia BH21": 9.058,
+   "Gaia BH14": 8.586,
+   "Gaia BH17": 8.541,
+   "Gaia BH26": 8.437,
+   "Gaia BH2": 8.369,
+   "XTE J1550-564": 8.187,
+   "V404 Cyg": 8.015,
+   "MAXI J1305-704": 7.689,
+   "Gaia BH24": 7.501,
+   "GS 1354-64": 7.132,
+   "GRS 1915+105": 7.015,
+   "NGC 3201-2": 6.834,
+   "Gaia BH9": 6.757,
+   "XTE J1118+480": 6.74,
+   "Gaia BH20": 6.686,
+   "Gaia BH25": 6.565,
+   "Gaia BH10": 6.397,
+   "Gaia BH11": 6.362,
+   "Gaia BH16": 6.228,
+   "A0620-00": 6.21,
+   "HD 130298": 6.109,
+   "GS 2000+251": 6.106,
+   "MAXI J1820+070": 6.069,
+   "GRO J1655-40": 6.066,
+   "Gaia BH19": 6.055,
+   "Gaia BH5": 5.949,
+   "V4641 Sgr": 5.811,
+   "4U 1543-475": 5.67,
+   "Gaia BH6": 5.334,
+   "Gaia BH23": 5.144,
+   "H 1705-250": 4.803,
+   "Gaia BH13": 4.406,
+   "NGC 3201-1": 4.011,
+   "GRS 1009-45": 3.983,
+   "XTE J1859+226": 3.037,
+   "Gaia BH4": 3.028,
+   "GX 339-4": 2.792,
+   "G3425": 2.78,
+   "Swift J1727.8-1613": 2.628,
+   "XTE J1650-500": 1.904,
+   "GRO J0422+32": 1.176,
+   "3A 1524-617": 0,
+   "GRS 1716-249": 0,
+   "H 1743-322": 0,
+   "MAXI J0637-430": 0,
+   "MAXI J1535-571": 0,
+   "MAXI J1659-152": 0,
+   "MAXI J1803-298": 0,
+   "MAXI J1813-095": 0,
+   "OGLE-2011-BLG-0462": 0,
+   "Swift J1357.2-0933": 0,
+   "Swift J1753.5-0127": 0
+  }
+ },
+ "GX_339-4_share_and_median_mass_by_inclination": {
+  "37": [
+   1.0,
+   12.219090582478943
+  ],
+  "38": [
+   1.0,
+   11.413057960271225
+  ],
+  "39": [
+   1.0,
+   10.685935472668826
+  ],
+  "40": [
+   1.0,
+   10.028257307433579
+  ],
+  "41": [
+   1.0,
+   9.431900452563777
+  ],
+  "42": [
+   1.0,
+   8.889867200463328
+  ],
+  "43": [
+   1.0,
+   8.396107063253226
+  ],
+  "44": [
+   1.0,
+   7.945370238134464
+  ],
+  "45": [
+   1.0,
+   7.533086466869445
+  ],
+  "46": [
+   1.0,
+   7.155264440303323
+  ],
+  "47": [
+   1.0,
+   6.808407906797408
+  ],
+  "48": [
+   1.0,
+   6.489445425565132
+  ],
+  "49": [
+   1.0,
+   6.195671316292309
+  ],
+  "50": [
+   1.0,
+   5.924695835422815
+  ],
+  "51": [
+   1.0,
+   5.6744029873666815
+  ],
+  "52": [
+   1.0,
+   5.442914678495633
+  ],
+  "53": [
+   1.0,
+   5.22856016049362
+  ],
+  "54": [
+   1.0,
+   5.029849900692023
+  ],
+  "55": [
+   1.0,
+   4.845453170631365
+  ],
+  "56": [
+   1.0,
+   4.674178768123829
+  ],
+  "57": [
+   1.0,
+   4.5149583886526266
+  ],
+  "58": [
+   1.0,
+   4.3668322438003235
+  ],
+  "59": [
+   1.0,
+   4.228936591283093
+  ],
+  "60": [
+   1.0,
+   4.100492896021217
+  ],
+  "61": [
+   1.0,
+   3.980798386822591
+  ],
+  "62": [
+   0.999985,
+   3.869217810541041
+  ],
+  "63": [
+   0.999955,
+   3.765176216466244
+  ],
+  "64": [
+   0.999875,
+   3.6681526293847666
+  ],
+  "65": [
+   0.999685,
+   3.577674491168138
+  ],
+  "66": [
+   0.9993,
+   3.493312768656828
+  ],
+  "67": [
+   0.99866,
+   3.4146776406360577
+  ],
+  "68": [
+   0.99743,
+   3.341414689341452
+  ],
+  "69": [
+   0.995445,
+   3.2732015325983577
+  ],
+  "70": [
+   0.99243,
+   3.209744841721879
+  ],
+  "71": [
+   0.987585,
+   3.150777697958961
+  ],
+  "72": [
+   0.981065,
+   3.0960572467644845
+  ],
+  "73": [
+   0.971835,
+   3.045362614755892
+  ],
+  "74": [
+   0.959975,
+   2.9984930589391023
+  ],
+  "75": [
+   0.945605,
+   2.955266321869966
+  ],
+  "76": [
+   0.92892,
+   2.9155171699162916
+  ],
+  "77": [
+   0.90961,
+   2.8790960948043374
+  ],
+  "78": [
+   0.888725,
+   2.845868161244634
+  ]
+ },
+ "isotropic_share_above_limit": {
+  "4U 1543-475": 0.103715,
+  "GRO J0422+32": 0.4506,
+  "GX 339-4": 0.98885,
+  "XTE J1650-500": 0.90089
+ },
+ "O2_other_lists": {
+  "all": {
+   "entries": 127,
+   "without_secure_mass": 78,
+   "share": 0.6141732283464567
+  },
+  "without WATCHDOG class C": {
+   "entries": 101,
+   "without_secure_mass": 52,
+   "share": 0.5148514851485149
+  },
+  "BlackCAT only": {
+   "entries": 75,
+   "without_secure_mass": 57,
+   "share": 0.76
+  },
+  "WATCHDOG only": {
+   "entries": 75,
+   "without_secure_mass": 58,
+   "share": 0.7733333333333333
+  },
+  "without new Gaia": {
+   "entries": 104,
+   "without_secure_mass": 78,
+   "share": 0.75
+  },
+  "with 3K accepted": {
+   "entries": 127,
+   "without_secure_mass": 72,
+   "share": 0.5669291338582677
+  },
+  "without WATCHDOG class C and all of class 3 accepted": {
+   "entries": 101,
+   "without_secure_mass": 42,
+   "share": 0.4158415841584158
+  }
+ }
+}

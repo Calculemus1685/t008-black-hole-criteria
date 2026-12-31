@@ -1,0 +1,185 @@
+{
+ "rates": {
+  "A": {
+   "set": "main",
+   "sum": 122.86197197469876,
+   "objects_at_least_3": [
+    "XTE J1550-564",
+    "XTE J1650-500",
+    "GRO J1655-40",
+    "GX 339-4",
+    "XTE J1859+226",
+    "H 1743-322",
+    "Cyg X-1",
+    "GRS 1915+105"
+   ],
+   "chance_fixed": 4.382516255452128e-54,
+   "chance_mixture": 1.956467066304299e-08
+  },
+  "B": {
+   "set": "main",
+   "sum": 113.27192233349365,
+   "objects_at_least_3": [
+    "XTE J1550-564",
+    "XTE J1650-500",
+    "GRO J1655-40",
+    "GX 339-4",
+    "XTE J1859+226",
+    "H 1743-322",
+    "Cyg X-1",
+    "GRS 1915+105"
+   ],
+   "chance_fixed": 6.406623110031726e-50,
+   "chance_mixture": 6.40005973004549e-08
+  },
+  "A, rate x 1.4/M": {
+   "set": "main",
+   "sum": 18.89705293638417,
+   "objects_at_least_3": [
+    "GX 339-4",
+    "GRS 1915+105"
+   ],
+   "chance_fixed": 6.210322957068215e-09,
+   "chance_mixture": 0.0001392030300343915
+  },
+  "B, rate x 1.4/M": {
+   "set": "main",
+   "sum": 16.61857787767207,
+   "objects_at_least_3": [
+    "GRS 1915+105"
+   ],
+   "chance_fixed": 6.062382449365861e-08,
+   "chance_mixture": 0.00028050646370221804
+  },
+  "calculated for a surface at 9/8 R_S, luminosity x 1.0, lowest": {
+   "set": "main",
+   "sum": 108.48956545822257,
+   "objects_at_least_3": [
+    "XTE J1550-564",
+    "XTE J1650-500",
+    "GRO J1655-40",
+    "XTE J1859+226",
+    "H 1743-322",
+    "GRS 1915+105"
+   ],
+   "chance_fixed": 7.648572319283786e-48,
+   "chance_mixture": 2.9911306998158568e-06
+  },
+  "calculated for a surface at 2 R_S, luminosity x 1.0, lowest": {
+   "set": "main",
+   "sum": 94.88667437980672,
+   "objects_at_least_3": [
+    "XTE J1550-564",
+    "XTE J1859+226",
+    "H 1743-322",
+    "GRS 1915+105"
+   ],
+   "chance_fixed": 6.183593196826541e-42,
+   "chance_mixture": 1.5408329756084914e-05
+  },
+  "calculated for a surface at 3 R_S, luminosity x 1.0, lowest": {
+   "set": "main",
+   "sum": 33.120142322693724,
+   "objects_at_least_3": [
+    "XTE J1550-564",
+    "XTE J1859+226",
+    "H 1743-322",
+    "GRS 1915+105"
+   ],
+   "chance_fixed": 4.131473290177885e-15,
+   "chance_mixture": 0.00045725936627599966
+  },
+  "A, rate halved": {
+   "set": "stress",
+   "sum": 61.43098598734938,
+   "objects_at_least_3": [
+    "XTE J1550-564",
+    "GRO J1655-40",
+    "GX 339-4",
+    "H 1743-322",
+    "Cyg X-1",
+    "GRS 1915+105"
+   ],
+   "chance_fixed": 2.0934460240121137e-27,
+   "chance_mixture": 9.801420664778114e-07
+  },
+  "B, rate halved": {
+   "set": "stress",
+   "sum": 56.635961166746824,
+   "objects_at_least_3": [
+    "XTE J1550-564",
+    "GX 339-4",
+    "H 1743-322",
+    "Cyg X-1",
+    "GRS 1915+105"
+   ],
+   "chance_fixed": 2.5311307967056397e-25,
+   "chance_mixture": 2.8039919913471865e-06
+  },
+  "A, rate divided by ten": {
+   "set": "stress",
+   "sum": 12.286197197469875,
+   "objects_at_least_3": [],
+   "chance_fixed": 4.61500688807532e-06,
+   "chance_mixture": 0.0007880529902177287
+  },
+  "B, rate divided by ten": {
+   "set": "stress",
+   "sum": 11.327192233349365,
+   "objects_at_least_3": [
+    "GRS 1915+105"
+   ],
+   "chance_fixed": 1.204101001456199e-05,
+   "chance_mixture": 0.0013696723522912094
+  },
+  "calculated for a surface at 3 R_S, luminosity x 0.5, lowest": {
+   "set": "stress",
+   "sum": 7.8532706634197496,
+   "objects_at_least_3": [
+    "GRS 1915+105"
+   ],
+   "chance_fixed": 0.0003884793031115765,
+   "chance_mixture": 0.0124419147938537
+  }
+ },
+ "every_main_rate": [
+  "GRS 1915+105"
+ ],
+ "every_rate": [],
+ "GRS_1915+105": {
+  "A": 25.85,
+  "B": 38.95,
+  "A, rate x 1.4/M": 3.58,
+  "B, rate x 1.4/M": 5.4,
+  "calculated for a surface at 9/8 R_S, luminosity x 1.0, lowest": 61.14,
+  "calculated for a surface at 2 R_S, luminosity x 1.0, lowest": 56.64,
+  "calculated for a surface at 3 R_S, luminosity x 1.0, lowest": 19.6,
+  "A, rate halved": 12.92,
+  "B, rate halved": 19.48,
+  "A, rate divided by ten": 2.58,
+  "B, rate divided by ten": 3.9,
+  "calculated for a surface at 3 R_S, luminosity x 0.5, lowest": 4.13
+ },
+ "sum_main": [
+  16.61857787767207,
+  122.86197197469876
+ ],
+ "sum_stress": [
+  7.8532706634197496,
+  61.43098598734938
+ ],
+ "chance_mixture_main": [
+  1.956467066304299e-08,
+  0.00045725936627599966
+ ],
+ "chance_mixture_stress": [
+  9.801420664778114e-07,
+  0.0124419147938537
+ ],
+ "single_object": {
+  "largest_expected": 61.14,
+  "chance_mixture_expected_3": 0.319683900166014,
+  "chance_mixture_largest": 0.09647152705262907,
+  "silent_share": 0.07692307692307693
+ }
+}

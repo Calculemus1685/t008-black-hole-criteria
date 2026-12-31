@@ -1,0 +1,172 @@
+{
+ "edge_cases": {
+  "GX 339-4 at its largest inclination (78 deg)": {
+   "class": "4",
+   "prob": [
+    [
+     "1s",
+     0.0
+    ],
+    [
+     "2q",
+     0.705315
+    ],
+    [
+     "2i",
+     0.888725
+    ]
+   ]
+  },
+  "GRO J0422+32 at 45 +- 2 deg": {
+   "class": "2i",
+   "prob": [
+    [
+     "1s",
+     0.0
+    ],
+    [
+     "2q",
+     0.0
+    ],
+    [
+     "2i",
+     0.99832
+    ]
+   ]
+  }
+ },
+ "S2": {
+  "all": {
+   "class_1_or_2": 49,
+   "of": 62,
+   "share": 0.7903225806451613,
+   "met": true
+  },
+  "without_new_gaia": {
+   "class_1_or_2": 26,
+   "of": 39,
+   "share": 0.6666666666666666,
+   "met": true
+  },
+  "without_new_gaia_if_GX_339-4_fails": {
+   "class_1_or_2": 25,
+   "of": 39,
+   "share": 0.6410256410256411,
+   "met": false
+  },
+  "without_new_gaia_if_GRO_J0422+32_passes": {
+   "class_1_or_2": 27,
+   "of": 39,
+   "share": 0.6923076923076923,
+   "met": true
+  },
+  "by_the_letter": "met"
+ },
+ "criteria": {
+  "B1 no bursts": {
+   "a_step_uses_general_relativity": false,
+   "matter_model_tested_independently": false,
+   "objects_of_main_sample_milky_way": 8
+  },
+  "B2 faint in quiescence": {
+   "a_step_uses_general_relativity": false,
+   "matter_model_tested_independently": false,
+   "objects_of_main_sample_milky_way": 10
+  },
+  "B3 spectrum": {
+   "a_step_uses_general_relativity": false,
+   "matter_model_tested_independently": false,
+   "objects_of_main_sample_milky_way": 5
+  },
+  "B4 image and infrared": {
+   "a_step_uses_general_relativity": true,
+   "matter_model_tested_independently": false,
+   "objects_of_main_sample_milky_way": 0
+  },
+  "B5 ringdown": {
+   "a_step_uses_general_relativity": true,
+   "matter_model_tested_independently": false,
+   "objects_of_main_sample_milky_way": 0
+  }
+ },
+ "S1": {
+  "met_by": [
+   "B2 faint in quiescence"
+  ],
+  "B2_only_objects_heavier_than_L_M": 8,
+  "B2_period_window_x1.5": 9,
+  "B2_period_window_x3": 10,
+  "B1_range_over_variants": [
+   7,
+   9
+  ],
+  "by_the_letter": "met"
+ },
+ "O1": {
+  "by_the_letter": "met"
+ },
+ "O2": {
+  "all_entries": {
+   "classes_3_to_5_main": 13,
+   "main": 62,
+   "all_entries": 127,
+   "classes_3_to_5_all": 78,
+   "share_all": 0.6141732283464567,
+   "share_main": 0.20967741935483872
+  },
+  "all_entries_without_new_gaia": {
+   "classes_3_to_5_main": 13,
+   "main": 39,
+   "all_entries": 104,
+   "classes_3_to_5_all": 78,
+   "share_all": 0.75,
+   "share_main": 0.3333333333333333
+  },
+  "by_the_letter": "met"
+ },
+ "objects_with_horizon_evidence": {
+  "B1": [
+   "XTE J1550-564",
+   "XTE J1650-500",
+   "GRO J1655-40",
+   "GX 339-4",
+   "XTE J1859+226",
+   "H 1743-322",
+   "Cyg X-1",
+   "GRS 1915+105"
+  ],
+  "B2": [
+   "XTE J1118+480",
+   "GRO J0422+32",
+   "GRS 1009-45",
+   "XTE J1650-500",
+   "A0620-00",
+   "GS 2000+251",
+   "XTE J1859+226",
+   "GS 1124-684",
+   "4U 1543-475",
+   "XTE J1550-564"
+  ],
+  "B3": [
+   "Cyg X-1",
+   "GX 339-4",
+   "XTE J1550-564",
+   "XTE J1859+226",
+   "GRO J1655-40"
+  ],
+  "any": 15,
+  "any_and_class_1_or_2": 12,
+  "two_or_more": [
+   "Cyg X-1",
+   "GRO J1655-40",
+   "GX 339-4",
+   "XTE J1550-564",
+   "XTE J1650-500",
+   "XTE J1859+226"
+  ],
+  "of_main_sample_milky_way": 62,
+  "class_1_or_2_with_none": 37
+ },
+ "statement_A": "holds for 49 of 62 objects with the limit L_M; none is left if general relativity is not used for the limit on neutron-star masses and matter is as stiff as allowed (L_N2)",
+ "statement_B": "supported without the theory, but model-dependent (METHOD section 10); mixed"
+}

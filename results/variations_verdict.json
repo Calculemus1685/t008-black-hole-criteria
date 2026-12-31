@@ -1,0 +1,219 @@
+{
+ "S2_by_group": {
+  "choice: met": 5,
+  "choice: not met": 1,
+  "inclination: met": 5,
+  "inclination: undecided": 7,
+  "level: met": 2,
+  "level: undecided": 1,
+  "limit: met": 3,
+  "limit: not met": 6,
+  "limit: undecided": 6,
+  "main: met": 1,
+  "rule: met": 2,
+  "rule: undecided": 2,
+  "together: undecided": 2,
+  "velocity: met": 2,
+  "velocity: undecided": 5
+ },
+ "S2_all_objects_two_thirds_in": 27,
+ "S2_all_objects_of": 27,
+ "S2_old_two_thirds_in": 11,
+ "B1_objects": {
+  "A": 8,
+  "A, rate halved": 6,
+  "A, rate divided by ten": 0,
+  "A, luminosity x 0.5": 9,
+  "A, luminosity x 2.0": 7,
+  "A, rate x 1.4/M": 2,
+  "B": 8,
+  "B, rate halved": 5,
+  "B, rate divided by ten": 1,
+  "B, luminosity x 0.5": 8,
+  "B, luminosity x 2.0": 8,
+  "B, rate x 1.4/M": 1,
+  "calculated for a surface at 9/8 R_S, luminosity x 1.0, lowest": 6,
+  "calculated for a surface at 9/8 R_S, luminosity x 0.5, lowest": 5,
+  "calculated for a surface at 9/8 R_S, luminosity x 2.0, lowest": 6,
+  "calculated for a surface at 2 R_S, luminosity x 1.0, lowest": 4,
+  "calculated for a surface at 2 R_S, luminosity x 0.5, lowest": 3,
+  "calculated for a surface at 2 R_S, luminosity x 2.0, lowest": 6,
+  "calculated for a surface at 3 R_S, luminosity x 1.0, lowest": 4,
+  "calculated for a surface at 3 R_S, luminosity x 0.5, lowest": 1,
+  "calculated for a surface at 3 R_S, luminosity x 2.0, lowest": 4
+ },
+ "B1_always": [
+  "GRS 1915+105"
+ ],
+ "B1_heavy_body": [
+  "GRS 1915+105",
+  "H 1743-322",
+  "XTE J1550-564",
+  "XTE J1859+226"
+ ],
+ "B1_sum_range_without_divided_by_ten": [
+  7.8532706634197496,
+  145.64051103441096
+ ],
+ "B2_objects": {
+  "2008; periods within a factor 1.5; without upper limits of neutron stars": 9,
+  "2008; periods within a factor 1.5; with upper limits of neutron stars": 9,
+  "2008; periods within a factor 2.0; without upper limits of neutron stars": 10,
+  "2008; periods within a factor 2.0; with upper limits of neutron stars": 10,
+  "2008; periods within a factor 3.0; without upper limits of neutron stars": 10,
+  "2008; periods within a factor 3.0; with upper limits of neutron stars": 10,
+  "2014; periods within a factor 1.5; without upper limits of neutron stars": 11,
+  "2014; periods within a factor 1.5; with upper limits of neutron stars": 11,
+  "2014; periods within a factor 2.0; without upper limits of neutron stars": 11,
+  "2014; periods within a factor 2.0; with upper limits of neutron stars": 11,
+  "2014; periods within a factor 3.0; without upper limits of neutron stars": 11,
+  "2014; periods within a factor 3.0; with upper limits of neutron stars": 10,
+  "both, every neutron star, brighter value, largest distance; periods within a factor 1.5; without upper limits of neutron stars": 12,
+  "both, every neutron star, brighter value, largest distance; periods within a factor 1.5; with upper limits of neutron stars": 12,
+  "both, every neutron star, brighter value, largest distance; periods within a factor 2.0; without upper limits of neutron stars": 13,
+  "both, every neutron star, brighter value, largest distance; periods within a factor 2.0; with upper limits of neutron stars": 13,
+  "both, every neutron star, brighter value, largest distance; periods within a factor 3.0; without upper limits of neutron stars": 13,
+  "both, every neutron star, brighter value, largest distance; periods within a factor 3.0; with upper limits of neutron stars": 11
+ },
+ "horizon_evidence": {
+  "main": {
+   "objects": 15,
+   "class_1_or_2": 12,
+   "names": [
+    "4U 1543-475",
+    "A0620-00",
+    "Cyg X-1",
+    "GRO J0422+32",
+    "GRO J1655-40",
+    "GRS 1009-45",
+    "GRS 1915+105",
+    "GS 1124-684",
+    "GS 2000+251",
+    "GX 339-4",
+    "H 1743-322",
+    "XTE J1118+480",
+    "XTE J1550-564",
+    "XTE J1650-500",
+    "XTE J1859+226"
+   ]
+  },
+  "bursts only where every rate gives 3 or more": {
+   "objects": 14,
+   "class_1_or_2": 12,
+   "names": [
+    "4U 1543-475",
+    "A0620-00",
+    "Cyg X-1",
+    "GRO J0422+32",
+    "GRO J1655-40",
+    "GRS 1009-45",
+    "GRS 1915+105",
+    "GS 1124-684",
+    "GS 2000+251",
+    "GX 339-4",
+    "XTE J1118+480",
+    "XTE J1550-564",
+    "XTE J1650-500",
+    "XTE J1859+226"
+   ]
+  },
+  "bursts by the calculation for a heavy body, all radii": {
+   "objects": 15,
+   "class_1_or_2": 12,
+   "names": [
+    "4U 1543-475",
+    "A0620-00",
+    "Cyg X-1",
+    "GRO J0422+32",
+    "GRO J1655-40",
+    "GRS 1009-45",
+    "GRS 1915+105",
+    "GS 1124-684",
+    "GS 2000+251",
+    "GX 339-4",
+    "H 1743-322",
+    "XTE J1118+480",
+    "XTE J1550-564",
+    "XTE J1650-500",
+    "XTE J1859+226"
+   ]
+  },
+  "no bursts, faintness from both compilations": {
+   "objects": 16,
+   "class_1_or_2": 12,
+   "names": [
+    "4U 1543-475",
+    "A0620-00",
+    "Cyg X-1",
+    "GRO J0422+32",
+    "GRO J1655-40",
+    "GRS 1009-45",
+    "GS 1124-684",
+    "GS 2000+251",
+    "GX 339-4",
+    "H 1705-250",
+    "MAXI J1659-152",
+    "Swift J1357.2-0933",
+    "XTE J1118+480",
+    "XTE J1550-564",
+    "XTE J1650-500",
+    "XTE J1859+226"
+   ]
+  },
+  "everything, faintness from both compilations": {
+   "objects": 18,
+   "class_1_or_2": 13,
+   "names": [
+    "4U 1543-475",
+    "A0620-00",
+    "Cyg X-1",
+    "GRO J0422+32",
+    "GRO J1655-40",
+    "GRS 1009-45",
+    "GRS 1915+105",
+    "GS 1124-684",
+    "GS 2000+251",
+    "GX 339-4",
+    "H 1705-250",
+    "H 1743-322",
+    "MAXI J1659-152",
+    "Swift J1357.2-0933",
+    "XTE J1118+480",
+    "XTE J1550-564",
+    "XTE J1650-500",
+    "XTE J1859+226"
+   ]
+  },
+  "faintness alone, 2008": {
+   "objects": 10,
+   "class_1_or_2": 8,
+   "names": [
+    "4U 1543-475",
+    "A0620-00",
+    "GRO J0422+32",
+    "GRS 1009-45",
+    "GS 1124-684",
+    "GS 2000+251",
+    "XTE J1118+480",
+    "XTE J1550-564",
+    "XTE J1650-500",
+    "XTE J1859+226"
+   ]
+  },
+  "bursts alone": {
+   "objects": 8,
+   "class_1_or_2": 6,
+   "names": [
+    "Cyg X-1",
+    "GRO J1655-40",
+    "GRS 1915+105",
+    "GX 339-4",
+    "H 1743-322",
+    "XTE J1550-564",
+    "XTE J1650-500",
+    "XTE J1859+226"
+   ]
+  }
+ },
+ "heavy_without_any_horizon_evidence": 36
+}

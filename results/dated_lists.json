@@ -1,0 +1,97 @@
+{
+ "1998 orbit (van Paradijs, Table 2)": {
+  "n": 10,
+  "states": {
+   "mass, class 1 or 2": 9,
+   "orbit, limit not passed": 1
+  },
+  "decided": 9,
+  "wrong": 0,
+  "wrong_of_decided": "0/9",
+  "not_decided": 1
+ },
+ "1998 X-ray only (van Paradijs, Table 3 without Table 2)": {
+  "n": 18,
+  "states": {
+   "mass, class 1 or 2": 5,
+   "mass, class 3 only": 3,
+   "open": 9,
+   "surface": 1
+  },
+  "decided": 6,
+  "wrong": 1,
+  "wrong_of_decided": "1/6",
+  "not_decided": 12
+ },
+ "2016 WATCHDOG A": {
+  "n": 21,
+  "states": {
+   "mass, class 1 or 2": 18,
+   "orbit, limit not passed": 2,
+   "mass, class 3 only": 1
+  },
+  "decided": 18,
+  "wrong": 0,
+  "wrong_of_decided": "0/18",
+  "not_decided": 3
+ },
+ "2016 WATCHDOG B": {
+  "n": 30,
+  "states": {
+   "disputed": 2,
+   "open": 21,
+   "mass, class 3 only": 5,
+   "mass, class 1 or 2": 1,
+   "no black hole": 1
+  },
+  "decided": 2,
+  "wrong": 1,
+  "wrong_of_decided": "1/2",
+  "not_decided": 28
+ },
+ "2016 WATCHDOG C": {
+  "n": 26,
+  "states": {
+   "open": 24,
+   "surface": 2
+  },
+  "decided": 2,
+  "wrong": 2,
+  "wrong_of_decided": "2/2",
+  "not_decided": 24
+ },
+ "2016 BlackCAT dynamical": {
+  "n": 17,
+  "states": {
+   "mass, class 1 or 2": 15,
+   "orbit, limit not passed": 2
+  },
+  "decided": 15,
+  "wrong": 0,
+  "wrong_of_decided": "0/15",
+  "not_decided": 2
+ },
+ "2016 BlackCAT candidates": {
+  "n": 42,
+  "states": {
+   "mass, class 3 only": 6,
+   "open": 34,
+   "disputed": 1,
+   "mass, class 1 or 2": 1
+  },
+  "decided": 1,
+  "wrong": 0,
+  "wrong_of_decided": "0/1",
+  "not_decided": 41
+ },
+ "gaia_dr4": {
+  "candidates": 126,
+  "solid": 26,
+  "uncertain": 28,
+  "refuted": 72,
+  "source": "gaia_dr4_mazeh",
+  "counted_from": "sections 2.1 to 2.3: astrometric 103 = 60 unreliable + 5 refuted + 17 uncertain + 21 solid; velocities 8 = 5 rejected + 2 uncertain + 1 solid; combined 15 = 2 unreliable + 9 uncertain + 4 solid",
+  "note": "rejected by the authors before announcement, not a failure rate of a published list"
+ },
+ "class_1_or_2_later_with_surface": []
+}

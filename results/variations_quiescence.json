@@ -1,0 +1,686 @@
+{
+ "source": "qui_armas2014 (arXiv:1404.2134) Fig. 3, Porb_Lq2.eps",
+ "neutron_stars_2014": [
+  {
+   "P_h": 0.59,
+   "log10_L": 31.52,
+   "upper_limit": true
+  },
+  {
+   "P_h": 0.6,
+   "log10_L": 31.5,
+   "upper_limit": true
+  },
+  {
+   "P_h": 0.61,
+   "log10_L": 31.8,
+   "upper_limit": false
+  },
+  {
+   "P_h": 1.09,
+   "log10_L": 30.4,
+   "upper_limit": true
+  },
+  {
+   "P_h": 1.99,
+   "log10_L": 31.7,
+   "upper_limit": false
+  },
+  {
+   "P_h": 2.29,
+   "log10_L": 31.53,
+   "upper_limit": false
+  },
+  {
+   "P_h": 3.88,
+   "log10_L": 33.7,
+   "upper_limit": false
+  },
+  {
+   "P_h": 5.15,
+   "log10_L": 32.8,
+   "upper_limit": false
+  },
+  {
+   "P_h": 5.96,
+   "log10_L": 32.01,
+   "upper_limit": false
+  },
+  {
+   "P_h": 6.93,
+   "log10_L": 32.51,
+   "upper_limit": false
+  },
+  {
+   "P_h": 10.09,
+   "log10_L": 33.41,
+   "upper_limit": false
+  },
+  {
+   "P_h": 11.85,
+   "log10_L": 33.31,
+   "upper_limit": false
+  },
+  {
+   "P_h": 14.97,
+   "log10_L": 32.41,
+   "upper_limit": false
+  },
+  {
+   "P_h": 18.77,
+   "log10_L": 33.3,
+   "upper_limit": false
+  }
+ ],
+ "candidates_2014": [
+  {
+   "object": "MAXI J1659-152",
+   "P_figure_h": 2.4,
+   "P_h": 2.41,
+   "log10_L": 31.08,
+   "upper_limit": false
+  },
+  {
+   "object": "Swift J1357.2-0933",
+   "P_figure_h": 2.8,
+   "P_h": 2.8,
+   "log10_L": 29.93,
+   "upper_limit": false
+  },
+  {
+   "object": "XTE J1118+480",
+   "P_figure_h": 4.17,
+   "P_h": 4.08,
+   "log10_L": 30.51,
+   "upper_limit": false
+  },
+  {
+   "object": "GRO J0422+32",
+   "P_figure_h": 5.06,
+   "P_h": 5.09,
+   "log10_L": 30.9,
+   "upper_limit": false
+  },
+  {
+   "object": "XTE J1859+226",
+   "P_figure_h": 8.92,
+   "P_h": 6.62,
+   "log10_L": 31.51,
+   "upper_limit": false
+  },
+  {
+   "object": "GRS 1009-45",
+   "P_figure_h": 6.8,
+   "P_h": 6.84,
+   "log10_L": 30.94,
+   "upper_limit": true
+  },
+  {
+   "object": "A0620-00",
+   "P_figure_h": 7.76,
+   "P_h": 7.75,
+   "log10_L": 30.5,
+   "upper_limit": false
+  },
+  {
+   "object": "GS 2000+251",
+   "P_figure_h": 8.27,
+   "P_h": 8.26,
+   "log10_L": 30.41,
+   "upper_limit": false
+  },
+  {
+   "object": "GS 1124-684",
+   "P_figure_h": 9.92,
+   "P_h": 10.38,
+   "log10_L": 31.51,
+   "upper_limit": false
+  },
+  {
+   "object": "H 1705-250",
+   "P_figure_h": 12.5,
+   "P_h": 12.55,
+   "log10_L": 30.95,
+   "upper_limit": false
+  },
+  {
+   "object": "4U 1543-475",
+   "P_figure_h": 26.95,
+   "P_h": 26.79,
+   "log10_L": 31.5,
+   "upper_limit": true
+  },
+  {
+   "object": "GS 1354-64",
+   "P_figure_h": 60.0,
+   "P_h": 61.07,
+   "log10_L": 34.54,
+   "upper_limit": false
+  },
+  {
+   "object": "GRO J1655-40",
+   "P_figure_h": 62.6,
+   "P_h": 62.91,
+   "log10_L": 31.31,
+   "upper_limit": false
+  },
+  {
+   "object": "V4641 Sgr",
+   "P_figure_h": 69.61,
+   "P_h": 67.6,
+   "log10_L": 31.71,
+   "upper_limit": false
+  },
+  {
+   "object": "V404 Cyg",
+   "P_figure_h": 153.72,
+   "P_h": 155.31,
+   "log10_L": 33.71,
+   "upper_limit": false
+  }
+ ],
+ "points_left_out": [
+  {
+   "object": null,
+   "P_figure_h": 7.04,
+   "P_h": null,
+   "log10_L": 30.9,
+   "upper_limit": false
+  },
+  {
+   "object": null,
+   "P_figure_h": 27.86,
+   "P_h": null,
+   "log10_L": 31.5,
+   "upper_limit": false
+  },
+  {
+   "object": null,
+   "P_figure_h": 39.66,
+   "P_h": null,
+   "log10_L": 32.11,
+   "upper_limit": false
+  }
+ ],
+ "judgement": {
+  "2008; periods within a factor 1.5; without upper limits of neutron stars": {
+   "compared": 9,
+   "fainter": 9,
+   "fainter_class_1_2": 7,
+   "fainter_class_1_2_3": 7,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.9,
+   "gap_dex": {
+    "XTE J1118+480": 1.45,
+    "GRO J0422+32": 1.05,
+    "GRS 1009-45": 1.05,
+    "XTE J1650-500": 0.95,
+    "A0620-00": 1.45,
+    "GS 2000+251": 1.55,
+    "XTE J1859+226": 1.8,
+    "GS 1124-684": 0.9,
+    "4U 1543-475": 1.7,
+    "XTE J1550-564": null,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null
+   }
+  },
+  "2008; periods within a factor 1.5; with upper limits of neutron stars": {
+   "compared": 9,
+   "fainter": 9,
+   "fainter_class_1_2": 7,
+   "fainter_class_1_2_3": 7,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.8,
+   "gap_dex": {
+    "XTE J1118+480": 1.45,
+    "GRO J0422+32": 1.05,
+    "GRS 1009-45": 1.05,
+    "XTE J1650-500": 0.95,
+    "A0620-00": 1.45,
+    "GS 2000+251": 1.55,
+    "XTE J1859+226": 0.8,
+    "GS 1124-684": 0.8,
+    "4U 1543-475": 1.7,
+    "XTE J1550-564": null,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null
+   }
+  },
+  "2008; periods within a factor 2.0; without upper limits of neutron stars": {
+   "compared": 10,
+   "fainter": 10,
+   "fainter_class_1_2": 8,
+   "fainter_class_1_2_3": 8,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.45,
+   "gap_dex": {
+    "XTE J1118+480": 1.45,
+    "GRO J0422+32": 1.05,
+    "GRS 1009-45": 1.05,
+    "XTE J1650-500": 0.95,
+    "A0620-00": 1.45,
+    "GS 2000+251": 1.55,
+    "XTE J1859+226": 0.45,
+    "GS 1124-684": 0.45,
+    "4U 1543-475": 0.9,
+    "XTE J1550-564": 1.3,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null
+   }
+  },
+  "2008; periods within a factor 2.0; with upper limits of neutron stars": {
+   "compared": 10,
+   "fainter": 10,
+   "fainter_class_1_2": 8,
+   "fainter_class_1_2_3": 8,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.45,
+   "gap_dex": {
+    "XTE J1118+480": 1.45,
+    "GRO J0422+32": 1.05,
+    "GRS 1009-45": 1.05,
+    "XTE J1650-500": 0.95,
+    "A0620-00": 1.45,
+    "GS 2000+251": 1.55,
+    "XTE J1859+226": 0.45,
+    "GS 1124-684": 0.45,
+    "4U 1543-475": 0.9,
+    "XTE J1550-564": 1.3,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null
+   }
+  },
+  "2008; periods within a factor 3.0; without upper limits of neutron stars": {
+   "compared": 10,
+   "fainter": 10,
+   "fainter_class_1_2": 8,
+   "fainter_class_1_2_3": 8,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.45,
+   "gap_dex": {
+    "XTE J1118+480": 1.0,
+    "GRO J0422+32": 0.6,
+    "GRS 1009-45": 1.05,
+    "XTE J1650-500": 0.95,
+    "A0620-00": 1.45,
+    "GS 2000+251": 1.55,
+    "XTE J1859+226": 0.45,
+    "GS 1124-684": 0.45,
+    "4U 1543-475": 0.9,
+    "XTE J1550-564": 0.5,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null
+   }
+  },
+  "2008; periods within a factor 3.0; with upper limits of neutron stars": {
+   "compared": 10,
+   "fainter": 10,
+   "fainter_class_1_2": 8,
+   "fainter_class_1_2_3": 8,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.45,
+   "gap_dex": {
+    "XTE J1118+480": 1.0,
+    "GRO J0422+32": 0.6,
+    "GRS 1009-45": 1.05,
+    "XTE J1650-500": 0.95,
+    "A0620-00": 1.45,
+    "GS 2000+251": 1.55,
+    "XTE J1859+226": 0.45,
+    "GS 1124-684": 0.45,
+    "4U 1543-475": 0.9,
+    "XTE J1550-564": 0.5,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null
+   }
+  },
+  "2014; periods within a factor 1.5; without upper limits of neutron stars": {
+   "compared": 11,
+   "fainter": 11,
+   "fainter_class_1_2": 8,
+   "fainter_class_1_2_3": 10,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.45,
+   "gap_dex": {
+    "GRS 1009-45": 1.07,
+    "4U 1543-475": 1.8,
+    "H 1705-250": 1.46,
+    "GS 1354-64": null,
+    "XTE J1118+480": 1.5,
+    "GRO J0422+32": 1.11,
+    "A0620-00": 1.51,
+    "GS 2000+251": 1.6,
+    "XTE J1859+226": 0.5,
+    "GS 1124-684": 0.9,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null,
+    "MAXI J1659-152": 0.45,
+    "Swift J1357.2-0933": 1.6
+   }
+  },
+  "2014; periods within a factor 1.5; with upper limits of neutron stars": {
+   "compared": 11,
+   "fainter": 11,
+   "fainter_class_1_2": 8,
+   "fainter_class_1_2_3": 10,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.45,
+   "gap_dex": {
+    "GRS 1009-45": 1.07,
+    "4U 1543-475": 1.8,
+    "H 1705-250": 1.46,
+    "GS 1354-64": null,
+    "XTE J1118+480": 1.5,
+    "GRO J0422+32": 1.11,
+    "A0620-00": 1.51,
+    "GS 2000+251": 1.6,
+    "XTE J1859+226": 0.5,
+    "GS 1124-684": 0.9,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null,
+    "MAXI J1659-152": 0.45,
+    "Swift J1357.2-0933": 1.6
+   }
+  },
+  "2014; periods within a factor 2.0; without upper limits of neutron stars": {
+   "compared": 11,
+   "fainter": 11,
+   "fainter_class_1_2": 8,
+   "fainter_class_1_2_3": 10,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.45,
+   "gap_dex": {
+    "GRS 1009-45": 1.07,
+    "4U 1543-475": 0.91,
+    "H 1705-250": 1.46,
+    "GS 1354-64": null,
+    "XTE J1118+480": 1.02,
+    "GRO J0422+32": 1.11,
+    "A0620-00": 1.51,
+    "GS 2000+251": 1.6,
+    "XTE J1859+226": 0.5,
+    "GS 1124-684": 0.5,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null,
+    "MAXI J1659-152": 0.45,
+    "Swift J1357.2-0933": 1.6
+   }
+  },
+  "2014; periods within a factor 2.0; with upper limits of neutron stars": {
+   "compared": 11,
+   "fainter": 11,
+   "fainter_class_1_2": 8,
+   "fainter_class_1_2_3": 10,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.45,
+   "gap_dex": {
+    "GRS 1009-45": 1.07,
+    "4U 1543-475": 0.91,
+    "H 1705-250": 1.46,
+    "GS 1354-64": null,
+    "XTE J1118+480": 1.02,
+    "GRO J0422+32": 1.11,
+    "A0620-00": 1.51,
+    "GS 2000+251": 1.6,
+    "XTE J1859+226": 0.5,
+    "GS 1124-684": 0.5,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null,
+    "MAXI J1659-152": 0.45,
+    "Swift J1357.2-0933": 1.6
+   }
+  },
+  "2014; periods within a factor 3.0; without upper limits of neutron stars": {
+   "compared": 11,
+   "fainter": 11,
+   "fainter_class_1_2": 8,
+   "fainter_class_1_2_3": 10,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.02,
+   "gap_dex": {
+    "GRS 1009-45": 0.59,
+    "4U 1543-475": 0.91,
+    "H 1705-250": 1.06,
+    "GS 1354-64": null,
+    "XTE J1118+480": 1.02,
+    "GRO J0422+32": 0.63,
+    "A0620-00": 1.51,
+    "GS 2000+251": 1.6,
+    "XTE J1859+226": 0.02,
+    "GS 1124-684": 0.5,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null,
+    "MAXI J1659-152": 0.45,
+    "Swift J1357.2-0933": 1.6
+   }
+  },
+  "2014; periods within a factor 3.0; with upper limits of neutron stars": {
+   "compared": 11,
+   "fainter": 10,
+   "fainter_class_1_2": 8,
+   "fainter_class_1_2_3": 9,
+   "not_fainter": [
+    "MAXI J1659-152"
+   ],
+   "smallest_gap_dex": 0.02,
+   "gap_dex": {
+    "GRS 1009-45": 0.59,
+    "4U 1543-475": 0.91,
+    "H 1705-250": 1.06,
+    "GS 1354-64": null,
+    "XTE J1118+480": 1.02,
+    "GRO J0422+32": 0.63,
+    "A0620-00": 1.51,
+    "GS 2000+251": 1.6,
+    "XTE J1859+226": 0.02,
+    "GS 1124-684": 0.5,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null,
+    "MAXI J1659-152": -0.68,
+    "Swift J1357.2-0933": 0.47
+   }
+  },
+  "both, every neutron star, brighter value, largest distance; periods within a factor 1.5; without upper limits of neutron stars": {
+   "compared": 12,
+   "fainter": 12,
+   "fainter_class_1_2": 8,
+   "fainter_class_1_2_3": 10,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.12,
+   "gap_dex": {
+    "XTE J1118+480": 1.44,
+    "GRO J0422+32": 1.05,
+    "GRS 1009-45": 1.01,
+    "XTE J1650-500": 0.95,
+    "A0620-00": 1.45,
+    "GS 2000+251": 1.54,
+    "XTE J1859+226": 0.44,
+    "GS 1124-684": 0.89,
+    "4U 1543-475": 1.7,
+    "XTE J1550-564": null,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null,
+    "H 1705-250": 1.45,
+    "GS 1354-64": null,
+    "MAXI J1659-152": 0.12,
+    "Swift J1357.2-0933": 0.32
+   }
+  },
+  "both, every neutron star, brighter value, largest distance; periods within a factor 1.5; with upper limits of neutron stars": {
+   "compared": 12,
+   "fainter": 12,
+   "fainter_class_1_2": 8,
+   "fainter_class_1_2_3": 10,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.12,
+   "gap_dex": {
+    "XTE J1118+480": 1.44,
+    "GRO J0422+32": 1.05,
+    "GRS 1009-45": 1.01,
+    "XTE J1650-500": 0.95,
+    "A0620-00": 1.45,
+    "GS 2000+251": 1.54,
+    "XTE J1859+226": 0.44,
+    "GS 1124-684": 0.79,
+    "4U 1543-475": 1.7,
+    "XTE J1550-564": null,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null,
+    "H 1705-250": 1.45,
+    "GS 1354-64": null,
+    "MAXI J1659-152": 0.12,
+    "Swift J1357.2-0933": 0.32
+   }
+  },
+  "both, every neutron star, brighter value, largest distance; periods within a factor 2.0; without upper limits of neutron stars": {
+   "compared": 13,
+   "fainter": 13,
+   "fainter_class_1_2": 9,
+   "fainter_class_1_2_3": 11,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.12,
+   "gap_dex": {
+    "XTE J1118+480": 1.02,
+    "GRO J0422+32": 1.05,
+    "GRS 1009-45": 1.01,
+    "XTE J1650-500": 0.95,
+    "A0620-00": 1.45,
+    "GS 2000+251": 1.54,
+    "XTE J1859+226": 0.44,
+    "GS 1124-684": 0.44,
+    "4U 1543-475": 0.9,
+    "XTE J1550-564": 1.3,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null,
+    "H 1705-250": 1.45,
+    "GS 1354-64": null,
+    "MAXI J1659-152": 0.12,
+    "Swift J1357.2-0933": 0.32
+   }
+  },
+  "both, every neutron star, brighter value, largest distance; periods within a factor 2.0; with upper limits of neutron stars": {
+   "compared": 13,
+   "fainter": 13,
+   "fainter_class_1_2": 9,
+   "fainter_class_1_2_3": 11,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.12,
+   "gap_dex": {
+    "XTE J1118+480": 1.02,
+    "GRO J0422+32": 1.05,
+    "GRS 1009-45": 1.01,
+    "XTE J1650-500": 0.95,
+    "A0620-00": 1.45,
+    "GS 2000+251": 1.54,
+    "XTE J1859+226": 0.44,
+    "GS 1124-684": 0.44,
+    "4U 1543-475": 0.9,
+    "XTE J1550-564": 1.3,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null,
+    "H 1705-250": 1.35,
+    "GS 1354-64": null,
+    "MAXI J1659-152": 0.12,
+    "Swift J1357.2-0933": 0.32
+   }
+  },
+  "both, every neutron star, brighter value, largest distance; periods within a factor 3.0; without upper limits of neutron stars": {
+   "compared": 13,
+   "fainter": 13,
+   "fainter_class_1_2": 9,
+   "fainter_class_1_2_3": 11,
+   "not_fainter": [],
+   "smallest_gap_dex": 0.02,
+   "gap_dex": {
+    "XTE J1118+480": 0.99,
+    "GRO J0422+32": 0.6,
+    "GRS 1009-45": 0.59,
+    "XTE J1650-500": 0.95,
+    "A0620-00": 1.45,
+    "GS 2000+251": 1.54,
+    "XTE J1859+226": 0.02,
+    "GS 1124-684": 0.44,
+    "4U 1543-475": 0.9,
+    "XTE J1550-564": 0.5,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null,
+    "H 1705-250": 1.0,
+    "GS 1354-64": null,
+    "MAXI J1659-152": 0.12,
+    "Swift J1357.2-0933": 0.32
+   }
+  },
+  "both, every neutron star, brighter value, largest distance; periods within a factor 3.0; with upper limits of neutron stars": {
+   "compared": 13,
+   "fainter": 11,
+   "fainter_class_1_2": 9,
+   "fainter_class_1_2_3": 9,
+   "not_fainter": [
+    "MAXI J1659-152",
+    "Swift J1357.2-0933"
+   ],
+   "smallest_gap_dex": 0.02,
+   "gap_dex": {
+    "XTE J1118+480": 0.99,
+    "GRO J0422+32": 0.6,
+    "GRS 1009-45": 0.59,
+    "XTE J1650-500": 0.95,
+    "A0620-00": 1.45,
+    "GS 2000+251": 1.54,
+    "XTE J1859+226": 0.02,
+    "GS 1124-684": 0.44,
+    "4U 1543-475": 0.9,
+    "XTE J1550-564": 0.5,
+    "GRO J1655-40": null,
+    "V4641 Sgr": null,
+    "V404 Cyg": null,
+    "H 1705-250": 1.0,
+    "GS 1354-64": null,
+    "MAXI J1659-152": -0.98,
+    "Swift J1357.2-0933": -0.78
+   }
+  }
+ },
+ "without_periods": {
+  "faintest_measured_neutron_star_dex": 31.5,
+  "faintest_neutron_star_limit_dex": 30.4,
+  "fainter_than_every_measured_neutron_star": [
+   "XTE J1118+480",
+   "GRO J0422+32",
+   "GRS 1009-45",
+   "XTE J1650-500",
+   "A0620-00",
+   "GS 2000+251",
+   "GRO J1655-40",
+   "H 1705-250",
+   "MAXI J1659-152",
+   "Swift J1357.2-0933"
+  ],
+  "fainter_than_every_neutron_star_with_limits": [],
+  "rank_test_2_to_20_h": {
+   "candidates": 11,
+   "neutron_stars": 9,
+   "p_one_sided": 5.9537985234579665e-06,
+   "median_gap_dex": 1.8499999999999979
+  },
+  "ten_times_brighter_still_fainter": 7.0
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "n_classes_1_to_3": 65,
+ "without_evidence_of_darkness": [],
+ "by_kind_of_evidence": {
+  "X-ray source": 33,
+  "no light from the lens": 1,
+  "no second light": 26,
+  "one star in the spectrum": 5
+ },
+ "no_size": [
+  "MAXI J1535-571",
+  "MAXI J1813-095",
+  "OGLE-2011-BLG-0462"
+ ],
+ "xray_closest_approach_Rsun": {
+  "n": 30,
+  "min": 1.62,
+  "median": 5.91,
+  "max": 101.0
+ },
+ "xray_closest_approach_rg": {
+  "n": 30,
+  "min": 92300.0,
+  "median": 428000.0,
+  "max": 4070000.0
+ },
+ "xray_roche_lobe_Rsun": {
+  "n": 30,
+  "min": 1.03,
+  "median": 3.545,
+  "max": 65.1
+ },
+ "xray_roche_lobe_rg": {
+  "n": 30,
+  "min": 60500.0,
+  "median": 223500.0,
+  "max": 2610000.0
+ },
+ "no_light_closest_approach_Rsun": {
+  "n": 31,
+  "min": 12.8,
+  "median": 410.0,
+  "max": 1600.0
+ },
+ "no_light_closest_approach_rg": {
+  "n": 31,
+  "min": 790000.0,
+  "median": 18500000.0,
+  "max": 88600000.0
+ },
+ "oscillation": {
+  "GRO J1655-40": [
+   6.86,
+   450,
+   "4.78",
+   "48.5"
+  ],
+  "GRS 1915+105": [
+   11.74,
+   168,
+   "6.45",
+   "112"
+  ],
+  "H 1743-322": [
+   11.2,
+   241,
+   "5.23",
+   "86.6"
+  ],
+  "XTE J1550-564": [
+   9.12,
+   276,
+   "5.48",
+   "73.8"
+  ]
+ }
+}

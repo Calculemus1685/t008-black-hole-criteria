@@ -1,0 +1,37 @@
+{
+ "gaia_bh1": {
+  "n": 41,
+  "P": 184.8568871228577,
+  "K": 66.46572839213209,
+  "e": 0.4443035684759848,
+  "gamma": 47.51119332199314,
+  "f": 4.043852621924587,
+  "K_max_massless": 56.85393350728567,
+  "K_max_star": 46.147978065921286,
+  "chi2": 9.171289549135318,
+  "dof": 35,
+  "rms_hires": 0.07230945965602459,
+  "star_mass": 0.93
+ },
+ "neutron_stars": {
+  "listed": 125,
+  "with_mass": 122,
+  "drawn": 74,
+  "heaviest": 2.35
+ },
+ "masses": {
+  "quoted": 66,
+  "with_f": 55,
+  "groups": {
+   "X-ray sources, orbit of the star": 21,
+   "X-ray sources, no velocity of the star": 10,
+   "no X-rays, known earlier": 8,
+   "new Gaia objects": 23,
+   "other galaxies": 6
+  },
+  "without_quoted": [
+   "NGC 3201-1",
+   "NGC 3201-2"
+  ]
+ }
+}

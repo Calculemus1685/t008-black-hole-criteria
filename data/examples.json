@@ -1,0 +1,201 @@
+{
+ "about": "Inputs of the three worked examples. Every value read in the paper named.",
+ "Sgr A*": {
+  "mass": {
+   "value": 4297000.0,
+   "error": 12000.0,
+   "unit": "M_sun",
+   "source": "gc_gravity2022",
+   "pdf_page": 10,
+   "note": ""
+  },
+  "distance": {
+   "value": 8277,
+   "error": 9,
+   "unit": "pc",
+   "source": "gc_gravity2022",
+   "pdf_page": 10,
+   "note": ""
+  },
+  "S2_a": {
+   "value": 0.12495,
+   "error": 4e-05,
+   "unit": "arcsec",
+   "source": "gc_gravity2022",
+   "pdf_page": 10,
+   "note": ""
+  },
+  "S2_e": {
+   "value": 0.88441,
+   "error": 6e-05,
+   "unit": "",
+   "source": "gc_gravity2022",
+   "pdf_page": 10,
+   "note": ""
+  },
+  "S29_a": {
+   "value": 0.3975,
+   "error": 0.0016,
+   "unit": "arcsec",
+   "source": "gc_gravity2022",
+   "pdf_page": 10,
+   "note": ""
+  },
+  "S29_e": {
+   "value": 0.9693,
+   "error": 0.0001,
+   "unit": "",
+   "source": "gc_gravity2022",
+   "pdf_page": 10,
+   "note": ""
+  },
+  "ring_diameter": {
+   "value": 51.3,
+   "error": 2.0,
+   "unit": "microarcsec",
+   "source": "gc_eht6",
+   "pdf_page": 15,
+   "note": "average of several image methods"
+  },
+  "outer_diameter_max": {
+   "value": 88,
+   "error": null,
+   "unit": "microarcsec",
+   "source": "gc_eht6",
+   "pdf_page": 15,
+   "note": "95 percent"
+  },
+  "surface_luminosity_min": {
+   "value": 5e+35,
+   "error": null,
+   "unit": "erg/s",
+   "source": "gc_eht6",
+   "pdf_page": 15,
+   "note": "if the infalling light alone were re-emitted by a surface"
+  },
+  "infrared_factor": {
+   "value": "nearly two orders of magnitude below that",
+   "error": null,
+   "unit": "",
+   "source": "gc_eht6",
+   "pdf_page": 16,
+   "note": ""
+  },
+  "gap": {
+   "value": "surfaces 1e-23 to 1e-14 of a horizon radius above the horizon are not excluded",
+   "error": null,
+   "unit": "",
+   "source": "gc_eht6",
+   "pdf_page": 18,
+   "note": "the authors' own statement; mu in R = (1 + mu) R_H"
+  }
+ },
+ "M87": {
+  "mass_stars": {
+   "value": 6600000000.0,
+   "error": 400000000.0,
+   "unit": "M_sun",
+   "source": "gal_gebhardt2011",
+   "pdf_page": 1,
+   "note": "for 17.9 Mpc (pdf p. 2); scales with distance"
+  },
+  "distance_of_mass": {
+   "value": 17.9,
+   "error": null,
+   "unit": "Mpc",
+   "source": "gal_gebhardt2011",
+   "pdf_page": 2,
+   "note": ""
+  },
+  "mass_gas": {
+   "value": 3500000000.0,
+   "error": 900000000.0,
+   "unit": "M_sun",
+   "source": "gal_eht_m87_6",
+   "pdf_page": 1,
+   "note": "+0.9 -0.7, Walsh et al. 2013 as quoted there; for 17.9 Mpc"
+  },
+  "star_resolution": {
+   "value": 0.08,
+   "error": null,
+   "unit": "arcsec",
+   "source": "gal_gebhardt2011",
+   "pdf_page": 3,
+   "note": "width of the sharpest image component"
+  },
+  "ring_diameter": {
+   "value": 42,
+   "error": 3,
+   "unit": "microarcsec",
+   "source": "gal_eht_m87_6",
+   "pdf_page": 1,
+   "note": ""
+  },
+  "theta_g_from_ring": {
+   "value": 3.8,
+   "error": 0.4,
+   "unit": "microarcsec",
+   "source": "gal_eht_m87_6",
+   "pdf_page": 1,
+   "note": "uses simulated images in general relativity"
+  },
+  "surface_luminosity": {
+   "value": 1e+44,
+   "error": null,
+   "unit": "erg/s",
+   "source": "hor_broderick2015",
+   "pdf_page": 7,
+   "note": "expected from the power of the jet; ruled out with high confidence, says the paper"
+  }
+ },
+ "GW150914": {
+  "chirp_mass": {
+   "value": 30,
+   "error": null,
+   "unit": "M_sun",
+   "source": "gw_basic",
+   "pdf_page": 4,
+   "note": "detector frame; the authors' conservative value, constant to 35 percent"
+  },
+  "f_gw_max": {
+   "value": 150,
+   "error": null,
+   "unit": "Hz",
+   "source": "gw_basic",
+   "pdf_page": 3,
+   "note": "gravitational-wave frequency at the largest amplitude"
+  },
+  "m1": {
+   "value": 36,
+   "error": 5,
+   "unit": "M_sun",
+   "source": "gw_150914",
+   "pdf_page": 7,
+   "note": "source frame, from the waveforms of general relativity"
+  },
+  "m2": {
+   "value": 29,
+   "error": 4,
+   "unit": "M_sun",
+   "source": "gw_150914",
+   "pdf_page": 7,
+   "note": ""
+  },
+  "ringdown_f": {
+   "value": 251,
+   "error": 8,
+   "unit": "Hz",
+   "source": "crit_gw150914_tests",
+   "pdf_page": 10,
+   "note": "predicted from the masses; the data prefer a damped oscillation that agrees"
+  },
+  "ringdown_tau": {
+   "value": 4.0,
+   "error": 0.3,
+   "unit": "ms",
+   "source": "crit_gw150914_tests",
+   "pdf_page": 10,
+   "note": ""
+  }
+ }
+}

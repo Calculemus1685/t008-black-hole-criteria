@@ -1,0 +1,61 @@
+object,quantity,catnoir,original,original_source,verdict
+GRS 1915+105,P,33.5+1.5-1.5,33.85±0.16 d,obj_grs1915_steeghs p.1,"agrees within errors (difference 0.35, errors 1.5 and 0.16)"
+GRS 1915+105,K,140.0+15.0-15.0,126±1 km/s,obj_grs1915_steeghs p.1,"agrees within errors (difference 14, errors 15.0 and 1)"
+GRS 1915+105,i,70.0+2.0-2.0,60±5 deg,obj_grs1915_reid2014 p.1,"agrees within errors (difference 10, errors 2.0 and 5)"
+GRS 1915+105,M,14.0+4.0-4.0,10.1±0.6 Msun,obj_grs1915_steeghs p.1,"agrees within errors (difference 3.9, errors 4.0 and 0.6)"
+Cyg X-1,P,5.599829+1.6e-05-1.6e-05,5.599829±0.000016 d,obj_cygx1_orosz2011 p.3,same
+Cyg X-1,K,75.57+0.7-0.7,75.21 [74.80..75.63] km/s,obj_cygx1_mj2021 p.17,same
+Cyg X-1,e,0.018+0.003-0.003,0.0189 [0.0163..0.0217] ,obj_cygx1_mj2021 p.17,"agrees within errors (difference 0.0009, errors 0.003 and 0.0028)"
+Cyg X-1,i,27.06+0.76-0.76,27.51 [26.94..28.28] deg,obj_cygx1_mj2021 p.17,"agrees within errors (difference 0.45, errors 0.76 and 0.77)"
+Cyg X-1,M,14.81+0.98-0.98,21.2±2.2 Msun,obj_cygx1_mj2021 p.3,DIFFERS
+NGC 300 X-1,P,1.3663375+1.25e-05-1.25e-05,32.7921±0.0003 h,obj_ngc300_binder2021 p.1,same
+NGC 300 X-1,K,267.5+7.7-7.7,267.5±7.7 km/s,obj_ngc300_crowther2010 p.3,same
+NGC 300 X-1,i,60.0..75.0,60..75 deg,obj_ngc300_binder2021 p.1,compare by eye (range or limit)
+NGC 300 X-1,M,17.0+4.0-4.0,17±4 Msun,obj_ngc300_binder2021 p.1,same
+XTE J1650-500,P,0.3205+0.0007-0.0007,0.3205±0.0007 d,obj_xtej1650_orosz2004 p.1,same
+XTE J1650-500,K,435.0+30.0-30.0,435±30 km/s,obj_xtej1650_orosz2004 p.1,same
+XTE J1650-500,i,50.0..70.0,>=50±3 deg,obj_xtej1650_orosz2004 p.2,compare by eye (range or limit)
+XTE J1650-500,M,4.0..7.3,<=7.3 Msun,obj_xtej1650_orosz2004 p.2,compare by eye (range or limit)
+LMC X-1,P,3.90917+5e-05-5e-05,3.90917±0.00005 d,obj_lmcx1_orosz2009 p.35,same
+LMC X-1,K,71.61+1.1-1.1,71.61±1.10 km/s,obj_lmcx1_orosz2009 p.35,same
+LMC X-1,e,0.0256+0.0066-0.0066,0.0256±0.0066 ,obj_lmcx1_orosz2009 p.35,same
+LMC X-1,i,36.38+2.02-2.02,36.38±1.92 deg,obj_lmcx1_orosz2009 p.2,same
+LMC X-1,M,10.91+1.54-1.54,10.91±1.41 Msun,obj_lmcx1_orosz2009 p.2,same
+V404 Cyg,P,6.4714+0.0001-0.0001,6.471170(2) d,obj_v404_casares2019 p.5,"same (difference 0.00023, errors 0.0001 and 2e-06)"
+V404 Cyg,K,208.5+0.7-0.7,208.4±0.5 km/s,obj_v404_casares2019 p.5,same
+V404 Cyg,i,67.0+3.0-1.0,67+3-1 deg,obj_v404_khargharia2010 p.12,same
+V404 Cyg,M,9.0+0.2-0.6,9.0+0.2-0.6 Msun,obj_v404_khargharia2010 p.2,same
+IC 10 X-1,P,1.45175+1e-05-1e-05,34.93±0.04 h,obj_ic10_silverman2008 p.1,same
+IC 10 X-1,K,370.0+20.0-20.0,370±20 km/s,obj_ic10_silverman2008 p.1,same
+IC 10 X-1,i,78.0..90.0,,,no value read in the paper
+IC 10 X-1,M,23.1+2.1-2.1,>=23.1±2.1 Msun,obj_ic10_silverman2008 p.4,compare by eye (range or limit)
+HD 130298,P,14.62959+0.00085-0.00085,14.62959±0.000854 d,obj_hd130298_mahy2022 p.7,same
+HD 130298,K,71.78+0.68-0.68,71.78±0.68 km/s,obj_hd130298_mahy2022 p.7,same
+HD 130298,e,0.457+0.007-0.007,0.457±0.007 ,obj_hd130298_mahy2022 p.7,same
+HD 130298,i,54.0+16.0-16.0,54±16 deg,obj_hd130298_mahy2022 p.47,same
+HD 130298,M,8.8+3.5-1.5,8.8+3.5-1.5 Msun,obj_hd130298_mahy2022 p.47,same
+NGC 3201-2,P,object not in CatNoir,2.2422±0.0001 d,det_giesers2019 p.22,no value in CatNoir
+NGC 3201-2,K,object not in CatNoir,305.5±7.7 km/s,det_giesers2019 p.22,no value in CatNoir
+NGC 3201-2,e,object not in CatNoir,0.07±0.04 ,det_giesers2019 p.13,no value in CatNoir
+MAXI J1535-571,M,8.9+1.0-1.0,8.9±1.0 Msun,obj_maxij1535_shang p.1,same
+H 1705-250,P,0.5228+0.0044-0.0044,0.5228±0.0044 d,obj_h1705_harlaftis1997 p.4,same
+H 1705-250,K,441.0+6.0-6.0,441±6 km/s,obj_h1705_harlaftis1997 p.4,same
+H 1705-250,i,60.0..80.0,60..80 deg,obj_h1705_remillard1996 p.1,compare by eye (range or limit)
+H 1705-250,M,5.0..7.4,6±1 Msun,obj_h1705_remillard1996 p.1,compare by eye (range or limit)
+G3425,P,879.11+3.22-2.57,879.11+3.22-2.57 d,obj_g3425_wang2024 p.22,same
+G3425,K,22.91+0.13-0.14,22.9±0.1 km/s,obj_g3425_wang2024 p.3,same
+G3425,e,,0.05±0.01 ,obj_g3425_wang2024 p.3,no value in CatNoir
+G3425,i,89.3+15.48-10.08,89+15-10 deg,obj_g3425_wang2024 p.3,same
+G3425,M,3.58+0.8-0.47,3.6+0.8-0.5 Msun,obj_g3425_wang2024 p.2,same
+Gaia BH20,P,586.0+1.4-1.4,585.95±1.36 d,gaia_dr4_mazeh p.7,same
+Gaia BH20,e,0.432+0.03-0.03,0.43±0.03 ,gaia_dr4_mazeh p.7,same
+Gaia BH20,i,65.6+1.2-1.2,,,no value read in the paper
+Gaia BH20,M,7.82+0.81-0.71,7.82+0.81-0.71 Msun,gaia_dr4_mazeh p.7,same
+Gaia BH13,P,1147.0+17.0-17.0,1147±16 d,gaia_dr4_mazeh p.7,same
+Gaia BH13,e,0.192+0.051-0.051,0.19±0.05 ,gaia_dr4_mazeh p.7,"agrees within errors (difference 0.002, errors 0.051 and 0.05)"
+Gaia BH13,i,98.2+1.6-1.6,,,no value read in the paper
+Gaia BH13,M,6.0+1.5-1.1,6.03+1.54-1.10 Msun,gaia_dr4_mazeh p.7,same
+Gaia BH19,P,622.0+1.8-1.8,621.99±1.76 d,gaia_dr4_mazeh p.7,same
+Gaia BH19,e,0.036+0.03-0.03,0.04±0.03 ,gaia_dr4_mazeh p.7,"agrees within errors (difference 0.004, errors 0.03 and 0.03)"
+Gaia BH19,i,50.6+1.8-1.8,,,no value read in the paper
+Gaia BH19,M,7.05+0.76-0.66,7.05+0.76-0.66 Msun,gaia_dr4_mazeh p.7,same

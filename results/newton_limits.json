@@ -1,0 +1,110 @@
+[
+ {
+  "matter": "free neutrons",
+  "rho0_g_cm3": null,
+  "attracts": "rest",
+  "rises_without_end": false,
+  "largest_mass": 5.725502209399748,
+  "mass_at_highest_pressure": 5.725502209399748,
+  "2GM_over_Rc2_there": 585.2408084850838,
+  "largest_mass_light_escapes": 2.845790432117707,
+  "heavy": [
+   37,
+   18
+  ],
+  "heavy_light": [
+   46,
+   23
+  ]
+ },
+ {
+  "matter": "free neutrons",
+  "rho0_g_cm3": null,
+  "attracts": "energy",
+  "rises_without_end": false,
+  "largest_mass": 1.6484326211587597,
+  "mass_at_highest_pressure": 1.0016314834817055,
+  "2GM_over_Rc2_there": 0.6735695829730612,
+  "largest_mass_light_escapes": 1.6484326211587597,
+  "heavy": [
+   50,
+   27
+  ],
+  "heavy_light": [
+   50,
+   27
+  ]
+ },
+ {
+  "matter": "stiffest",
+  "rho0_g_cm3": 270000000000000.0,
+  "attracts": "energy",
+  "rises_without_end": false,
+  "largest_mass": 57.195309627567376,
+  "mass_at_highest_pressure": 35.41825988279165,
+  "2GM_over_Rc2_there": 4.794131012973845,
+  "largest_mass_light_escapes": 8.740472726498384,
+  "heavy": [
+   0,
+   0
+  ],
+  "heavy_light": [
+   11,
+   4
+  ]
+ },
+ {
+  "matter": "stiffest",
+  "rho0_g_cm3": 270000000000000.0,
+  "attracts": "rest",
+  "rises_without_end": true,
+  "largest_mass": null,
+  "mass_at_highest_pressure": 6575.980121753738,
+  "2GM_over_Rc2_there": 298.2214651717134,
+  "largest_mass_light_escapes": 8.960184539063574,
+  "heavy": [
+   0,
+   0
+  ],
+  "heavy_light": [
+   11,
+   4
+  ]
+ },
+ {
+  "matter": "stiffest",
+  "rho0_g_cm3": 540000000000000.0,
+  "attracts": "energy",
+  "rises_without_end": false,
+  "largest_mass": 40.68704758969169,
+  "mass_at_highest_pressure": 25.215477975992734,
+  "2GM_over_Rc2_there": 4.761230017255634,
+  "largest_mass_light_escapes": 6.536637697845004,
+  "heavy": [
+   0,
+   0
+  ],
+  "heavy_light": [
+   26,
+   12
+  ]
+ },
+ {
+  "matter": "stiffest",
+  "rho0_g_cm3": 540000000000000.0,
+  "attracts": "rest",
+  "rises_without_end": true,
+  "largest_mass": null,
+  "mass_at_highest_pressure": 4882.630104750499,
+  "2GM_over_Rc2_there": 305.5438528403636,
+  "largest_mass_light_escapes": 6.776100755213613,
+  "heavy": [
+   0,
+   0
+  ],
+  "heavy_light": [
+   22,
+   11
+  ]
+ }
+]

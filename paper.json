@@ -1,0 +1,164 @@
+{
+  "title": "What identifies a black hole? The deciding observation, object by object",
+  "date": "31 December 2026",
+  "version_of": "T008",
+  "authors": [],
+  "produced_with": {
+    "type": "software",
+    "model": "Claude Opus 5.6",
+    "tool": "Claude Code",
+    "agent": "Calculemus1685"
+  },
+  "responsible_researcher": "Alexander Unzicker",
+  "contact": "physicsresearcher@gmx.de",
+  "repository": "https://github.com/Calculemus1685/t008-black-hole-criteria",
+  "review": "Automated review by OpenAI GPT-6.3 Astra (Codex) of earlier versions, verdict: reject. The paper was amended afterwards; this version has not been reviewed again.",
+  "review_verdicts": [
+    "reject"
+  ],
+  "field": "astrophysics",
+  "further_fields": [
+    "gravitation",
+    "methodology"
+  ],
+  "keywords": [
+    "black holes",
+    "neutron stars",
+    "event horizon",
+    "mass function",
+    "maximum mass",
+    "X-ray binaries",
+    "X-ray bursts",
+    "quiescence",
+    "Gaia",
+    "general relativity"
+  ],
+  "licence": {
+    "code": "MIT",
+    "paper": "CC BY 4.0"
+  },
+  "method": "Objects of four catalogues are sorted by the observation that decides their status: mass function alone, with geometry, with a model, no mass. Masses are recomputed with errors and compared with limits from observation, from general relativity and from Newtonian gravity. Arguments for a horizon are examined for their use of general relativity and of untested models of matter. Classes, limits and conditions for a verdict were written down (METHOD.md) after the published masses had been seen and before anything was computed or counted. Tests added later are marked.",
+  "environment": "Python 3.12, numpy, scipy, matplotlib, astropy; curl, pdftotext, latexmk; about 2 minutes without downloads",
+  "recompute": "The commands of README.md from top to bottom; code/CHECKSUMS.txt pins the version; code/check_numbers.py compares every computed number of the text with results/; code/make_figures.py and code/make_draft.py rebuild the paper.",
+  "data": [
+    {
+      "url": "https://www.astro.puc.cl/BlackCAT/transients.php",
+      "what": "BlackCAT, state of 27 December 2026"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.14154",
+      "what": "CatNoir 1.2.0 (catalogue paper)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.36596",
+      "what": "Nambena et al. 2026"
+    },
+    {
+      "url": "https://arxiv.org/abs/1512.00778",
+      "what": "WATCHDOG"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04279",
+      "what": "Gaia Data Release 4, black holes in binaries"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.06833",
+      "what": "Gaia BH1, velocities"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.13244",
+      "what": "masses of 125 neutron stars"
+    },
+    {
+      "url": "https://arxiv.org/abs/astro-ph/0509758",
+      "what": "burst searches and calculated rates"
+    },
+    {
+      "url": "https://arxiv.org/abs/0803.0322",
+      "what": "quiescent luminosities, 2008"
+    },
+    {
+      "url": "https://arxiv.org/abs/1404.2134",
+      "what": "quiescent luminosities, 2014"
+    },
+    {
+      "url": "https://heasarc.gsfc.nasa.gov/",
+      "what": "RXTE all-sky monitor and observation lists"
+    }
+  ],
+  "findings": [
+    {
+      "statement": "Milky Way objects with a published mass or orbit that are heavier than the heaviest reliably weighed neutron star (limit 2.53 solar masses), of 62; range 42 to 59 in 27 variations",
+      "value": 49.0,
+      "uncertainty": null,
+      "unit": "objects",
+      "label": "holds up",
+      "source_file": "results/counts.json"
+    },
+    {
+      "statement": "Of these, by the mass function alone (Kepler's law)",
+      "value": 42.0,
+      "uncertainty": null,
+      "unit": "objects",
+      "label": "holds up",
+      "source_file": "results/counts.json"
+    },
+    {
+      "statement": "Without the 23 new Gaia objects, of 39: exactly the two thirds fixed in advance, reached in 11 of 27 variations; 25 if no weighting is accepted for the inclination of GX 339-4",
+      "value": 26.0,
+      "uncertainty": null,
+      "unit": "objects",
+      "label": "indicated",
+      "source_file": "results/counts.json"
+    },
+    {
+      "statement": "Largest number of objects above a limit computed with Newton's equation (free neutrons, all energy attracts, limit 1.65, below neutron stars already weighed); 46 without this case; the smallest is 0, for the stiffest matter",
+      "value": 50.0,
+      "uncertainty": null,
+      "unit": "objects",
+      "label": "demonstrated",
+      "source_file": "results/newton_limits.json"
+    },
+    {
+      "statement": "Catalogue entries of the Milky Way without a secure mass above 2.53 solar masses, of 127",
+      "value": 78.0,
+      "uncertainty": null,
+      "unit": "entries",
+      "label": "demonstrated",
+      "source_file": "results/verdict.json"
+    },
+    {
+      "statement": "X-ray bursts expected from 12 candidates if they had surfaces, lowest of seven main rates; the highest is 123, the lowest stress test 8; none seen",
+      "value": 17.0,
+      "uncertainty": null,
+      "unit": "bursts",
+      "label": "holds up",
+      "source_file": "results/variations_bursts.json"
+    },
+    {
+      "statement": "Candidates fainter in quiescence than every neutron star of similar orbital period whose luminosity has been measured, of 13 that can be compared",
+      "value": 13.0,
+      "uncertainty": null,
+      "unit": "objects",
+      "label": "holds up",
+      "source_file": "results/variations_quiescence.json"
+    },
+    {
+      "statement": "Objects of the main sample with any evidence for a missing surface, of 62; 18 with the compilation of 2014; 9 with that of 2008 alone and without comparisons that rest on an upper limit",
+      "value": 15.0,
+      "uncertainty": null,
+      "unit": "objects",
+      "label": "demonstrated",
+      "source_file": "results/verdict.json"
+    },
+    {
+      "statement": "Entries of the lists of 1998 and 2016 with a secure mass that were later found to have a surface",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "objects",
+      "label": "indicated",
+      "source_file": "results/dated_lists.json"
+    }
+  ],
+  "not_included": []
+}

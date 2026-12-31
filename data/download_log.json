@@ -1,0 +1,2971 @@
+{
+ "blackcat_list": {
+  "url": "https://www.astro.puc.cl/BlackCAT/transients.php",
+  "what": "BlackCAT list of transients",
+  "http": "200",
+  "bytes": 80330,
+  "date": "2026-12-30T06:47:07",
+  "file": "data/raw/blackcat/transients.html",
+  "sha256": "af98597dfc101f37c6f2a7ce79c22054eec3fb59ae2b518cef07b4f99f48dad2"
+ },
+ "blackcat_references": {
+  "url": "https://www.astro.puc.cl/BlackCAT/references.php",
+  "what": "BlackCAT references",
+  "http": "200",
+  "bytes": 462829,
+  "date": "2026-12-30T06:47:08",
+  "file": "data/raw/blackcat/references.html",
+  "sha256": "63ab1455182cb674122d324d6fa303377c0dfd5a2e207eecb7c8f37f4725be13"
+ },
+ "catnoir_table": {
+  "url": "https://catnoir.iag.usp.br/js/BH_Catalog.json",
+  "what": "CatNoir table",
+  "http": "200",
+  "bytes": 153534,
+  "date": "2026-12-30T06:47:07",
+  "file": "data/raw/catnoir/BH_Catalog.json",
+  "sha256": "d2e6487f48f288df6483744daa171214fba44d419cdc2d68ca4a4fd19a9a1e06"
+ },
+ "catnoir_version": {
+  "url": "https://catnoir.iag.usp.br/js/site_version.json",
+  "what": "CatNoir version",
+  "http": "200",
+  "bytes": 27,
+  "date": "2026-12-30T06:47:06",
+  "file": "data/raw/catnoir/site_version.json",
+  "sha256": "5f488c7f80b1ad9181031d791ad89214644225ed33b8ae21e242416182198070"
+ },
+ "catnoir_index_js": {
+  "url": "https://catnoir.iag.usp.br/js/index.js",
+  "what": "CatNoir script, meaning of the columns",
+  "http": "200",
+  "bytes": 22452,
+  "date": "2026-12-30T06:47:07",
+  "file": "data/raw/catnoir/index.js.txt",
+  "sha256": "f02868b2be2a5be433dcffe105171650a32aa48c55193a8d37c76b00b13e7f8f"
+ },
+ "vizier_blackcat_2016": {
+  "url": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J/A%2bA/587/A61&-out.all&-out.max=unlimited",
+  "what": "BlackCAT as published 2016 (VizieR J/A+A/587/A61)",
+  "http": "404",
+  "bytes": 4245,
+  "date": "2026-12-30T06:47:07",
+  "error": "HTTP 404"
+ },
+ "blackcat_01": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=1",
+  "what": "BlackCAT object 1",
+  "http": "200",
+  "bytes": 12662,
+  "date": "2026-12-30T06:47:09",
+  "file": "data/raw/blackcat/info_01.html",
+  "sha256": "a0601bf67c0f2400c5cba437087e8dc9603db29bb350f946e5e0fe76c4ce25e0"
+ },
+ "blackcat_02": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=2",
+  "what": "BlackCAT object 2",
+  "http": "200",
+  "bytes": 13460,
+  "date": "2026-12-30T06:47:09",
+  "file": "data/raw/blackcat/info_02.html",
+  "sha256": "db9eff5216a017995eb3726efe1a3a62db53ca9da68f3fadbce832eba1747630"
+ },
+ "blackcat_03": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=3",
+  "what": "BlackCAT object 3",
+  "http": "200",
+  "bytes": 17700,
+  "date": "2026-12-30T06:47:09",
+  "file": "data/raw/blackcat/info_03.html",
+  "sha256": "aa731430828e9a57bbb97f2f8da9311146fbc0b58f60adc50b118bb321e54a46"
+ },
+ "blackcat_04": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=4",
+  "what": "BlackCAT object 4",
+  "http": "200",
+  "bytes": 14266,
+  "date": "2026-12-30T06:47:09",
+  "file": "data/raw/blackcat/info_04.html",
+  "sha256": "1e84c722229f6a788cab4caa0d6227418a3ec97d49501da6ad611184a639679f"
+ },
+ "blackcat_05": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=5",
+  "what": "BlackCAT object 5",
+  "http": "200",
+  "bytes": 17639,
+  "date": "2026-12-30T06:47:10",
+  "file": "data/raw/blackcat/info_05.html",
+  "sha256": "865814ffbb4e1791f66cc85623d7eaf967052a606b5470ff283f251f01587189"
+ },
+ "blackcat_06": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=6",
+  "what": "BlackCAT object 6",
+  "http": "200",
+  "bytes": 17542,
+  "date": "2026-12-30T06:47:10",
+  "file": "data/raw/blackcat/info_06.html",
+  "sha256": "f7d52abf5336f303de1c2f52367c7ed7427e8c9c32e554793eb014edbd9cb3b6"
+ },
+ "blackcat_07": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=7",
+  "what": "BlackCAT object 7",
+  "http": "200",
+  "bytes": 17468,
+  "date": "2026-12-30T06:47:10",
+  "file": "data/raw/blackcat/info_07.html",
+  "sha256": "e1fa153ef696b2eb9cd7496cf1bbed4d32cbf864f30ee252e84e23a00acbccb8"
+ },
+ "blackcat_08": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=8",
+  "what": "BlackCAT object 8",
+  "http": "200",
+  "bytes": 13285,
+  "date": "2026-12-30T06:47:10",
+  "file": "data/raw/blackcat/info_08.html",
+  "sha256": "5a46ea6f6e6a3006df1a077d8fbbf0250f6d41fadc1b27ca97a6f1025c0966b1"
+ },
+ "blackcat_09": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=9",
+  "what": "BlackCAT object 9",
+  "http": "200",
+  "bytes": 16520,
+  "date": "2026-12-30T06:47:11",
+  "file": "data/raw/blackcat/info_09.html",
+  "sha256": "696277b8d680fcb4dc87adb668a5f2e401f9cfe62c298ef161790121da8f3e32"
+ },
+ "blackcat_10": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=10",
+  "what": "BlackCAT object 10",
+  "http": "200",
+  "bytes": 14977,
+  "date": "2026-12-30T06:47:11",
+  "file": "data/raw/blackcat/info_10.html",
+  "sha256": "ba1420728b95218a9d59a56e02634410b5d01f73119da0982bac4fd1b9e6227a"
+ },
+ "blackcat_11": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=11",
+  "what": "BlackCAT object 11",
+  "http": "200",
+  "bytes": 13334,
+  "date": "2026-12-30T06:47:11",
+  "file": "data/raw/blackcat/info_11.html",
+  "sha256": "0ba4d8279edf0f04e695a2705ccaaac54d6e73e2f74b0411d37deca5e2ded33a"
+ },
+ "blackcat_12": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=12",
+  "what": "BlackCAT object 12",
+  "http": "200",
+  "bytes": 19289,
+  "date": "2026-12-30T06:47:11",
+  "file": "data/raw/blackcat/info_12.html",
+  "sha256": "28434a966abd459aac1822b23988ef16d1e08ed759146ed1697f8058d9ba2da2"
+ },
+ "blackcat_13": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=13",
+  "what": "BlackCAT object 13",
+  "http": "200",
+  "bytes": 18145,
+  "date": "2026-12-30T06:47:12",
+  "file": "data/raw/blackcat/info_13.html",
+  "sha256": "38b91153f23bb00d7e5ec96f61e5d1c7f3f2e6e621839dcb784de7ecb1e214ec"
+ },
+ "blackcat_14": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=14",
+  "what": "BlackCAT object 14",
+  "http": "200",
+  "bytes": 12729,
+  "date": "2026-12-30T06:47:12",
+  "file": "data/raw/blackcat/info_14.html",
+  "sha256": "71105f42022a13adc41186cf7d37181c12c1acd364a54d0ce3539f5b8ef47b44"
+ },
+ "blackcat_15": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=15",
+  "what": "BlackCAT object 15",
+  "http": "200",
+  "bytes": 18270,
+  "date": "2026-12-30T06:47:12",
+  "file": "data/raw/blackcat/info_15.html",
+  "sha256": "9d27cd6612b699ce5432d65170b63b9d7483c948a67d5b952cdd075c965fbb21"
+ },
+ "blackcat_16": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=16",
+  "what": "BlackCAT object 16",
+  "http": "200",
+  "bytes": 16645,
+  "date": "2026-12-30T06:47:12",
+  "file": "data/raw/blackcat/info_16.html",
+  "sha256": "2b8239a20f85dfdb9ae34aa1e1ae4f2be6aa63d804a8f011686b65a23452761d"
+ },
+ "blackcat_17": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=17",
+  "what": "BlackCAT object 17",
+  "http": "200",
+  "bytes": 17686,
+  "date": "2026-12-30T06:47:13",
+  "file": "data/raw/blackcat/info_17.html",
+  "sha256": "2db42d444f53a6612135137c884396c25af31b2e1ee8c7bdc3649c6ceed3ba24"
+ },
+ "blackcat_18": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=18",
+  "what": "BlackCAT object 18",
+  "http": "200",
+  "bytes": 16467,
+  "date": "2026-12-30T06:47:13",
+  "file": "data/raw/blackcat/info_18.html",
+  "sha256": "56b4e17350005c7c3fc02ff18feda8c6c1e18bf6be540aa3c39e56fa5a940801"
+ },
+ "blackcat_19": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=19",
+  "what": "BlackCAT object 19",
+  "http": "200",
+  "bytes": 16432,
+  "date": "2026-12-30T06:47:13",
+  "file": "data/raw/blackcat/info_19.html",
+  "sha256": "4fc37dfd4ba7590efc30459551ed6a689ce59c9846154252afac2857fdea547e"
+ },
+ "blackcat_20": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=20",
+  "what": "BlackCAT object 20",
+  "http": "200",
+  "bytes": 19409,
+  "date": "2026-12-30T06:47:13",
+  "file": "data/raw/blackcat/info_20.html",
+  "sha256": "143b1d9952c06a6b0d87ebac7a0a78a39251d9b02ef0e5f64d490e3432398f5f"
+ },
+ "blackcat_21": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=21",
+  "what": "BlackCAT object 21",
+  "http": "200",
+  "bytes": 16834,
+  "date": "2026-12-30T06:47:15",
+  "file": "data/raw/blackcat/info_21.html",
+  "sha256": "8916c3a42e73df206def03767679a87260ed3c050b9b5f864f805cbe1509ed60"
+ },
+ "blackcat_22": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=22",
+  "what": "BlackCAT object 22",
+  "http": "200",
+  "bytes": 12869,
+  "date": "2026-12-30T06:47:15",
+  "file": "data/raw/blackcat/info_22.html",
+  "sha256": "b66898cd49ab4c027ae4185f823301a15f6f4fd83961c9064598aa841f723c1d"
+ },
+ "blackcat_23": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=23",
+  "what": "BlackCAT object 23",
+  "http": "200",
+  "bytes": 15043,
+  "date": "2026-12-30T06:47:15",
+  "file": "data/raw/blackcat/info_23.html",
+  "sha256": "44af6800fdad371990774cfc0d3b9a721b781786a15301267320035503e713c8"
+ },
+ "blackcat_24": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=24",
+  "what": "BlackCAT object 24",
+  "http": "200",
+  "bytes": 14074,
+  "date": "2026-12-30T06:47:15",
+  "file": "data/raw/blackcat/info_24.html",
+  "sha256": "504214ff0c1271a3242b434e45eb5fa22c1fab30fc8078fd600c687b6d62f78a"
+ },
+ "blackcat_25": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=25",
+  "what": "BlackCAT object 25",
+  "http": "200",
+  "bytes": 12850,
+  "date": "2026-12-30T06:47:16",
+  "file": "data/raw/blackcat/info_25.html",
+  "sha256": "84621cc9b2d2ed3f9d9e9a96eac6de482de922175fde58ca1ae5786e451c0668"
+ },
+ "blackcat_26": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=26",
+  "what": "BlackCAT object 26",
+  "http": "200",
+  "bytes": 12428,
+  "date": "2026-12-30T06:47:16",
+  "file": "data/raw/blackcat/info_26.html",
+  "sha256": "524f30c595a2a179c8e19500ad444ab5b747e68411ac99a06ab3d7a2f8ca6404"
+ },
+ "blackcat_27": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=27",
+  "what": "BlackCAT object 27",
+  "http": "200",
+  "bytes": 22790,
+  "date": "2026-12-30T06:47:16",
+  "file": "data/raw/blackcat/info_27.html",
+  "sha256": "7f0cf8303a66285b5e5ff8b01c5e8630f0f98e907557048acf03ebaecaf591f3"
+ },
+ "blackcat_28": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=28",
+  "what": "BlackCAT object 28",
+  "http": "200",
+  "bytes": 14262,
+  "date": "2026-12-30T06:47:16",
+  "file": "data/raw/blackcat/info_28.html",
+  "sha256": "5357f98f62e561b937736553fe3b5eccfba817c0c50d4c2ed0b328ef1e638a29"
+ },
+ "blackcat_29": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=29",
+  "what": "BlackCAT object 29",
+  "http": "200",
+  "bytes": 13275,
+  "date": "2026-12-30T06:47:17",
+  "file": "data/raw/blackcat/info_29.html",
+  "sha256": "a8b2776ed28c46a40de88564574c385951aad018ec6875a6acd9b3baaba49367"
+ },
+ "blackcat_30": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=30",
+  "what": "BlackCAT object 30",
+  "http": "200",
+  "bytes": 18049,
+  "date": "2026-12-30T06:47:17",
+  "file": "data/raw/blackcat/info_30.html",
+  "sha256": "edd299d000e38943fcb19cb4bd93d0df0358a1d9c18da866490fb89ba765af5c"
+ },
+ "blackcat_31": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=31",
+  "what": "BlackCAT object 31",
+  "http": "200",
+  "bytes": 18902,
+  "date": "2026-12-30T06:47:17",
+  "file": "data/raw/blackcat/info_31.html",
+  "sha256": "499e9bea6a3d0252d79e87f3a8b9558aae282dc7ae42acdd2f5e0dc904381be4"
+ },
+ "blackcat_32": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=32",
+  "what": "BlackCAT object 32",
+  "http": "200",
+  "bytes": 18527,
+  "date": "2026-12-30T06:47:17",
+  "file": "data/raw/blackcat/info_32.html",
+  "sha256": "0c71375aae0660ae096e139836205fb8880fb62a83ae453ba51c0aa281452f2d"
+ },
+ "blackcat_33": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=33",
+  "what": "BlackCAT object 33",
+  "http": "200",
+  "bytes": 16253,
+  "date": "2026-12-30T06:47:18",
+  "file": "data/raw/blackcat/info_33.html",
+  "sha256": "bac779138cd9113b061e78814dd625fb798e317aa540d33b6e08c3a0956c84a3"
+ },
+ "blackcat_34": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=34",
+  "what": "BlackCAT object 34",
+  "http": "200",
+  "bytes": 13481,
+  "date": "2026-12-30T06:47:18",
+  "file": "data/raw/blackcat/info_34.html",
+  "sha256": "14a41ead61e55f4a7c7a9d31dc21d8e03f16409340da7c49d1a454408c754409"
+ },
+ "blackcat_35": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=35",
+  "what": "BlackCAT object 35",
+  "http": "200",
+  "bytes": 13701,
+  "date": "2026-12-30T06:47:18",
+  "file": "data/raw/blackcat/info_35.html",
+  "sha256": "5842135f19a4744dc86ab705042d6c4ae826a5c773721865d67e4ef6e55d8a60"
+ },
+ "blackcat_36": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=36",
+  "what": "BlackCAT object 36",
+  "http": "200",
+  "bytes": 13081,
+  "date": "2026-12-30T06:47:18",
+  "file": "data/raw/blackcat/info_36.html",
+  "sha256": "2723383decbce0e9817533e5411a627c0a250385f8e95bd00afd9122f7258e4a"
+ },
+ "blackcat_37": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=37",
+  "what": "BlackCAT object 37",
+  "http": "200",
+  "bytes": 14406,
+  "date": "2026-12-30T06:47:19",
+  "file": "data/raw/blackcat/info_37.html",
+  "sha256": "ae92063bbdc29d0083021a00ff6baf56aff69e3afba080afe052bf4e163b44f3"
+ },
+ "blackcat_38": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=38",
+  "what": "BlackCAT object 38",
+  "http": "200",
+  "bytes": 13499,
+  "date": "2026-12-30T06:47:19",
+  "file": "data/raw/blackcat/info_38.html",
+  "sha256": "ddcaa3ae13a031f0ea8065d5b25c55be7593bafe6ede80d85b842084f1baeada"
+ },
+ "blackcat_39": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=39",
+  "what": "BlackCAT object 39",
+  "http": "200",
+  "bytes": 18989,
+  "date": "2026-12-30T06:47:19",
+  "file": "data/raw/blackcat/info_39.html",
+  "sha256": "6fb02e750ab6fe78b29424602fbb987cf55592e5bba9ccd1db3b28b1754fdc66"
+ },
+ "blackcat_40": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=40",
+  "what": "BlackCAT object 40",
+  "http": "200",
+  "bytes": 14308,
+  "date": "2026-12-30T06:47:19",
+  "file": "data/raw/blackcat/info_40.html",
+  "sha256": "f74fdccc80f0d72e8851f4eda5b33eddf22e004936771968dd571d6aaf588903"
+ },
+ "blackcat_41": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=41",
+  "what": "BlackCAT object 41",
+  "http": "200",
+  "bytes": 13314,
+  "date": "2026-12-30T06:47:20",
+  "file": "data/raw/blackcat/info_41.html",
+  "sha256": "84737f8d6b037e7cbc959853cd87bb2683b4fc8c1ba3baabe3f54cdb4d18002a"
+ },
+ "blackcat_42": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=42",
+  "what": "BlackCAT object 42",
+  "http": "200",
+  "bytes": 14737,
+  "date": "2026-12-30T06:47:20",
+  "file": "data/raw/blackcat/info_42.html",
+  "sha256": "6468e8c04550b893a5b9bf26e8069cd3fc272a1c51101a9cfdca09536fe9b758"
+ },
+ "blackcat_43": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=43",
+  "what": "BlackCAT object 43",
+  "http": "200",
+  "bytes": 13933,
+  "date": "2026-12-30T06:47:20",
+  "file": "data/raw/blackcat/info_43.html",
+  "sha256": "282ddb4a5d40525e23a366a7ae4af5eba65135b5d9d561af61e6f8d676d7679c"
+ },
+ "blackcat_44": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=44",
+  "what": "BlackCAT object 44",
+  "http": "200",
+  "bytes": 13423,
+  "date": "2026-12-30T06:47:20",
+  "file": "data/raw/blackcat/info_44.html",
+  "sha256": "3f676fa3d99eb0b743615667e20dea565c0407fdf6797ef23f765323bfc1fb7e"
+ },
+ "blackcat_45": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=45",
+  "what": "BlackCAT object 45",
+  "http": "200",
+  "bytes": 14343,
+  "date": "2026-12-30T06:47:22",
+  "file": "data/raw/blackcat/info_45.html",
+  "sha256": "67fa3960a8c7f00cf7de8b6db8f25d50532d7acf6e749093233e661102b7a623"
+ },
+ "blackcat_46": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=46",
+  "what": "BlackCAT object 46",
+  "http": "200",
+  "bytes": 12921,
+  "date": "2026-12-30T06:47:22",
+  "file": "data/raw/blackcat/info_46.html",
+  "sha256": "cdbd0def0db74b8f56eb3ed93887f88976847f0005da1088a33a11db94b92c9b"
+ },
+ "blackcat_47": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=47",
+  "what": "BlackCAT object 47",
+  "http": "200",
+  "bytes": 12659,
+  "date": "2026-12-30T06:47:22",
+  "file": "data/raw/blackcat/info_47.html",
+  "sha256": "bd40bc483013954510806bcf3ee1fc14285706c42ff5742a3dc6875b24cd4529"
+ },
+ "blackcat_48": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=48",
+  "what": "BlackCAT object 48",
+  "http": "200",
+  "bytes": 16632,
+  "date": "2026-12-30T06:47:22",
+  "file": "data/raw/blackcat/info_48.html",
+  "sha256": "6bd99e0022067d1459f4b10070af39e4d164f84e104a2c42018c21ff3a8d4b3d"
+ },
+ "blackcat_49": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=49",
+  "what": "BlackCAT object 49",
+  "http": "200",
+  "bytes": 18961,
+  "date": "2026-12-30T06:47:23",
+  "file": "data/raw/blackcat/info_49.html",
+  "sha256": "616f4cd9b5a3018990412d31e52a18d50c75f0ee44d296a377f78f48776aab95"
+ },
+ "blackcat_50": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=50",
+  "what": "BlackCAT object 50",
+  "http": "200",
+  "bytes": 19369,
+  "date": "2026-12-30T06:47:23",
+  "file": "data/raw/blackcat/info_50.html",
+  "sha256": "0d059589ce71b9ebfdb249b63c753324a3288b2d586efb4c64914c300b3d8726"
+ },
+ "blackcat_51": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=51",
+  "what": "BlackCAT object 51",
+  "http": "200",
+  "bytes": 13982,
+  "date": "2026-12-30T06:47:23",
+  "file": "data/raw/blackcat/info_51.html",
+  "sha256": "39d15d60dc4d36bd024dd4fe022b49d807eddb7e0c3e2af58c32db6102df23bf"
+ },
+ "blackcat_52": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=52",
+  "what": "BlackCAT object 52",
+  "http": "200",
+  "bytes": 13699,
+  "date": "2026-12-30T06:47:23",
+  "file": "data/raw/blackcat/info_52.html",
+  "sha256": "45fdcfa4b58beb8a1dba6b2dc37e298f7636ab1fbb755ed6580616db40dd6989"
+ },
+ "blackcat_53": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=53",
+  "what": "BlackCAT object 53",
+  "http": "200",
+  "bytes": 16953,
+  "date": "2026-12-30T06:47:24",
+  "file": "data/raw/blackcat/info_53.html",
+  "sha256": "0924586c32d4ba6d5d7e9f3ed7bd793524fc5a8605a700355df32453ea0ee08b"
+ },
+ "blackcat_54": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=54",
+  "what": "BlackCAT object 54",
+  "http": "200",
+  "bytes": 13831,
+  "date": "2026-12-30T06:47:24",
+  "file": "data/raw/blackcat/info_54.html",
+  "sha256": "c09e8670aa34b52d75c34398506b2bd37c34d8c29afb72ebf491c23c5d5ea358"
+ },
+ "blackcat_55": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=55",
+  "what": "BlackCAT object 55",
+  "http": "200",
+  "bytes": 15705,
+  "date": "2026-12-30T06:47:24",
+  "file": "data/raw/blackcat/info_55.html",
+  "sha256": "d066d55de4607fef7fcefc837f7f12812d1617a3ea80ec4f2a215930e4d6fe97"
+ },
+ "blackcat_56": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=56",
+  "what": "BlackCAT object 56",
+  "http": "200",
+  "bytes": 13075,
+  "date": "2026-12-30T06:47:24",
+  "file": "data/raw/blackcat/info_56.html",
+  "sha256": "48ed4bdd6f38e0822c830330408c834eed2445feb210878c9d9cf2ea5ced9df7"
+ },
+ "blackcat_57": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=57",
+  "what": "BlackCAT object 57",
+  "http": "200",
+  "bytes": 13592,
+  "date": "2026-12-30T06:47:25",
+  "file": "data/raw/blackcat/info_57.html",
+  "sha256": "482e04f677725dda92f75dc79aa8f3b6211779fb502bd90c997dde0f9e27b4cd"
+ },
+ "blackcat_58": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=58",
+  "what": "BlackCAT object 58",
+  "http": "200",
+  "bytes": 14142,
+  "date": "2026-12-30T06:47:25",
+  "file": "data/raw/blackcat/info_58.html",
+  "sha256": "1c1380ccd98e11c8282a63ca8beadd6813b20ce2ce831aa97bb5e5b0947ea0e1"
+ },
+ "blackcat_59": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=59",
+  "what": "BlackCAT object 59",
+  "http": "200",
+  "bytes": 13208,
+  "date": "2026-12-30T06:47:25",
+  "file": "data/raw/blackcat/info_59.html",
+  "sha256": "79c0e9752111677ab225ff1d6daf9291a50eb0f64a17452decff4c00313c18b4"
+ },
+ "blackcat_60": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=60",
+  "what": "BlackCAT object 60",
+  "http": "200",
+  "bytes": 14154,
+  "date": "2026-12-30T06:47:25",
+  "file": "data/raw/blackcat/info_60.html",
+  "sha256": "01532d977ae32aee114e5bf2b457c0563dc8cc19dcbda77d8ae52279b222e9a3"
+ },
+ "blackcat_61": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=61",
+  "what": "BlackCAT object 61",
+  "http": "200",
+  "bytes": 12706,
+  "date": "2026-12-30T06:47:26",
+  "file": "data/raw/blackcat/info_61.html",
+  "sha256": "f05306dd934b57a654bf0eeb9287334610f7d36dd452a540a0d1c5e4b217b80b"
+ },
+ "blackcat_62": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=62",
+  "what": "BlackCAT object 62",
+  "http": "200",
+  "bytes": 13727,
+  "date": "2026-12-30T06:47:26",
+  "file": "data/raw/blackcat/info_62.html",
+  "sha256": "566e4c5745a462cc639cb1268f3b87efc661dcc68cc888513c42cafd069392fc"
+ },
+ "blackcat_63": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=63",
+  "what": "BlackCAT object 63",
+  "http": "200",
+  "bytes": 16807,
+  "date": "2026-12-30T06:47:26",
+  "file": "data/raw/blackcat/info_63.html",
+  "sha256": "948ff0b55362b31f3c0ac1bbb00ad1b8606f429d0a7fc485ba7032ba5909283a"
+ },
+ "blackcat_64": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=64",
+  "what": "BlackCAT object 64",
+  "http": "200",
+  "bytes": 12997,
+  "date": "2026-12-30T06:47:26",
+  "file": "data/raw/blackcat/info_64.html",
+  "sha256": "7543cb056625d3181269800a50ca33d35f79ac2331840674c687ba485ef0baae"
+ },
+ "blackcat_65": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=65",
+  "what": "BlackCAT object 65",
+  "http": "200",
+  "bytes": 13102,
+  "date": "2026-12-30T06:47:27",
+  "file": "data/raw/blackcat/info_65.html",
+  "sha256": "5298d19f7d4619aafd54857c30fdd6a40d035a631bde0be633633bb3e2235d23"
+ },
+ "blackcat_66": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=66",
+  "what": "BlackCAT object 66",
+  "http": "200",
+  "bytes": 13549,
+  "date": "2026-12-30T06:47:27",
+  "file": "data/raw/blackcat/info_66.html",
+  "sha256": "8c07ded1ad467455dd4c023f33bde7f50640b04e37a7339fd23670be32378126"
+ },
+ "blackcat_67": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=67",
+  "what": "BlackCAT object 67",
+  "http": "200",
+  "bytes": 14372,
+  "date": "2026-12-30T06:47:27",
+  "file": "data/raw/blackcat/info_67.html",
+  "sha256": "c08843e7f3e7f92550ef930749e20e56e41772b9dea085aef383db7bfe30ae55"
+ },
+ "blackcat_68": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=68",
+  "what": "BlackCAT object 68",
+  "http": "200",
+  "bytes": 14295,
+  "date": "2026-12-30T06:47:27",
+  "file": "data/raw/blackcat/info_68.html",
+  "sha256": "3ff128bf821f33611317d3ea109e12ed209a958f26e00e9d22adc9438f52bc64"
+ },
+ "blackcat_69": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=69",
+  "what": "BlackCAT object 69",
+  "http": "200",
+  "bytes": 13406,
+  "date": "2026-12-30T06:47:29",
+  "file": "data/raw/blackcat/info_69.html",
+  "sha256": "a40c9b8e58578707cb97afb81549b48aa13c261fa6eac35ebea58d9c032c64d0"
+ },
+ "blackcat_70": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=70",
+  "what": "BlackCAT object 70",
+  "http": "200",
+  "bytes": 15833,
+  "date": "2026-12-30T06:47:29",
+  "file": "data/raw/blackcat/info_70.html",
+  "sha256": "dadf1558f96273de6f17d58162bb7ef491b4107b0031f151833bd872e5c06052"
+ },
+ "blackcat_71": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=71",
+  "what": "BlackCAT object 71",
+  "http": "200",
+  "bytes": 15457,
+  "date": "2026-12-30T06:47:29",
+  "file": "data/raw/blackcat/info_71.html",
+  "sha256": "a6d97df27a2bda5b24486590931e7e6483ea25fdd5f659fc97b54144d0d7d34d"
+ },
+ "blackcat_72": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=72",
+  "what": "BlackCAT object 72",
+  "http": "200",
+  "bytes": 12557,
+  "date": "2026-12-30T06:47:29",
+  "file": "data/raw/blackcat/info_72.html",
+  "sha256": "0bbde9bd562ec245324bc1578eaeb0737795cfc3d60f134c19fc7329351c266e"
+ },
+ "blackcat_73": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=73",
+  "what": "BlackCAT object 73",
+  "http": "200",
+  "bytes": 14136,
+  "date": "2026-12-30T06:47:30",
+  "file": "data/raw/blackcat/info_73.html",
+  "sha256": "a090c1f5f5d2af7d372455276495602ece1079ac4d3cabefaec228cf963f555a"
+ },
+ "blackcat_74": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=74",
+  "what": "BlackCAT object 74",
+  "http": "200",
+  "bytes": 13337,
+  "date": "2026-12-30T06:47:30",
+  "file": "data/raw/blackcat/info_74.html",
+  "sha256": "cc8c11cd5d3942b3ade7f001b636a04764449d4460761cd596f10a5d1618ea75"
+ },
+ "blackcat_75": {
+  "url": "https://www.astro.puc.cl/BlackCAT/info.php?id=75",
+  "what": "BlackCAT object 75",
+  "http": "200",
+  "bytes": 16597,
+  "date": "2026-12-30T06:47:30",
+  "file": "data/raw/blackcat/info_75.html",
+  "sha256": "a73a20e709969939c8fed24b056f9c6a9e11cfed517f344787b926115dd8f16f"
+ },
+ "cat_blackcat2016": {
+  "url": "https://arxiv.org/pdf/1510.08869",
+  "what": "BlackCAT catalogue paper, arXiv:1510.08869",
+  "http": "200",
+  "date": "2026-12-30T06:48:14",
+  "bytes": 8539200,
+  "file": "literature/pdf/cat_blackcat2016/paper.pdf",
+  "sha256": "b42e36be4033b85208047ef99715327a7bdb47d2b9e0654c47f5b6fae53fb831"
+ },
+ "cat_rocha2026": {
+  "url": "https://arxiv.org/pdf/2609.14154",
+  "what": "Galactic black hole mass distribution (CatNoir), arXiv:2609.14154",
+  "http": "200",
+  "date": "2026-12-30T06:48:16",
+  "bytes": 4718757,
+  "file": "literature/pdf/cat_rocha2026/paper.pdf",
+  "sha256": "a5dfe9b5fa70db0429ac5ff8382803c3ceee278ea20bb37d0e3d0ed932ce0b44"
+ },
+ "cat_nambena2026": {
+  "url": "https://arxiv.org/pdf/2611.36596",
+  "what": "40 black holes with known masses, arXiv:2611.36596",
+  "http": "200",
+  "date": "2026-12-30T06:48:20",
+  "bytes": 4499562,
+  "file": "literature/pdf/cat_nambena2026/paper.pdf",
+  "sha256": "057964959203091f68677c6ef3b1d78dd46d4d6ae0c2ebcaa2a635cee576f770"
+ },
+ "cat_2301_07780": {
+  "url": "https://arxiv.org/pdf/2301.07780",
+  "what": "de Sa et al. 2023, Overview of compact star populations, arXiv:2301.07780",
+  "http": "200",
+  "date": "2026-12-30T06:48:22",
+  "bytes": 1651868,
+  "file": "literature/pdf/cat_2301_07780/paper.pdf",
+  "sha256": "7a1ac3e16405a5854ed0440b27a5bd0c1158e5bd9e0737c35fdef9aa185d53e1"
+ },
+ "cat_watchdog": {
+  "url": "https://arxiv.org/pdf/1512.00778",
+  "what": "WATCHDOG catalogue, arXiv:1512.00778",
+  "http": "200",
+  "date": "2026-12-30T06:48:27",
+  "bytes": 6812732,
+  "file": "literature/pdf/cat_watchdog/paper.pdf",
+  "sha256": "e34c16da12a44b74418902134a6bb07d7d98b96a99ec25ffab3c926eb2027c02"
+ },
+ "rev_casares2014": {
+  "url": "https://arxiv.org/pdf/1311.5118",
+  "what": "Mass measurements review, arXiv:1311.5118",
+  "http": "200",
+  "date": "2026-12-30T06:48:29",
+  "bytes": 2040366,
+  "file": "literature/pdf/rev_casares2014/paper.pdf",
+  "sha256": "e6ba21236d1e676508801bd9173480f34647ad21b4092bccac76a6f82ba8d3b4"
+ },
+ "lim_koranda1997": {
+  "url": "https://arxiv.org/pdf/astro-ph/9608179",
+  "what": "minimum period and causality, arXiv:astro-ph/9608179",
+  "http": "200",
+  "date": "2026-12-30T06:48:31",
+  "bytes": 265864,
+  "file": "literature/pdf/lim_koranda1997/paper.pdf",
+  "sha256": "a7e4ad6de29ca82a8971301c30f16023142527fab5ad47d48f19a7fdba717136"
+ },
+ "rev_2606_19952": {
+  "url": "https://arxiv.org/pdf/2606.19952",
+  "what": "Accreting stellar-mass black holes review, arXiv:2606.19952",
+  "http": "200",
+  "date": "2026-12-30T06:48:42",
+  "bytes": 31356970,
+  "file": "literature/pdf/rev_2606_19952/paper.pdf",
+  "sha256": "4e4195078736588360f713ba21ec927df6f651eb9a278177fdbffb093ab5d4b8"
+ },
+ "rev_cardosopani": {
+  "url": "https://arxiv.org/pdf/1904.05363",
+  "what": "Dark compact objects status report, arXiv:1904.05363",
+  "http": "200",
+  "date": "2026-12-30T06:48:46",
+  "bytes": 5144190,
+  "file": "literature/pdf/rev_cardosopani/paper.pdf",
+  "sha256": "18f3503a83432e45906334f453481783624524dc2af2cc5a231371aa61e4d8de"
+ },
+ "rev_bambi2025": {
+  "url": "https://arxiv.org/pdf/2507.15270",
+  "what": "found in search for prior art, arXiv:2507.15270",
+  "http": "200",
+  "date": "2026-12-30T06:48:48",
+  "bytes": 3180987,
+  "file": "literature/pdf/rev_bambi2025/paper.pdf",
+  "sha256": "2df61b37ee180b509b5ccb79d95d569df3c7ca8fdb35e9e21f7887a81c970d7c"
+ },
+ "rev_narayan_mcclintock2013": {
+  "url": "https://arxiv.org/pdf/1312.6698",
+  "what": "Observational evidence for black holes, arXiv:1312.6698",
+  "http": "200",
+  "date": "2026-12-30T06:48:50",
+  "bytes": 1392726,
+  "file": "literature/pdf/rev_narayan_mcclintock2013/paper.pdf",
+  "sha256": "a404969a26ddc35dcb4a8e210268e8c8d9c1b6c1b7cf862394fcab92c87d1ad6"
+ },
+ "rev_casares2006": {
+  "url": "https://arxiv.org/pdf/astro-ph/0612312",
+  "what": "Observational evidence for stellar-mass black holes, arXiv:astro-ph/0612312",
+  "http": "200",
+  "date": "2026-12-30T06:48:52",
+  "bytes": 317714,
+  "file": "literature/pdf/rev_casares2006/paper.pdf",
+  "sha256": "569c85e166fcfb24f9ea4f1f3600eea8dfd7a119f8c8946a18506c71e8a4d491"
+ },
+ "rev_remillard2006": {
+  "url": "https://arxiv.org/pdf/astro-ph/0606352",
+  "what": "X-ray properties of black hole binaries, arXiv:astro-ph/0606352",
+  "http": "200",
+  "date": "2026-12-30T06:48:54",
+  "bytes": 2733583,
+  "file": "literature/pdf/rev_remillard2006/paper.pdf",
+  "sha256": "39f448288c67933fc7850a25be4ee22f459c896bba9aaea8fc4e8d60277479e3"
+ },
+ "rev_2311_15778": {
+  "url": "https://arxiv.org/pdf/2311.15778",
+  "what": "Stellar black holes and compact remnants, arXiv:2311.15778",
+  "http": "200",
+  "date": "2026-12-30T06:49:04",
+  "bytes": 26701199,
+  "file": "literature/pdf/rev_2311_15778/paper.pdf",
+  "sha256": "93f6074aee3c68ae49334adab7c505293d9f3f566ebbde85206a63a1dafc91aa"
+ },
+ "gaia_bh2": {
+  "url": "https://arxiv.org/pdf/2302.07880",
+  "what": "Gaia BH2, arXiv:2302.07880",
+  "http": "200",
+  "date": "2026-12-30T06:49:07",
+  "bytes": 3137909,
+  "file": "literature/pdf/gaia_bh2/paper.pdf",
+  "sha256": "abfcd25263f60451dfaf7919857537afbdb812d9efb9b981214afa2968c6f426"
+ },
+ "hor_narayanheyl2002": {
+  "url": "https://arxiv.org/pdf/astro-ph/0203089",
+  "what": "Lack of type I bursts, arXiv:astro-ph/0203089",
+  "http": "200",
+  "date": "2026-12-30T06:49:09",
+  "bytes": 136658,
+  "file": "literature/pdf/hor_narayanheyl2002/paper.pdf",
+  "sha256": "546baa28a3f7dabd9d39a89a00f8387d106439588afe9739cd6aaffd3593a58a"
+ },
+ "hor_narayanheyl_conf": {
+  "url": "https://arxiv.org/pdf/gr-qc/0204080",
+  "what": "Evidence for the event horizon, arXiv:gr-qc/0204080",
+  "http": "200",
+  "date": "2026-12-30T06:49:10",
+  "bytes": 115580,
+  "file": "literature/pdf/hor_narayanheyl_conf/paper.pdf",
+  "sha256": "4c82e054718624b68c341e2aca579edcaf23d7a64234849b5ccd37f460e2ecf7"
+ },
+ "hor_abramowicz2002": {
+  "url": "https://arxiv.org/pdf/astro-ph/0207270",
+  "what": "No observational proof, arXiv:astro-ph/0207270",
+  "http": "200",
+  "date": "2026-12-30T06:49:11",
+  "bytes": 110154,
+  "file": "literature/pdf/hor_abramowicz2002/paper.pdf",
+  "sha256": "05255ace1b2aa340513206704bea1d0925af5a3f1ff3669cfe6bde369fa88339"
+ },
+ "hor_narayan2003": {
+  "url": "https://arxiv.org/pdf/astro-ph/0310692",
+  "what": "lecture on the horizon, arXiv:astro-ph/0310692",
+  "http": "200",
+  "date": "2026-12-30T06:49:13",
+  "bytes": 203153,
+  "file": "literature/pdf/hor_narayan2003/paper.pdf",
+  "sha256": "9ba4f128408652f2eceb108dd37f5f72c598d630767df3d4922e846468b3ee31"
+ },
+ "hor_tournear2003": {
+  "url": "https://arxiv.org/pdf/astro-ph/0303480",
+  "what": "bursts, detections and upper limits USA RXTE, arXiv:astro-ph/0303480",
+  "http": "200",
+  "date": "2026-12-30T06:49:14",
+  "bytes": 223283,
+  "file": "literature/pdf/hor_tournear2003/paper.pdf",
+  "sha256": "0fb2090d24347ce6d1ba58337711609a4ccf7988f8d2553b4d4b52350148aa57"
+ },
+ "hor_remillard2006": {
+  "url": "https://arxiv.org/pdf/astro-ph/0509758",
+  "what": "rates of type I bursts, arXiv:astro-ph/0509758",
+  "http": "200",
+  "date": "2026-12-30T06:49:15",
+  "bytes": 381726,
+  "file": "literature/pdf/hor_remillard2006/paper.pdf",
+  "sha256": "5e3154e908195687cee6776eb4f7ecaf0cbeb5b484cd8a3ef5f37ddae651f8d2"
+ },
+ "hor_done2003": {
+  "url": "https://arxiv.org/pdf/astro-ph/0211206",
+  "what": "effects of the event horizon, arXiv:astro-ph/0211206",
+  "http": "200",
+  "date": "2026-12-30T06:49:18",
+  "bytes": 2017139,
+  "file": "literature/pdf/hor_done2003/paper.pdf",
+  "sha256": "877fbbcf20b1334abce8baf45f644d897e2e451aac355dd68dd6de18ed6da463"
+ },
+ "hor_0510162": {
+  "url": "https://arxiv.org/pdf/astro-ph/0510162",
+  "what": "found in search, bursts, arXiv:astro-ph/0510162",
+  "http": "200",
+  "date": "2026-12-30T06:49:21",
+  "bytes": 89668,
+  "file": "literature/pdf/hor_0510162/paper.pdf",
+  "sha256": "06dad680742a400eb9c47ea7abdbb54918425e8f3be69890c220ed415727857d"
+ },
+ "hor_garcia2001": {
+  "url": "https://arxiv.org/pdf/astro-ph/0012452",
+  "what": "quiescent luminosity Chandra, arXiv:astro-ph/0012452",
+  "http": "200",
+  "date": "2026-12-30T06:49:22",
+  "bytes": 71366,
+  "file": "literature/pdf/hor_garcia2001/paper.pdf",
+  "sha256": "c267798e4e078fa13edd1c09f3147613f107bc97bc4dc0e0f29de534f2636153"
+ },
+ "hor_narayan2008": {
+  "url": "https://arxiv.org/pdf/0803.0322",
+  "what": "ADAF and horizon review, arXiv:0803.0322",
+  "http": "200",
+  "date": "2026-12-30T06:49:23",
+  "bytes": 484086,
+  "file": "literature/pdf/hor_narayan2008/paper.pdf",
+  "sha256": "808d88ef71c56de775b610fae631cb780d007e24a5c05811964cb0282fc81186"
+ },
+ "hor_lasota_xnovae": {
+  "url": "https://arxiv.org/pdf/astro-ph/0107387",
+  "what": "X-ray novae and evidence for horizons, arXiv:astro-ph/0107387",
+  "http": "200",
+  "date": "2026-12-30T06:49:25",
+  "bytes": 238888,
+  "file": "literature/pdf/hor_lasota_xnovae/paper.pdf",
+  "sha256": "88a1222091c20512367e596e1f9b3bff39a581dacc9122cc6254764ca57353ca"
+ },
+ "gc_gravity2022": {
+  "url": "https://arxiv.org/pdf/2112.07478",
+  "what": "mass distribution galactic centre, arXiv:2112.07478",
+  "http": "200",
+  "date": "2026-12-30T06:49:29",
+  "bytes": 7691083,
+  "file": "literature/pdf/gc_gravity2022/paper.pdf",
+  "sha256": "541a6bcd46fdcb76a399e166f01742abafa3f3afbb528013a00c7e91d37651e4"
+ },
+ "hor_broderick2015": {
+  "url": "https://arxiv.org/pdf/1503.03873",
+  "what": "event horizon of M87, arXiv:1503.03873",
+  "http": "200",
+  "date": "2026-12-30T06:49:30",
+  "bytes": 246406,
+  "file": "literature/pdf/hor_broderick2015/paper.pdf",
+  "sha256": "240881a1ccb8cdd38c297564a07e9aa9b8368d32cd85bd2addaa58338a4b794d"
+ },
+ "hor_carballo2023": {
+  "url": "https://arxiv.org/pdf/2306.17480",
+  "what": "thermalizing surfaces, arXiv:2306.17480",
+  "http": "200",
+  "date": "2026-12-30T06:49:31",
+  "bytes": 491968,
+  "file": "literature/pdf/hor_carballo2023/paper.pdf",
+  "sha256": "d729529553faa8cee6eae6aef07b9ca2a0e7dd4399b9e03dad02059ae26c2151"
+ },
+ "hor_carballo2022": {
+  "url": "https://arxiv.org/pdf/2205.13555",
+  "what": "surfaces and EHT, arXiv:2205.13555",
+  "http": "200",
+  "date": "2026-12-30T06:49:33",
+  "bytes": 557232,
+  "file": "literature/pdf/hor_carballo2022/paper.pdf",
+  "sha256": "6a2eafe8911fff2ac637750693916f3b213368c2bfa5a7ec0cc2f9ab4f2af647"
+ },
+ "hor_lu2017": {
+  "url": "https://arxiv.org/pdf/1703.00023",
+  "what": "tidal disruption and horizon, arXiv:1703.00023",
+  "http": "200",
+  "date": "2026-12-30T06:49:34",
+  "bytes": 993072,
+  "file": "literature/pdf/hor_lu2017/paper.pdf",
+  "sha256": "53c3b75cdeb79ea8bd004231465fd33f8accaad8c38c5160e1746f5e125d41f6"
+ },
+ "lim_kalogera1996": {
+  "url": "https://arxiv.org/pdf/astro-ph/9608059",
+  "what": "maximum mass of a neutron star, arXiv:astro-ph/9608059",
+  "http": "200",
+  "date": "2026-12-30T06:49:36",
+  "bytes": 103049,
+  "file": "literature/pdf/lim_kalogera1996/paper.pdf",
+  "sha256": "9890b3e77900acaac2b5734a807973cb88856ab65f8f29eff11e1535dea3b97d"
+ },
+ "lim_2604_03204": {
+  "url": "https://arxiv.org/pdf/2604.03204",
+  "what": "Rhoades Ruffini revisited, arXiv:2604.03204",
+  "http": "200",
+  "date": "2026-12-30T06:49:37",
+  "bytes": 976761,
+  "file": "literature/pdf/lim_2604_03204/paper.pdf",
+  "sha256": "ad7cfa3b91687e3af5910349a40ef0e08c87ce0e5402e53f63c4a833891d5e9a"
+ },
+ "lim_astashenok2021": {
+  "url": "https://arxiv.org/pdf/2103.04144",
+  "what": "causal limit in f(R), arXiv:2103.04144",
+  "http": "200",
+  "date": "2026-12-30T06:49:39",
+  "bytes": 1100069,
+  "file": "literature/pdf/lim_astashenok2021/paper.pdf",
+  "sha256": "f5a4cafb62cacb83aa2ec28a3ca8895c93c1c8c840efac92b33567c6b635683f"
+ },
+ "lim_fR_1602_03880": {
+  "url": "https://arxiv.org/pdf/1602.03880",
+  "what": "neutron stars in f(R), arXiv:1602.03880",
+  "http": "200",
+  "date": "2026-12-30T06:49:40",
+  "bytes": 1028070,
+  "file": "literature/pdf/lim_fR_1602_03880/paper.pdf",
+  "sha256": "7d3e507b2e657b3fb29cc3dea33b3f9a5a7db1876ccc999a9b72cd97e575e575"
+ },
+ "lim_chamel2013": {
+  "url": "https://arxiv.org/pdf/1307.3995",
+  "what": "maximum mass of neutron stars, arXiv:1307.3995",
+  "http": "200",
+  "date": "2026-12-30T06:49:42",
+  "bytes": 868260,
+  "file": "literature/pdf/lim_chamel2013/paper.pdf",
+  "sha256": "74bf0a20258d97043a0ad724dd5a33bc839bc7d49778c8a90c960d8b0c341d80"
+ },
+ "rev_casares2017": {
+  "url": "https://arxiv.org/pdf/1701.07450",
+  "what": "X-ray binaries review, arXiv:1701.07450",
+  "http": "200",
+  "date": "2026-12-30T06:49:44",
+  "bytes": 2342097,
+  "file": "literature/pdf/rev_casares2017/paper.pdf",
+  "sha256": "9e1f0b0cf3e0f0bce5390f3054e3ffcbb12b76d8d79491ba4bbe49b8b1335074"
+ },
+ "lim_2209_08101": {
+  "url": "https://arxiv.org/pdf/2209.08101",
+  "what": "rotation and large masses, arXiv:2209.08101",
+  "http": "200",
+  "date": "2026-12-30T06:49:46",
+  "bytes": 1175773,
+  "file": "literature/pdf/lim_2209_08101/paper.pdf",
+  "sha256": "0a27f0f162d0eb53a958a2018e20fa9004422f4ef8a01733728f472fdced3b10"
+ },
+ "ns_romani2022": {
+  "url": "https://arxiv.org/pdf/2207.05124",
+  "what": "PSR J0952-0607, arXiv:2207.05124",
+  "http": "200",
+  "date": "2026-12-30T06:49:48",
+  "bytes": 784140,
+  "file": "literature/pdf/ns_romani2022/paper.pdf",
+  "sha256": "f6326066c839c6cc6addb650ef4c2a89fbe5ac94a435c0c8043b717da76b673b"
+ },
+ "ns_romani2025": {
+  "url": "https://arxiv.org/pdf/2512.05099",
+  "what": "PSR J0952-0607 tightened, arXiv:2512.05099",
+  "http": "200",
+  "date": "2026-12-30T06:49:49",
+  "bytes": 447773,
+  "file": "literature/pdf/ns_romani2025/paper.pdf",
+  "sha256": "f6975eb760d8ff5a65b27e9eeb99368b5498fd4970cca1dd010d0977708bd1bf"
+ },
+ "ns_ozelfreire2016": {
+  "url": "https://arxiv.org/pdf/1603.02698",
+  "what": "masses and radii review, arXiv:1603.02698",
+  "http": "200",
+  "date": "2026-12-30T06:49:51",
+  "bytes": 2265432,
+  "file": "literature/pdf/ns_ozelfreire2016/paper.pdf",
+  "sha256": "3a1e66e7686849abe5b392130def0df6140fe185f94340647b38edb016d2c907"
+ },
+ "ns_fonseca2021": {
+  "url": "https://arxiv.org/pdf/2104.00880",
+  "what": "PSR J0740+6620, arXiv:2104.00880",
+  "http": "200",
+  "date": "2026-12-30T06:49:55",
+  "bytes": 5740695,
+  "file": "literature/pdf/ns_fonseca2021/paper.pdf",
+  "sha256": "66c7fbaacc06a5fa3513a7d963d2b300b05a0a52552e2358e9f257940f37b47a"
+ },
+ "ns_barr2024": {
+  "url": "https://arxiv.org/pdf/2401.09872",
+  "what": "PSR J0514-4002E companion in the mass gap, arXiv:2401.09872",
+  "http": "200",
+  "date": "2026-12-30T06:49:57",
+  "bytes": 4070488,
+  "file": "literature/pdf/ns_barr2024/paper.pdf",
+  "sha256": "850c4a7bde54a5232d1b7adbafb38a005418a7587f66d69df92301f6457f7dfc"
+ },
+ "gaia_bh1": {
+  "url": "https://arxiv.org/pdf/2209.06833",
+  "what": "Gaia BH1, arXiv:2209.06833",
+  "http": "200",
+  "date": "2026-12-30T06:50:00",
+  "bytes": 4338220,
+  "file": "literature/pdf/gaia_bh1/paper.pdf",
+  "sha256": "4c17218b417a20cfbddcb8afc318d58bfda98f9cdb25973e9080493e4b64c493"
+ },
+ "rev_celotti1999": {
+  "url": "https://arxiv.org/pdf/astro-ph/9912186",
+  "what": "Astrophysical evidence for black holes, arXiv:astro-ph/9912186",
+  "http": "200",
+  "date": "2026-12-30T06:50:01",
+  "bytes": 235779,
+  "file": "literature/pdf/rev_celotti1999/paper.pdf",
+  "sha256": "1617e1d68c771ee2314ac62f3b7429d0d3dc0b258120e9cd19c2051ec0d23e14"
+ },
+ "gaia_bh3": {
+  "url": "https://arxiv.org/pdf/2404.10486",
+  "what": "Gaia BH3, arXiv:2404.10486",
+  "http": "200",
+  "date": "2026-12-30T06:50:03",
+  "bytes": 2548944,
+  "file": "literature/pdf/gaia_bh3/paper.pdf",
+  "sha256": "0cb15a7adf6158f30388cff39958cb87352ff571710db9de230fdcaa347a9080"
+ },
+ "det_vfts243": {
+  "url": "https://arxiv.org/pdf/2207.07675",
+  "what": "VFTS 243, arXiv:2207.07675",
+  "http": "200",
+  "date": "2026-12-30T06:50:06",
+  "bytes": 6768162,
+  "file": "literature/pdf/det_vfts243/paper.pdf",
+  "sha256": "5553b1f004d702d204f449ca75e3048b52906b5ff438a3ef7873fdcaa3eb5ecc"
+ },
+ "ml_sahu2022": {
+  "url": "https://arxiv.org/pdf/2201.13296",
+  "what": "microlensing discovery, arXiv:2201.13296",
+  "http": "200",
+  "date": "2026-12-30T06:50:14",
+  "bytes": 14752037,
+  "file": "literature/pdf/ml_sahu2022/paper.pdf",
+  "sha256": "a8aa27a3a1cb1a5c6f5e8cb15238bfdf9743c41177c8e871ae53aa66f4430804"
+ },
+ "ml_sahu2025": {
+  "url": "https://arxiv.org/pdf/2503.07820",
+  "what": "microlensing update, arXiv:2503.07820",
+  "http": "200",
+  "date": "2026-12-30T06:50:20",
+  "bytes": 11836525,
+  "file": "literature/pdf/ml_sahu2025/paper.pdf",
+  "sha256": "3fff29f942277923ebead1ff4a43aa320f70fc62107a4829eb579d5fec7c2a83"
+ },
+ "ml_lam2022": {
+  "url": "https://arxiv.org/pdf/2202.01903",
+  "what": "microlensing other analysis, arXiv:2202.01903",
+  "http": "200",
+  "date": "2026-12-30T06:50:25",
+  "bytes": 13222117,
+  "file": "literature/pdf/ml_lam2022/paper.pdf",
+  "sha256": "36194ade1df52dc00e195134099ce12faf0be696089c7754f2a394624337fdb3"
+ },
+ "rec_m82x2": {
+  "url": "https://arxiv.org/pdf/1410.3590",
+  "what": "M82 X-2 pulsations, arXiv:1410.3590",
+  "http": "200",
+  "date": "2026-12-30T06:50:28",
+  "bytes": 3533224,
+  "file": "literature/pdf/rec_m82x2/paper.pdf",
+  "sha256": "91911b35d997434f235c5bc33f9c147cb95c94f4a27eeb08fb06f97fac47e6f1"
+ },
+ "rec_strippedbe": {
+  "url": "https://arxiv.org/pdf/2006.11974",
+  "what": "HR 6819 and LB-1, arXiv:2006.11974",
+  "http": "200",
+  "date": "2026-12-30T06:50:30",
+  "bytes": 1506777,
+  "file": "literature/pdf/rec_strippedbe/paper.pdf",
+  "sha256": "0c7c8f5ae095dd5335a053694187745957e9f8a99bf0445259574f353f5dbe45"
+ },
+ "rec_mwc656": {
+  "url": "https://arxiv.org/pdf/2208.12315",
+  "what": "MWC 656, arXiv:2208.12315",
+  "http": "200",
+  "date": "2026-12-30T06:50:31",
+  "bytes": 255491,
+  "file": "literature/pdf/rec_mwc656/paper.pdf",
+  "sha256": "8b664f0eb5c240a159acb71081a78458c6fb67e9aac3451f86bfdd2d36f05ca4"
+ },
+ "rec_cirx1": {
+  "url": "https://arxiv.org/pdf/1006.1379",
+  "what": "Circinus X-1 bursts, arXiv:1006.1379",
+  "http": "200",
+  "date": "2026-12-30T06:50:33",
+  "bytes": 592346,
+  "file": "literature/pdf/rec_cirx1/paper.pdf",
+  "sha256": "3593e694031b3cdf06609f4f908a49278ab3e560036648ba378ce50e0b49dabe"
+ },
+ "rec_v723mon": {
+  "url": "https://arxiv.org/pdf/2203.06348",
+  "what": "unicorn and giraffe, arXiv:2203.06348",
+  "http": "200",
+  "date": "2026-12-30T06:50:34",
+  "bytes": 2425163,
+  "file": "literature/pdf/rec_v723mon/paper.pdf",
+  "sha256": "b566e887640983c5810cc5c12df377304f2f0ec5e833344e948baafab96c9525"
+ },
+ "gc_gravity2018": {
+  "url": "https://arxiv.org/pdf/1807.09409",
+  "what": "redshift of S2, arXiv:1807.09409",
+  "http": "200",
+  "date": "2026-12-30T06:50:37",
+  "bytes": 2077687,
+  "file": "literature/pdf/gc_gravity2018/paper.pdf",
+  "sha256": "bd620d1136eb396beee040a6a4cfc39ac980b8b3a1369a867839b0283577d185"
+ },
+ "hor_broderick2009": {
+  "url": "https://arxiv.org/pdf/0903.1105",
+  "what": "event horizon of Sgr A*, arXiv:0903.1105",
+  "http": "200",
+  "date": "2026-12-30T06:50:38",
+  "bytes": 506002,
+  "file": "literature/pdf/hor_broderick2009/paper.pdf",
+  "sha256": "df8c549448a3a92112422f65884ed8b96dcfd6219652e88af8d8c25ec337f946"
+ },
+ "gc_eht6": {
+  "url": "https://arxiv.org/pdf/2311.09484",
+  "what": "Sgr A* testing the metric, arXiv:2311.09484",
+  "http": "200",
+  "date": "2026-12-30T06:50:41",
+  "bytes": 4196965,
+  "file": "literature/pdf/gc_eht6/paper.pdf",
+  "sha256": "12a674dc2cdb233021cebbbd91d5e4eaeb865c433eee871581fa0dbaa5e7b83d"
+ },
+ "gal_maoz1998": {
+  "url": "https://arxiv.org/pdf/astro-ph/9710309",
+  "what": "alternatives to massive black holes, arXiv:astro-ph/9710309",
+  "http": "200",
+  "date": "2026-12-30T06:50:43",
+  "bytes": 124740,
+  "file": "literature/pdf/gal_maoz1998/paper.pdf",
+  "sha256": "d72689fe375a82fddfbef001ccccbab4fbaab79c45d0981f68fd45b741ef9733"
+ },
+ "gal_humphreys2013": {
+  "url": "https://arxiv.org/pdf/1307.6031",
+  "what": "NGC 4258 distance and mass, arXiv:1307.6031",
+  "http": "200",
+  "date": "2026-12-30T06:50:44",
+  "bytes": 1246899,
+  "file": "literature/pdf/gal_humphreys2013/paper.pdf",
+  "sha256": "95986266a04e2a53c409b1fdc663a32c727ae3650e58e0bb50771ad6e56cf1d5"
+ },
+ "gal_eht_m87_6": {
+  "url": "https://arxiv.org/pdf/1906.11243",
+  "what": "M87 shadow and mass, arXiv:1906.11243",
+  "http": "200",
+  "date": "2026-12-30T06:50:47",
+  "bytes": 5534212,
+  "file": "literature/pdf/gal_eht_m87_6/paper.pdf",
+  "sha256": "51bc4254165360c1f22bf1e739bf88930ae0fafd8fe2e960bb1facf70f765e04"
+ },
+ "gal_gebhardt2011": {
+  "url": "https://arxiv.org/pdf/1101.1954",
+  "what": "M87 mass from stars, arXiv:1101.1954",
+  "http": "200",
+  "date": "2026-12-30T06:50:49",
+  "bytes": 412893,
+  "file": "literature/pdf/gal_gebhardt2011/paper.pdf",
+  "sha256": "88f5fcb7d964d67beb230767d9414771d3d0a818c2ef87fbb237f8421c155ade"
+ },
+ "gw_150914": {
+  "url": "https://arxiv.org/pdf/1602.03837",
+  "what": "GW150914, arXiv:1602.03837",
+  "http": "200",
+  "date": "2026-12-30T06:50:51",
+  "bytes": 935476,
+  "file": "literature/pdf/gw_150914/paper.pdf",
+  "sha256": "e5e864c23d015b69be17e5b5d51b5b462d2829353a867513414b6728f54589c4"
+ },
+ "gw_basic": {
+  "url": "https://arxiv.org/pdf/1608.01940",
+  "what": "basic physics of GW150914, arXiv:1608.01940",
+  "http": "200",
+  "date": "2026-12-30T06:50:52",
+  "bytes": 880703,
+  "file": "literature/pdf/gw_basic/paper.pdf",
+  "sha256": "f287e236aa55fb465dbd784cb84a408853c161570f8d3c03334c529cce17d064"
+ },
+ "gw_250114": {
+  "url": "https://arxiv.org/pdf/2509.08054",
+  "what": "GW250114, arXiv:2509.08054",
+  "http": "200",
+  "date": "2026-12-30T06:50:57",
+  "bytes": 16530646,
+  "file": "literature/pdf/gw_250114/paper.pdf",
+  "sha256": "4d9cbef1158aa4e601a25a85fd543220b7542095a63653cfb9e4b8cb5d5b926d"
+ },
+ "gw_cardoso2016": {
+  "url": "https://arxiv.org/pdf/1602.07309",
+  "what": "ringdown and horizon, arXiv:1602.07309",
+  "http": "200",
+  "date": "2026-12-30T06:51:02",
+  "bytes": 834227,
+  "file": "literature/pdf/gw_cardoso2016/paper.pdf",
+  "sha256": "9693dedf89ad52da3cf47c17f4a02e489791939c6d072b16c1eec52e8364c5a1"
+ },
+ "burst_minbar": {
+  "url": "https://arxiv.org/pdf/2003.00685",
+  "what": "MINBAR, arXiv:2003.00685",
+  "http": "200",
+  "date": "2026-12-30T06:51:05",
+  "bytes": 6405272,
+  "file": "literature/pdf/burst_minbar/paper.pdf",
+  "sha256": "adf6f8bff5239cc4c0a10669c04286a38fb9d3abfae5c5617353ee3271296c92"
+ },
+ "gaia_dr4_mazeh": {
+  "url": "https://arxiv.org/pdf/2612.04279",
+  "what": "Gaia DR4 dormant black holes, arXiv:2612.04279",
+  "http": "200",
+  "date": "2026-12-30T06:51:12",
+  "bytes": 6810619,
+  "file": "literature/pdf/gaia_dr4_mazeh/paper.pdf",
+  "sha256": "b2afe4ca0bf95decef3270adc0c2f9c167cc4571b86533b4b251acbc75d3711c"
+ },
+ "gaia_dr4_eleven": {
+  "url": "https://arxiv.org/pdf/2612.33435",
+  "what": "Gaia's Eleven, arXiv:2612.33435",
+  "http": "200",
+  "date": "2026-12-30T06:51:14",
+  "bytes": 1526476,
+  "file": "literature/pdf/gaia_dr4_eleven/paper.pdf",
+  "sha256": "1de4fa6fbed00d426725af3287cfa729a580188785c904e920274001da5855c5"
+ },
+ "gaia_dr4_reassess": {
+  "url": "https://arxiv.org/pdf/2612.09953",
+  "what": "Reassessing DR4 candidates, arXiv:2612.09953",
+  "http": "200",
+  "date": "2026-12-30T06:51:16",
+  "bytes": 2537660,
+  "file": "literature/pdf/gaia_dr4_reassess/paper.pdf",
+  "sha256": "54c0ad4a4fa5e3bbbbb130bae304e6a53a7d7f71f35bfccb9aa0cf0ba7fc9ba5"
+ },
+ "gaia_dr4_lamost": {
+  "url": "https://arxiv.org/pdf/2612.09854",
+  "what": "DR4 candidates with LAMOST, arXiv:2612.09854",
+  "http": "200",
+  "date": "2026-12-30T06:51:18",
+  "bytes": 759400,
+  "file": "literature/pdf/gaia_dr4_lamost/paper.pdf",
+  "sha256": "73205d42e553f9d778c33b5457853db60000cb3e13a7cd292a214b039f4bb391"
+ },
+ "gaia_dr4_twelve": {
+  "url": "https://arxiv.org/pdf/2612.41239",
+  "what": "Twelve long-period black hole binaries, arXiv:2612.41239",
+  "http": "200",
+  "date": "2026-12-30T06:51:20",
+  "bytes": 5097007,
+  "file": "literature/pdf/gaia_dr4_twelve/paper.pdf",
+  "sha256": "e489b9e3297cf1f258b21f47b57793064bc64c193f86e6fa50f75488fd54ecbe"
+ },
+ "rec_swiftj1858": {
+  "url": "https://arxiv.org/pdf/2009.03334",
+  "what": "Swift J1858.6-0814 bursts, arXiv:2009.03334",
+  "http": "200",
+  "date": "2026-12-30T06:51:22",
+  "bytes": 1069177,
+  "file": "literature/pdf/rec_swiftj1858/paper.pdf",
+  "sha256": "1868f268078a3bac8c04325354ca323cb0088d9b226614a5cc95d92d14dde932"
+ },
+ "rec_2a1822": {
+  "url": "https://arxiv.org/pdf/astro-ph/0104356",
+  "what": "2A 1822-371 pulsations, arXiv:astro-ph/0104356",
+  "http": "200",
+  "date": "2026-12-30T06:51:24",
+  "bytes": 144951,
+  "file": "literature/pdf/rec_2a1822/paper.pdf",
+  "sha256": "230ae4271ce79f17aa7fdc3cb3744b07f55c7c517ba64c468b4de030862348ae"
+ },
+ "rec_ngc300ulx1": {
+  "url": "https://arxiv.org/pdf/1811.04807",
+  "what": "NGC 300 ULX-1 pulsar (check title), arXiv:1811.04807",
+  "http": "200",
+  "date": "2026-12-30T06:51:25",
+  "bytes": 452472,
+  "file": "literature/pdf/rec_ngc300ulx1/paper.pdf",
+  "sha256": "149883fcf222294be26ca144f50b7d8eebd992767d8560156def75a59764b260"
+ },
+ "rec_menou": {
+  "url": "https://arxiv.org/pdf/astro-ph/9802177",
+  "what": "review neutron stars and black holes in X-ray binaries, arXiv:astro-ph/9802177",
+  "http": "200",
+  "date": "2026-12-30T06:51:27",
+  "bytes": 531160,
+  "file": "literature/pdf/rec_menou/paper.pdf",
+  "sha256": "d0438247b84947b13d75064a14325760fc1b1b20fd21d87e3da5d26430571d65"
+ },
+ "lim_eksi2015": {
+  "url": "https://arxiv.org/pdf/1511.04305",
+  "what": "neutron stars and relativistic gravity (Newtonian comparison), arXiv:1511.04305",
+  "http": "200",
+  "date": "2026-12-30T06:51:28",
+  "bytes": 387956,
+  "file": "literature/pdf/lim_eksi2015/paper.pdf",
+  "sha256": "0c2f94e6d365bf5c1ab20cfe656493cae584cd90e27f0f80a09d0da97cb783e9"
+ },
+ "lim_2011_08157": {
+  "url": "https://arxiv.org/pdf/2011.08157",
+  "what": "Birth events and maximum mass, arXiv:2011.08157",
+  "http": "200",
+  "date": "2026-12-30T06:51:30",
+  "bytes": 1733671,
+  "file": "literature/pdf/lim_2011_08157/paper.pdf",
+  "sha256": "3052bce207f2ad2e295c20378d9eb3fd39c0b11a7baa695740f1f5eedd9003a8"
+ },
+ "ns_rocha2023": {
+  "url": "https://arxiv.org/pdf/2312.13244",
+  "what": "neutron star masses compilation, arXiv:2312.13244",
+  "http": "200",
+  "date": "2026-12-30T06:51:33",
+  "bytes": 2386835,
+  "file": "literature/pdf/ns_rocha2023/paper.pdf",
+  "sha256": "5a28f730b0e6d3c1cb64bcd43997f3803af4a2ba576670ff619df8b88a4365a5"
+ },
+ "hor_cflstars": {
+  "url": "https://arxiv.org/pdf/astro-ph/0402349",
+  "what": "self-bound quark stars among the candidates, arXiv:astro-ph/0402349",
+  "http": "200",
+  "date": "2026-12-30T06:51:36",
+  "bytes": 112717,
+  "file": "literature/pdf/hor_cflstars/paper.pdf",
+  "sha256": "168733b58dfcb8a696f5b00270ea914e5228851bd71ad0ab3bf82c4723f06b03"
+ },
+ "lim_compactness2025": {
+  "url": "https://arxiv.org/pdf/2510.12870",
+  "what": "maximum compactness of neutron stars, arXiv:2510.12870",
+  "http": "200",
+  "date": "2026-12-30T06:51:38",
+  "bytes": 2076429,
+  "file": "literature/pdf/lim_compactness2025/paper.pdf",
+  "sha256": "fda825c83b4106a0df148cfd273796aac880a89183eca38c99d67eef6143f75e"
+ },
+ "det_giesers2018": {
+  "url": "https://arxiv.org/pdf/1801.05642",
+  "what": "NGC 3201 detached black hole candidate, arXiv:1801.05642",
+  "http": "200",
+  "date": "2026-12-30T06:53:21",
+  "bytes": 1579141,
+  "file": "literature/pdf/det_giesers2018/paper.pdf",
+  "sha256": "e16a30cbf112a41698806a75cc7793cf909d8f4902aed7f491d56c9685f4434c"
+ },
+ "det_giesers2019": {
+  "url": "https://arxiv.org/pdf/1909.04050",
+  "what": "NGC 3201 binaries, second and third candidate, arXiv:1909.04050",
+  "http": "200",
+  "date": "2026-12-30T06:53:23",
+  "bytes": 2367429,
+  "file": "literature/pdf/det_giesers2019/paper.pdf",
+  "sha256": "f0266882ac2623869ec142be24678ea6b15c50ea97700e0478607585f906f71c"
+ },
+ "hor_yuan2004b": {
+  "url": "https://arxiv.org/pdf/astro-ph/0401549",
+  "what": "Constraining alternate models of black holes, arXiv:astro-ph/0401549",
+  "http": "200",
+  "date": "2026-12-30T06:53:25",
+  "bytes": 336790,
+  "file": "literature/pdf/hor_yuan2004b/paper.pdf",
+  "sha256": "f8b4d6ac133e2c95427f6d5bef5cf941c34b39d5f629796a53e36f6c5ce29d68"
+ },
+ "hor_menou1997": {
+  "url": "https://arxiv.org/pdf/astro-ph/9712015",
+  "what": "astrophysical evidence for horizons, arXiv:astro-ph/9712015",
+  "http": "200",
+  "date": "2026-12-30T06:53:26",
+  "bytes": 388665,
+  "file": "literature/pdf/hor_menou1997/paper.pdf",
+  "sha256": "2e21257e1c2eb2e190b0c9d42140721317dadd545cd17420accbbdfd58501347"
+ },
+ "lim_quark0908": {
+  "url": "https://arxiv.org/pdf/0908.2672",
+  "what": "can stellar-mass black holes be quark stars, arXiv:0908.2672",
+  "http": "200",
+  "date": "2026-12-30T06:53:28",
+  "bytes": 798948,
+  "file": "literature/pdf/lim_quark0908/paper.pdf",
+  "sha256": "0ba4946f475585f7a4076359408d18c5963821f9701c1a90b0bdfa0d2af6ad81"
+ },
+ "rec_swiftj1858_bhc": {
+  "url": "https://arxiv.org/pdf/2001.03214",
+  "what": "Swift J1858.6-0814 as black hole candidate, arXiv:2001.03214",
+  "http": "200",
+  "date": "2026-12-30T06:53:30",
+  "bytes": 2163063,
+  "file": "literature/pdf/rec_swiftj1858_bhc/paper.pdf",
+  "sha256": "aaf7e07998d2d506d46d72e7cb90b6a21e25796fa4f2cbad0e88810e03d14457"
+ },
+ "rec_gs1826": {
+  "url": "https://arxiv.org/pdf/astro-ph/9901413",
+  "what": "GS 1826-238 bursts, arXiv:astro-ph/9901413",
+  "http": "200",
+  "date": "2026-12-30T06:53:32",
+  "bytes": 155147,
+  "file": "literature/pdf/rec_gs1826/paper.pdf",
+  "sha256": "85ef4b46641baf6a66596b0e5fdd0d87bfddadac8dd7436b3590c4d34c167d55"
+ },
+ "rec_maxij1848": {
+  "url": "https://arxiv.org/pdf/2602.20988",
+  "what": "MAXI J1848-015 classified by outburst shape, arXiv:2602.20988",
+  "http": "200",
+  "date": "2026-12-30T06:53:38",
+  "bytes": 11786540,
+  "file": "literature/pdf/rec_maxij1848/paper.pdf",
+  "sha256": "47efa5e08e7dbbb7b0dd328dd829ac8bb09817c3b49145ef731ef366c2e8633d"
+ },
+ "gaia_dr4_bh": {
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+*+FROM+gaiadr4.bh_two_body_orbit",
+  "what": "Gaia DR4 black-hole candidates",
+  "http": "503",
+  "bytes": 1151,
+  "date": "2026-12-30T06:56:10",
+  "error": "HTTP 503"
+ },
+ "rec_igrj17379": {
+  "url": "https://arxiv.org/pdf/1807.08574",
+  "what": "IGR J17379-3747 pulsations, arXiv:1807.08574",
+  "http": "200",
+  "date": "2026-12-30T06:57:08",
+  "bytes": 417931,
+  "file": "literature/pdf/rec_igrj17379/paper.pdf",
+  "sha256": "17bb33ed64ba9a9b6d544f694ed0024c85eaad0724eb2222d16eb85ceea5da0a"
+ },
+ "rec_xtej1812": {
+  "url": "https://arxiv.org/pdf/1904.10970",
+  "what": "XTE J1812-182 bursts, arXiv:1904.10970",
+  "http": "200",
+  "date": "2026-12-30T06:57:09",
+  "bytes": 680733,
+  "file": "literature/pdf/rec_xtej1812/paper.pdf",
+  "sha256": "a32bd2310463842ffac1c7a9ca20b976b0b1baef6a8e491c0fae463d83c8bfed"
+ },
+ "rec_cygx3_zdziarski": {
+  "url": "https://arxiv.org/pdf/1208.5455",
+  "what": "Cyg X-3 component masses, arXiv:1208.5455",
+  "http": "200",
+  "date": "2026-12-30T06:57:11",
+  "bytes": 124936,
+  "file": "literature/pdf/rec_cygx3_zdziarski/paper.pdf",
+  "sha256": "26f9cec271a53aa1e476f5669594b2b023b6c93fea291ce09615b74a441c0033"
+ },
+ "obj_grs1915_steeghs": {
+  "url": "https://arxiv.org/pdf/1304.1808",
+  "what": "GRS 1915+105 orbit, arXiv:1304.1808",
+  "http": "200",
+  "date": "2026-12-30T07:07:22",
+  "bytes": 255211,
+  "file": "literature/pdf/obj_grs1915_steeghs/paper.pdf",
+  "sha256": "c5a4b3c45a97759a75a365aa6227ad9ad170d50f88542ceefa3575924f58ac12"
+ },
+ "obj_grs1915_reid2014": {
+  "url": "https://arxiv.org/pdf/1409.2453",
+  "what": "GRS 1915+105 parallax and mass, arXiv:1409.2453",
+  "http": "200",
+  "date": "2026-12-30T07:07:24",
+  "bytes": 307057,
+  "file": "literature/pdf/obj_grs1915_reid2014/paper.pdf",
+  "sha256": "49f8252ddfee0c8eaa221f7bf708374ce4a7fb891e3f3ffef72e10e423cbac89"
+ },
+ "obj_grs1915_reid2023": {
+  "url": "https://arxiv.org/pdf/2309.15027",
+  "what": "GRS 1915+105 distance and inclination, arXiv:2309.15027",
+  "http": "200",
+  "date": "2026-12-30T07:07:25",
+  "bytes": 507754,
+  "file": "literature/pdf/obj_grs1915_reid2023/paper.pdf",
+  "sha256": "82a4de74052c9ed4af96de19f8c46ccce044febe8f82e21d5eb8da5d03d07711"
+ },
+ "obj_grs1915_hurley": {
+  "url": "https://arxiv.org/pdf/1301.0274",
+  "what": "GRS 1915+105 infrared spectroscopy, arXiv:1301.0274",
+  "http": "200",
+  "date": "2026-12-30T07:07:27",
+  "bytes": 419004,
+  "file": "literature/pdf/obj_grs1915_hurley/paper.pdf",
+  "sha256": "aeea5aee26a49a596bc1e918bd3d475bb2fb85a3054785b818ad8f3f7d5d0a43"
+ },
+ "obj_cygx1_mj2021": {
+  "url": "https://arxiv.org/pdf/2102.09091",
+  "what": "Cyg X-1 21 solar masses, arXiv:2102.09091",
+  "http": "200",
+  "date": "2026-12-30T07:07:29",
+  "bytes": 4115229,
+  "file": "literature/pdf/obj_cygx1_mj2021/paper.pdf",
+  "sha256": "4e4c45ccb43e9b4996dfd2e77408a31852f0feb3776b1f53ea2664027b22db40"
+ },
+ "obj_cygx1_orosz2011": {
+  "url": "https://arxiv.org/pdf/1106.3689",
+  "what": "Cyg X-1 mass 2011, arXiv:1106.3689",
+  "http": "200",
+  "date": "2026-12-30T07:07:31",
+  "bytes": 1109692,
+  "file": "literature/pdf/obj_cygx1_orosz2011/paper.pdf",
+  "sha256": "f0ac9133f8e5dc660688c365033bb43ea395d9e0e4974263e6dd1cff0925f1ff"
+ },
+ "obj_cygx1_rama2025": {
+  "url": "https://arxiv.org/pdf/2504.05885",
+  "what": "Cyg X-1 stellar parameters, arXiv:2504.05885",
+  "http": "200",
+  "date": "2026-12-30T07:07:34",
+  "bytes": 2132792,
+  "file": "literature/pdf/obj_cygx1_rama2025/paper.pdf",
+  "sha256": "226c1c862cbb716a23d167774452455a431c60962e2308d26e6dcee510c02530"
+ },
+ "obj_groj1655_shahbaz1999": {
+  "url": "https://arxiv.org/pdf/astro-ph/9901334",
+  "what": "GRO J1655-40 mass, arXiv:astro-ph/9901334",
+  "http": "200",
+  "date": "2026-12-30T07:07:35",
+  "bytes": 272655,
+  "file": "literature/pdf/obj_groj1655_shahbaz1999/paper.pdf",
+  "sha256": "7dc72d32eb7773f0ae15e133d4e993ca1b0a04915ad01626c09ff86e3bbd86f8"
+ },
+ "obj_ngc300_crowther2010": {
+  "url": "https://arxiv.org/pdf/1001.4616",
+  "what": "NGC 300 X-1 orbit, arXiv:1001.4616",
+  "http": "200",
+  "date": "2026-12-30T07:07:36",
+  "bytes": 417417,
+  "file": "literature/pdf/obj_ngc300_crowther2010/paper.pdf",
+  "sha256": "555ca28e1cf99e98930cd74493d2587408c8a33647447a706a59eba301c54bfd"
+ },
+ "obj_xtej1650_orosz2004": {
+  "url": "https://arxiv.org/pdf/astro-ph/0404343",
+  "what": "XTE J1650-500 orbit, arXiv:astro-ph/0404343",
+  "http": "200",
+  "date": "2026-12-30T07:07:38",
+  "bytes": 455863,
+  "file": "literature/pdf/obj_xtej1650_orosz2004/paper.pdf",
+  "sha256": "b07ccc4482d4bf649408adb1ccd72866fe09d688b22920a717b5f821af09ab71"
+ },
+ "obj_lmcx1_orosz2009": {
+  "url": "https://arxiv.org/pdf/0810.3447",
+  "what": "LMC X-1 model, arXiv:0810.3447",
+  "http": "200",
+  "date": "2026-12-30T07:07:39",
+  "bytes": 935946,
+  "file": "literature/pdf/obj_lmcx1_orosz2009/paper.pdf",
+  "sha256": "d29543277796b118355cdc6640864730c79ba5c64416ba07005f957dda7b342a"
+ },
+ "obj_v404_casares2019": {
+  "url": "https://arxiv.org/pdf/1907.00005",
+  "what": "V404 Cyg accretion and outflow, arXiv:1907.00005",
+  "http": "200",
+  "date": "2026-12-30T07:07:41",
+  "bytes": 776562,
+  "file": "literature/pdf/obj_v404_casares2019/paper.pdf",
+  "sha256": "5265f316d7868894132ca1fd20d3c603fb726b4a07a1aa316c0ba4ba818551ad"
+ },
+ "obj_v404_khargharia2010": {
+  "url": "https://arxiv.org/pdf/1004.5358",
+  "what": "V404 Cyg and Cen X-4 infrared, arXiv:1004.5358",
+  "http": "200",
+  "date": "2026-12-30T07:07:42",
+  "bytes": 925481,
+  "file": "literature/pdf/obj_v404_khargharia2010/paper.pdf",
+  "sha256": "36ed8b9198dd4f6361735939cd93c32eb5a2b1bd0370514fbf44840461061b07"
+ },
+ "obj_ic10_silverman2008": {
+  "url": "https://arxiv.org/pdf/0802.2716",
+  "what": "IC 10 X-1 orbit, arXiv:0802.2716",
+  "http": "200",
+  "date": "2026-12-30T07:07:44",
+  "bytes": 199649,
+  "file": "literature/pdf/obj_ic10_silverman2008/paper.pdf",
+  "sha256": "5ce6756b4b9669a6a732b335fc688d4ad599a324b427d594f9eddc06060884aa"
+ },
+ "obj_ic10_laycock2015": {
+  "url": "https://arxiv.org/pdf/1506.03882",
+  "what": "IC 10 X-1 case revisited, arXiv:1506.03882",
+  "http": "200",
+  "date": "2026-12-30T07:07:45",
+  "bytes": 406410,
+  "file": "literature/pdf/obj_ic10_laycock2015/paper.pdf",
+  "sha256": "cf70bb41385d14a252eeebcba3ec94550cc7f1f85122b437f35eaf4bbb165250"
+ },
+ "obj_hd130298_mahy2022": {
+  "url": "https://arxiv.org/pdf/2207.07752",
+  "what": "HD 130298, arXiv:2207.07752",
+  "http": "200",
+  "date": "2026-12-30T07:07:49",
+  "bytes": 8363007,
+  "file": "literature/pdf/obj_hd130298_mahy2022/paper.pdf",
+  "sha256": "5b8c3f365195a51bce73e00a9b1815e76bb5a60e69c0fd1e0b24f3530fd0a104"
+ },
+ "obj_maxij1535_shang": {
+  "url": "https://arxiv.org/pdf/1806.07147",
+  "what": "MAXI J1535-571 spectral model mass, arXiv:1806.07147",
+  "http": "200",
+  "date": "2026-12-30T07:07:55",
+  "bytes": 401770,
+  "file": "literature/pdf/obj_maxij1535_shang/paper.pdf",
+  "sha256": "8e646b6eeca3d21bf885ac2851b6833190046d3ef47b89b9bbea29317438faf4"
+ },
+ "obj_h1705_harlaftis1997": {
+  "url": "https://arxiv.org/pdf/astro-ph/9707242",
+  "what": "H 1705-250 mass ratio, arXiv:astro-ph/9707242",
+  "http": "200",
+  "date": "2026-12-30T07:07:56",
+  "bytes": 216011,
+  "file": "literature/pdf/obj_h1705_harlaftis1997/paper.pdf",
+  "sha256": "1ae44dcfc196145c5f733a09e4026c6c906f9573009c63e90976051663e33eaf"
+ },
+ "obj_g3425_wang2024": {
+  "url": "https://arxiv.org/pdf/2409.06352",
+  "what": "G3425, arXiv:2409.06352",
+  "http": "200",
+  "date": "2026-12-30T07:08:00",
+  "bytes": 7440531,
+  "file": "literature/pdf/obj_g3425_wang2024/paper.pdf",
+  "sha256": "98c7d304ebd5c52cb733833e45367cb2a3a71b95f7d3448b27a1b92b5322f6f1"
+ },
+ "obj_gs1124_wu2015": {
+  "url": "https://arxiv.org/pdf/1501.00982",
+  "what": "GS 1124-684 orbit, arXiv:1501.00982",
+  "http": "200",
+  "date": "2026-12-30T07:08:02",
+  "bytes": 1108639,
+  "file": "literature/pdf/obj_gs1124_wu2015/paper.pdf",
+  "sha256": "65c56a694a6aab27d621813f87f7f00da23a21e43a1ffd6a3d7da9f9736bf1fc"
+ },
+ "obj_gs1124_wu2016": {
+  "url": "https://arxiv.org/pdf/1601.00616",
+  "what": "GS 1124-684 mass, arXiv:1601.00616",
+  "http": "200",
+  "date": "2026-12-30T07:08:04",
+  "bytes": 962927,
+  "file": "literature/pdf/obj_gs1124_wu2016/paper.pdf",
+  "sha256": "bc1520f3bbfec839c39e980f90a81af1bb6ca6a3cf343f49a95c7392aa49245a"
+ },
+ "obj_swj1357_mata2015": {
+  "url": "https://arxiv.org/pdf/1509.05412",
+  "what": "Swift J1357.2-0933, arXiv:1509.05412",
+  "http": "200",
+  "date": "2026-12-30T07:08:06",
+  "bytes": 1234195,
+  "file": "literature/pdf/obj_swj1357_mata2015/paper.pdf",
+  "sha256": "f27ce7bd5f3de5df197629a57563e2588a057ec05e159690cba339ca67876646"
+ },
+ "obj_gs1354_casares2004": {
+  "url": "https://arxiv.org/pdf/astro-ph/0408331",
+  "what": "GS 1354-64, arXiv:astro-ph/0408331",
+  "http": "200",
+  "date": "2026-12-30T07:08:07",
+  "bytes": 231813,
+  "file": "literature/pdf/obj_gs1354_casares2004/paper.pdf",
+  "sha256": "c857a61bfb8b65461bd05974639e5462f8949d7d9fd3f749a9d568d0c3e7d182"
+ },
+ "obj_xtej1550_orosz2011": {
+  "url": "https://arxiv.org/pdf/1101.2499",
+  "what": "XTE J1550-564, arXiv:1101.2499",
+  "http": "200",
+  "date": "2026-12-30T07:08:09",
+  "bytes": 929809,
+  "file": "literature/pdf/obj_xtej1550_orosz2011/paper.pdf",
+  "sha256": "86bc763d42823b19819fd624707d0418ea50da53cc3e71835851dd112972a58e"
+ },
+ "obj_4u1543_orosz1998": {
+  "url": "https://arxiv.org/pdf/astro-ph/9712018",
+  "what": "4U 1543-475 orbit, arXiv:astro-ph/9712018",
+  "http": "200",
+  "date": "2026-12-30T07:08:10",
+  "bytes": 731515,
+  "file": "literature/pdf/obj_4u1543_orosz1998/paper.pdf",
+  "sha256": "0479b3d81687914ebef8f163f51ef83b9c7632d4ae3a5718771dd24eec5bb672"
+ },
+ "obj_orosz2003_inventory": {
+  "url": "https://arxiv.org/pdf/astro-ph/0209041",
+  "what": "Inventory of black hole binaries, arXiv:astro-ph/0209041",
+  "http": "200",
+  "date": "2026-12-30T07:08:11",
+  "bytes": 136940,
+  "file": "literature/pdf/obj_orosz2003_inventory/paper.pdf",
+  "sha256": "c1d6f4d511d6cab655b530c2137d7c0ac65bca1c9f20667c624b46ebbb88219e"
+ },
+ "obj_gx339_heida2017": {
+  "url": "https://arxiv.org/pdf/1708.04667",
+  "what": "GX 339-4 orbit, arXiv:1708.04667",
+  "http": "200",
+  "date": "2026-12-30T07:08:14",
+  "bytes": 2582356,
+  "file": "literature/pdf/obj_gx339_heida2017/paper.pdf",
+  "sha256": "4f6317392ea742c523418711f72044bfefa985e66c2aa2d5f2a0d9568ec841dd"
+ },
+ "obj_kytra_yanes2023": {
+  "url": "https://arxiv.org/pdf/2311.08480",
+  "what": "KY TrA, arXiv:2311.08480",
+  "http": "200",
+  "date": "2026-12-30T07:08:16",
+  "bytes": 2211087,
+  "file": "literature/pdf/obj_kytra_yanes2023/paper.pdf",
+  "sha256": "b9190ac446122df3993f6557ab33f1c477eae0a216a9bfce16c8342f84a4d59f"
+ },
+ "obj_a0620_cantrell2010": {
+  "url": "https://arxiv.org/pdf/1001.0261",
+  "what": "A0620-00 inclination, arXiv:1001.0261",
+  "http": "200",
+  "date": "2026-12-30T07:08:18",
+  "bytes": 979474,
+  "file": "literature/pdf/obj_a0620_cantrell2010/paper.pdf",
+  "sha256": "594da8a60c037d18bd4113278d134ad0f9d4b1b6f36c6323aa1bf6f0bffa317c"
+ },
+ "obj_a0620_1118_gh2014": {
+  "url": "https://arxiv.org/pdf/1311.5412",
+  "what": "A0620-00 and XTE J1118+480 orbital decay, arXiv:1311.5412",
+  "http": "200",
+  "date": "2026-12-30T07:08:19",
+  "bytes": 275945,
+  "file": "literature/pdf/obj_a0620_1118_gh2014/paper.pdf",
+  "sha256": "730c45bba9a67e093b8afab4c71afa3c5e161dd21a4579b925b203cd661972de"
+ },
+ "obj_xtej1118_gh2012": {
+  "url": "https://arxiv.org/pdf/1112.1839",
+  "what": "XTE J1118+480 decay, arXiv:1112.1839",
+  "http": "200",
+  "date": "2026-12-30T07:08:20",
+  "bytes": 206413,
+  "file": "literature/pdf/obj_xtej1118_gh2012/paper.pdf",
+  "sha256": "a8a3803d5191d6cf254405f8f6c14243099fe4fe856c5224215a3014f8bd5c0e"
+ },
+ "obj_xtej1118_khargharia2013": {
+  "url": "https://arxiv.org/pdf/1211.2786",
+  "what": "XTE J1118+480 mass, arXiv:1211.2786",
+  "http": "200",
+  "date": "2026-12-30T07:08:22",
+  "bytes": 562280,
+  "file": "literature/pdf/obj_xtej1118_khargharia2013/paper.pdf",
+  "sha256": "74474cb2ef7b43bef9eebde5dee135789d20e4e37691085081377e5da210f5b4"
+ },
+ "obj_groj0422_webb2000": {
+  "url": "https://arxiv.org/pdf/astro-ph/0004235",
+  "what": "GRO J0422+32 orbit, arXiv:astro-ph/0004235",
+  "http": "200",
+  "date": "2026-12-30T07:08:23",
+  "bytes": 274518,
+  "file": "literature/pdf/obj_groj0422_webb2000/paper.pdf",
+  "sha256": "530122d281e8e046a7b44e220924c43b178bb9a628fe43382ee6512471ee667c"
+ },
+ "obj_groj0422_gelino2003": {
+  "url": "https://arxiv.org/pdf/astro-ph/0308490",
+  "what": "GRO J0422+32 light curves, arXiv:astro-ph/0308490",
+  "http": "200",
+  "date": "2026-12-30T07:08:24",
+  "bytes": 177499,
+  "file": "literature/pdf/obj_groj0422_gelino2003/paper.pdf",
+  "sha256": "ea1e67c29ca758511cc981b205cbc4f68c840c98c90694cf28c3b6f1d9ad9741"
+ },
+ "obj_grs1009_filippenko1999": {
+  "url": "https://arxiv.org/pdf/astro-ph/9904271",
+  "what": "GRS 1009-45 orbit, arXiv:astro-ph/9904271",
+  "http": "200",
+  "date": "2026-12-30T07:08:26",
+  "bytes": 484607,
+  "file": "literature/pdf/obj_grs1009_filippenko1999/paper.pdf",
+  "sha256": "642bb3ff9cb7a5877367985414bc6fb0cf6e0482e5093bc8b1ec5c2920cf1148"
+ },
+ "obj_grs1716_casares2023": {
+  "url": "https://arxiv.org/pdf/2310.11561",
+  "what": "GRS 1716-249, arXiv:2310.11561",
+  "http": "200",
+  "date": "2026-12-30T07:08:28",
+  "bytes": 2671320,
+  "file": "literature/pdf/obj_grs1716_casares2023/paper.pdf",
+  "sha256": "d1ebe402d00447be4a3bb5aa70fa2664feb38502372a0367f8af1e24a2afcefe"
+ },
+ "obj_casares2022_trough": {
+  "url": "https://arxiv.org/pdf/2207.01628",
+  "what": "inclination from line trough, arXiv:2207.01628",
+  "http": "200",
+  "date": "2026-12-30T07:08:29",
+  "bytes": 1309166,
+  "file": "literature/pdf/obj_casares2022_trough/paper.pdf",
+  "sha256": "5e6ab1a9e6313da944fc4b9c6e76793308c35652c3bb8a12edc554806c0db287"
+ },
+ "obj_groj1655_beer2002": {
+  "url": "https://arxiv.org/pdf/astro-ph/0109136",
+  "what": "GRO J1655-40 light curve, arXiv:astro-ph/0109136",
+  "http": "200",
+  "date": "2026-12-30T07:08:31",
+  "bytes": 327022,
+  "file": "literature/pdf/obj_groj1655_beer2002/paper.pdf",
+  "sha256": "d7b6a767823609bc51647e6aec9ce39865f03682a5bab5bdb9564b9b6998c75e"
+ },
+ "obj_ngc300_binder2021": {
+  "url": "https://arxiv.org/pdf/2102.07065",
+  "what": "NGC 300 X-1 mass, arXiv:2102.07065",
+  "http": "200",
+  "date": "2026-12-30T07:08:33",
+  "bytes": 2289258,
+  "file": "literature/pdf/obj_ngc300_binder2021/paper.pdf",
+  "sha256": "5324cdee492997696f1aff6e6a16028f6aa4acee76765af36e9d65fff9860e46"
+ },
+ "obj_groj1655_gh2008": {
+  "url": "https://arxiv.org/pdf/0705.2693",
+  "what": "GRO J1655-40 chemical analysis, arXiv:0705.2693",
+  "http": "200",
+  "date": "2026-12-30T07:08:35",
+  "bytes": 537007,
+  "file": "literature/pdf/obj_groj1655_gh2008/paper.pdf",
+  "sha256": "3fac7ef307516645bdd44bef8d4e8c694ef2b48f595cb34db966d93ea7a8df12"
+ },
+ "obj_v4641_orosz2001": {
+  "url": "https://arxiv.org/pdf/astro-ph/0103045",
+  "what": "V4641 Sgr orbit, arXiv:astro-ph/0103045",
+  "http": "200",
+  "date": "2026-12-30T07:08:37",
+  "bytes": 1635822,
+  "file": "literature/pdf/obj_v4641_orosz2001/paper.pdf",
+  "sha256": "422483b56ad3b4fbe0af79ac99e600529f5fbdf70aaab356fcac12ed8676d440"
+ },
+ "obj_v4641_macdonald2014": {
+  "url": "https://arxiv.org/pdf/1401.4190",
+  "what": "V4641 Sgr mass, arXiv:1401.4190",
+  "http": "200",
+  "date": "2026-12-30T07:08:39",
+  "bytes": 1582156,
+  "file": "literature/pdf/obj_v4641_macdonald2014/paper.pdf",
+  "sha256": "144bffc18c1f8096d028a1e8931b210806c76d1dfd3e66bc43247c360afe81d7"
+ },
+ "obj_xtej1859_yanes2022": {
+  "url": "https://arxiv.org/pdf/2209.10395",
+  "what": "XTE J1859+226, arXiv:2209.10395",
+  "http": "200",
+  "date": "2026-12-30T07:08:41",
+  "bytes": 603396,
+  "file": "literature/pdf/obj_xtej1859_yanes2022/paper.pdf",
+  "sha256": "11265c15fc968ce0468471fae49a0d39f9fad43846ba87c9f7db616ac0d500f5"
+ },
+ "obj_swj1753_yanes2025": {
+  "url": "https://arxiv.org/pdf/2501.12463",
+  "what": "Swift J1753.5-0127 new parameters, arXiv:2501.12463",
+  "http": "200",
+  "date": "2026-12-30T07:08:43",
+  "bytes": 0,
+  "error": "HTTP 200"
+ },
+ "obj_h1705_remillard1996": {
+  "url": "https://articles.adsabs.harvard.edu/pdf/1996ApJ...459..226R",
+  "what": "Remillard et al. 1996, H 1705-250 orbit, scan at ADS",
+  "http": "200",
+  "date": "2026-12-30T07:08:44",
+  "bytes": 915058,
+  "file": "literature/pdf/obj_h1705_remillard1996/paper.pdf",
+  "sha256": "8f11eebc7a639a868bdd807fd575c7b7f8aff888c7dc0c78e247d3ec20cfedca"
+ },
+ "obj_swj1753_shaw2016": {
+  "url": "https://arxiv.org/pdf/1608.04969",
+  "what": "Swift J1753.5-0127, arXiv:1608.04969",
+  "http": "200",
+  "date": "2026-12-30T07:08:45",
+  "bytes": 0,
+  "error": "HTTP 200"
+ },
+ "obj_groj0422_filippenko1995": {
+  "url": "https://articles.adsabs.harvard.edu/pdf/1995ApJ...455..614F",
+  "what": "Filippenko et al. 1995, GRO J0422+32 orbit, scan at ADS",
+  "http": "200",
+  "date": "2026-12-30T07:08:45",
+  "bytes": 206489,
+  "file": "literature/pdf/obj_groj0422_filippenko1995/paper.pdf",
+  "sha256": "1eb037d3c82908ab2019f7be37e9d5dd931033ca35c5bad4440222e61ee371aa"
+ },
+ "obj_swj1753_neustroev2014": {
+  "url": "https://arxiv.org/pdf/1409.4423",
+  "what": "Swift J1753.5-0127 low mass, arXiv:1409.4423",
+  "http": "200",
+  "date": "2026-12-30T07:08:47",
+  "bytes": 0,
+  "error": "HTTP 200"
+ },
+ "crit_whitemarshall1984": {
+  "url": "https://articles.adsabs.harvard.edu/pdf/1984ApJ...281..354W",
+  "what": "White and Marshall 1984, X-ray colours, scan at ADS",
+  "http": "200",
+  "date": "2026-12-30T07:08:47",
+  "bytes": 499744,
+  "file": "literature/pdf/crit_whitemarshall1984/paper.pdf",
+  "sha256": "90cdd267328d99655bca35dddf83311455c831babde1ea3694ad02615cf1fe72"
+ },
+ "obj_maxij1659_torres2021": {
+  "url": "https://arxiv.org/pdf/2011.02383",
+  "what": "MAXI J1659-152, arXiv:2011.02383",
+  "http": "200",
+  "date": "2026-12-30T07:08:48",
+  "bytes": 605513,
+  "file": "literature/pdf/obj_maxij1659_torres2021/paper.pdf",
+  "sha256": "67e9a3a188bc47b5f09104b5131731d9b6ebc4053fa0ecf67949b592abfb5d6a"
+ },
+ "obj_maxij1305_mata2021": {
+  "url": "https://arxiv.org/pdf/2104.07042",
+  "what": "MAXI J1305-704, arXiv:2104.07042",
+  "http": "200",
+  "date": "2026-12-30T07:08:50",
+  "bytes": 2744639,
+  "file": "literature/pdf/obj_maxij1305_mata2021/paper.pdf",
+  "sha256": "2792e464089e59ad8120f28233e4acdc56250ed7c0aeea14aea0e04b3b356989"
+ },
+ "obj_maxij1820_torres2019": {
+  "url": "https://arxiv.org/pdf/1907.00938",
+  "what": "MAXI J1820+070 orbit, arXiv:1907.00938",
+  "http": "200",
+  "date": "2026-12-30T07:08:51",
+  "bytes": 507385,
+  "file": "literature/pdf/obj_maxij1820_torres2019/paper.pdf",
+  "sha256": "fab0483bbdd8aed291f996da85296169fcc496d2530b0aa5d5a3aa4820dc063c"
+ },
+ "obj_maxij1820_torres2020": {
+  "url": "https://arxiv.org/pdf/2003.02360",
+  "what": "MAXI J1820+070 mass ratio, arXiv:2003.02360",
+  "http": "200",
+  "date": "2026-12-30T07:08:52",
+  "bytes": 0,
+  "error": "HTTP 200"
+ },
+ "obj_maxij1820_poutanen2022": {
+  "url": "https://arxiv.org/pdf/2109.07511",
+  "what": "MAXI J1820+070 misalignment, arXiv:2109.07511",
+  "http": "200",
+  "date": "2026-12-30T07:08:54",
+  "bytes": 1008141,
+  "file": "literature/pdf/obj_maxij1820_poutanen2022/paper.pdf",
+  "sha256": "f7fd766876ad362f9fd444336a01fbbc35c8cc8b4cc440c2e8e638c5cee61a4a"
+ },
+ "obj_maxij1803_mata2022": {
+  "url": "https://arxiv.org/pdf/2201.09896",
+  "what": "MAXI J1803-298, arXiv:2201.09896",
+  "http": "200",
+  "date": "2026-12-30T07:08:55",
+  "bytes": 0,
+  "error": "HTTP 200"
+ },
+ "obj_swj1727_mata2025": {
+  "url": "https://arxiv.org/pdf/2408.13310",
+  "what": "Swift J1727.8-1613, arXiv:2408.13310",
+  "http": "200",
+  "date": "2026-12-30T07:08:57",
+  "bytes": 780121,
+  "file": "literature/pdf/obj_swj1727_mata2025/paper.pdf",
+  "sha256": "c8ec1af333ff8ec9814d102616ebc434b390190e56ff87d11f766528cf64682d"
+ },
+ "obj_maxij1813_jana2021": {
+  "url": "https://arxiv.org/pdf/2104.12924",
+  "what": "MAXI J1813-095, arXiv:2104.12924",
+  "http": "200",
+  "date": "2026-12-30T07:08:58",
+  "bytes": 0,
+  "error": "HTTP 200"
+ },
+ "obj_h1743_molla2017": {
+  "url": "https://arxiv.org/pdf/1611.01266",
+  "what": "H 1743-322, arXiv:1611.01266",
+  "http": "200",
+  "date": "2026-12-30T07:09:00",
+  "bytes": 308233,
+  "file": "literature/pdf/obj_h1743_molla2017/paper.pdf",
+  "sha256": "5f570de169e75a1c30fca801f295a96b0c70dc36ac2b6a17a84205313bcc3ca4"
+ },
+ "obj_maxij0637_soria2022": {
+  "url": "https://arxiv.org/pdf/2207.01631",
+  "what": "MAXI J0637-430, arXiv:2207.01631",
+  "http": "200",
+  "date": "2026-12-30T07:09:01",
+  "bytes": 244380,
+  "file": "literature/pdf/obj_maxij0637_soria2022/paper.pdf",
+  "sha256": "a3447a357527cf02c97fcec4a73f7d97075299ce1ee4cc72fae92065c2a62e2d"
+ },
+ "obj_lmcx3_orosz2014": {
+  "url": "https://arxiv.org/pdf/1402.0085",
+  "what": "LMC X-3, arXiv:1402.0085",
+  "http": "200",
+  "date": "2026-12-30T07:09:04",
+  "bytes": 3376529,
+  "file": "literature/pdf/obj_lmcx3_orosz2014/paper.pdf",
+  "sha256": "9c1708ea2000ee62b97aee80ecbf74d216394f86e96c911d0da6a97fc6974f4a"
+ },
+ "obj_m33x7_orosz2007": {
+  "url": "https://arxiv.org/pdf/0710.3165",
+  "what": "M33 X-7, arXiv:0710.3165",
+  "http": "200",
+  "date": "2026-12-30T07:09:05",
+  "bytes": 506528,
+  "file": "literature/pdf/obj_m33x7_orosz2007/paper.pdf",
+  "sha256": "a89bc0975b15922ea0fe71fa6f6c96afb1606866ebbacfd0a822deb29810707f"
+ },
+ "crit_casares2015_fwhm": {
+  "url": "https://arxiv.org/pdf/1506.00639",
+  "what": "Relation between line width and velocity, arXiv:1506.00639",
+  "http": "200",
+  "date": "2026-12-30T07:11:23",
+  "bytes": 685889,
+  "file": "literature/pdf/crit_casares2015_fwhm/paper.pdf",
+  "sha256": "ba8d7a9f35dcf3641ffd3c6c01f8003d61f32d30ec3a7e5c20d32f05f13ebfbc"
+ },
+ "obj_gs2000_casares1995": {
+  "url": "https://articles.adsabs.harvard.edu/pdf/1995MNRAS.277L..45C",
+  "what": "Casares et al. 1995, GS 2000+25 orbit, scan at ADS",
+  "http": "200",
+  "date": "2026-12-30T07:11:24",
+  "bytes": 515718,
+  "file": "literature/pdf/obj_gs2000_casares1995/paper.pdf",
+  "sha256": "7d728b69583d19846d4fb8335a4e8cdb9607a930fa2f9b6a36b3fd926dc73b0f"
+ },
+ "obj_xtej1859_corral2011": {
+  "url": "https://arxiv.org/pdf/1102.0654",
+  "what": "XTE J1859+226 orbit, arXiv:1102.0654",
+  "http": "200",
+  "date": "2026-12-30T07:11:24",
+  "bytes": 566671,
+  "file": "literature/pdf/obj_xtej1859_corral2011/paper.pdf",
+  "sha256": "b56bd220b2302a550e6bb7e54dbbdebd7940ccb9314d7b25722ea0e9216106d5"
+ },
+ "obj_gs2000_harlaftis1996": {
+  "url": "https://articles.adsabs.harvard.edu/pdf/1996PASP..108..762H",
+  "what": "Harlaftis et al. 1996, GS 2000+25 mass ratio, scan at ADS",
+  "http": "200",
+  "date": "2026-12-30T07:11:26",
+  "bytes": 1513441,
+  "file": "literature/pdf/obj_gs2000_harlaftis1996/paper.pdf",
+  "sha256": "ac17cc59f5bb694e715c15a1d7627ab2d0ceec26c7aef32e897688371013c014"
+ },
+ "obj_gx339_zdziarski2019": {
+  "url": "https://arxiv.org/pdf/1904.07803",
+  "what": "GX 339-4 inclination and mass, arXiv:1904.07803",
+  "http": "200",
+  "date": "2026-12-30T07:11:26",
+  "bytes": 651844,
+  "file": "literature/pdf/obj_gx339_zdziarski2019/paper.pdf",
+  "sha256": "6f4dc73d7cd9cbc411015fc717b2d3af5d5b016247d5b0da020998de9d5661b3"
+ },
+ "obj_h1705_filippenko1997": {
+  "url": "https://articles.adsabs.harvard.edu/pdf/1997PASP..109..461F",
+  "what": "Filippenko et al. 1997, H 1705-250 orbit, scan at ADS",
+  "http": "200",
+  "date": "2026-12-30T07:11:28",
+  "bytes": 890200,
+  "file": "literature/pdf/obj_h1705_filippenko1997/paper.pdf",
+  "sha256": "5754315ae1b587bf87a938b6b228316716279aeef5db8cf8100315474cd53072"
+ },
+ "cand_j1728": {
+  "url": "https://arxiv.org/pdf/2210.13748",
+  "what": "Swift J1728.9-3613 classification, arXiv:2210.13748",
+  "http": "200",
+  "date": "2026-12-30T07:12:02",
+  "bytes": 827247,
+  "file": "literature/pdf/cand_j1728/paper.pdf",
+  "sha256": "800e87ee631ef89603215121f3e130597ef1f66bb9b28ede06c8ce56821b1a8e"
+ },
+ "cand_j1828": {
+  "url": "https://arxiv.org/pdf/1908.10006",
+  "what": "MAXI J1828-249, arXiv:1908.10006",
+  "http": "200",
+  "date": "2026-12-30T07:12:05",
+  "bytes": 3124096,
+  "file": "literature/pdf/cand_j1828/paper.pdf",
+  "sha256": "937f6003597a49133ccc119b9b5c7cd4ef473449701e29bfbcbbd82608109544"
+ },
+ "cand_j1658": {
+  "url": "https://arxiv.org/pdf/1805.07705",
+  "what": "Swift J1658.2-4242, arXiv:1805.07705",
+  "http": "200",
+  "date": "2026-12-30T07:12:06",
+  "bytes": 1113803,
+  "file": "literature/pdf/cand_j1658/paper.pdf",
+  "sha256": "f118fcd327bb3cb2a99d1b0dc93eaae6ac13e293b095918ac284dab707fa81e9"
+ },
+ "cand_j1631": {
+  "url": "https://arxiv.org/pdf/2003.03465",
+  "what": "MAXI J1631-479, arXiv:2003.03465",
+  "http": "200",
+  "date": "2026-12-30T07:12:08",
+  "bytes": 919199,
+  "file": "literature/pdf/cand_j1631/paper.pdf",
+  "sha256": "620f8ce65cb8eddf53b21f292d4b27b6facdce009461beacfd46800d6585ee3c"
+ },
+ "cand_j1810": {
+  "url": "https://arxiv.org/pdf/2205.05721",
+  "what": "MAXI J1810-222, arXiv:2205.05721",
+  "http": "200",
+  "date": "2026-12-30T07:12:11",
+  "bytes": 5231761,
+  "file": "literature/pdf/cand_j1810/paper.pdf",
+  "sha256": "999791998b218bac0618f510593fde83ecb5bf962a64e588fce44f71f40afbb0"
+ },
+ "cand_j1744": {
+  "url": "https://arxiv.org/pdf/2509.14465",
+  "what": "MAXI J1744-294, arXiv:2509.14465",
+  "http": "200",
+  "date": "2026-12-30T07:12:15",
+  "bytes": 8151511,
+  "file": "literature/pdf/cand_j1744/paper.pdf",
+  "sha256": "d6a4c807ce337a11001b7232795bc0509c28209323f7cb3f3ae6e2b52a9058d4"
+ },
+ "cand_at2019wey_x": {
+  "url": "https://arxiv.org/pdf/2012.00160",
+  "what": "AT 2019wey X-ray report, arXiv:2012.00160",
+  "http": "200",
+  "date": "2026-12-30T07:12:17",
+  "bytes": 1867896,
+  "file": "literature/pdf/cand_at2019wey_x/paper.pdf",
+  "sha256": "8b2e330b271af6e6a342ffe27736d54292363160cc9d6e26092574e12b266a53"
+ },
+ "cand_at2019wey_m": {
+  "url": "https://arxiv.org/pdf/2012.00169",
+  "what": "AT 2019wey multiwavelength, arXiv:2012.00169",
+  "http": "200",
+  "date": "2026-12-30T07:12:19",
+  "bytes": 1977677,
+  "file": "literature/pdf/cand_at2019wey_m/paper.pdf",
+  "sha256": "9edcdad8b7108089dbfc1c6358d49619d21be861eeaf9db9834d33bff2ea9e6b"
+ },
+ "cand_j151857": {
+  "url": "https://arxiv.org/pdf/2406.17629",
+  "what": "Swift J151857.0-572147, arXiv:2406.17629",
+  "http": "200",
+  "date": "2026-12-30T07:12:20",
+  "bytes": 707807,
+  "file": "literature/pdf/cand_j151857/paper.pdf",
+  "sha256": "395795a778454660a32078bb9c31c6d0f549db053af048fd88fc0a644d05e20d"
+ },
+ "cand_j1348": {
+  "url": "https://arxiv.org/pdf/2004.03192",
+  "what": "MAXI J1348-630, arXiv:2004.03192",
+  "http": "200",
+  "date": "2026-12-30T07:12:22",
+  "bytes": 1647241,
+  "file": "literature/pdf/cand_j1348/paper.pdf",
+  "sha256": "9f68f6e82bf6722e10466e9381d81971a52c55afbea418e0d8c57759bcafaca8"
+ },
+ "cand_j17451": {
+  "url": "https://arxiv.org/pdf/1603.07288",
+  "what": "IGR J17451-3022, arXiv:1603.07288",
+  "http": "200",
+  "date": "2026-12-30T07:12:24",
+  "bytes": 287640,
+  "file": "literature/pdf/cand_j17451/paper.pdf",
+  "sha256": "c0d7e223ee129f8d7d447c6b94f810d1ae047b9c7fbee3cb7014b81efef80c86"
+ },
+ "asm_crab": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_crab_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 12620160,
+  "date": "2026-12-30T11:49:15",
+  "file": "data/raw/xte/crab.lc",
+  "sha256": "7e8032adaf8b8e618813982d083a90f895d447fcd123fb8e363971295b28dd7f"
+ },
+ "asm_xtej1118+480": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_xtej1118+480_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 14310720,
+  "date": "2026-12-30T11:49:16",
+  "file": "data/raw/xte/xtej1118+480.lc",
+  "sha256": "b4f24c885b39ec8d7fff748df7196795cd387424e17b5404153c1b5bf0ea01bb"
+ },
+ "asm_x1354-644": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_x1354-644_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 9187200,
+  "date": "2026-12-30T11:49:12",
+  "file": "data/raw/xte/x1354-644.lc",
+  "sha256": "aec33f832342d115b61254e5a5cfdf24629f6232a0076f62be4696bf74ae4b3d"
+ },
+ "asm_x1543-475": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_x1543-475_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 8962560,
+  "date": "2026-12-30T11:49:15",
+  "file": "data/raw/xte/x1543-475.lc",
+  "sha256": "737babe5ce066f0aaa78d2b5aa795212b749dc5a94780b8cd1f7b7e0a92fde1b"
+ },
+ "asm_xtej1550-564": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_xtej1550-564_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 8853120,
+  "date": "2026-12-30T11:49:12",
+  "file": "data/raw/xte/xtej1550-564.lc",
+  "sha256": "2f954abe90f6cd2bf714007b859a2ddac30b11375bb1537e84572dc72b974fa0"
+ },
+ "asm_xtej1650-500": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_xtej1650-500_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 8069760,
+  "date": "2026-12-30T11:49:18",
+  "file": "data/raw/xte/xtej1650-500.lc",
+  "sha256": "dc48b79fcdf65a581cab70f677f367d4831e034c3f645d9fea13022215af1529"
+ },
+ "asm_groj1655-40": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_groj1655-40_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 8233920,
+  "date": "2026-12-30T11:49:21",
+  "file": "data/raw/xte/groj1655-40.lc",
+  "sha256": "00341886ef34d172c93880a853713094518c2bd753e742de8b5e5b2f64e23917"
+ },
+ "asm_gx339-4": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_gx339-4_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 9135360,
+  "date": "2026-12-30T11:49:23",
+  "file": "data/raw/xte/gx339-4.lc",
+  "sha256": "92b228c6c1e91d3c1e8bd1a456ac78910fac1151528e07c36033af9d322fec65"
+ },
+ "asm_v4641sgr": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_v4641sgr_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 7332480,
+  "date": "2026-12-30T11:49:21",
+  "file": "data/raw/xte/v4641sgr.lc",
+  "sha256": "bb8ab8bf38b1b2cd290cc6dcbb8a0f6f08ab4d587daa0bf3ce82690bb30a91d1"
+ },
+ "asm_xtej1859+226": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_xtej1859+226_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 14132160,
+  "date": "2026-12-30T11:49:28",
+  "file": "data/raw/xte/xtej1859+226.lc",
+  "sha256": "4022e166ec62c46559cd1477a188e65cc2fc2dead91e10689c6e21f9196b68df"
+ },
+ "asm_h1743-322": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_h1743-322_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 7168320,
+  "date": "2026-12-30T11:49:26",
+  "file": "data/raw/xte/h1743-322.lc",
+  "sha256": "763a28fbeaaa5ef3d9a9c016874db04d1be8b9502366216d1237882fe3965ddd"
+ },
+ "asm_cygx1": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_cygx1_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 15232320,
+  "date": "2026-12-30T11:49:32",
+  "file": "data/raw/xte/cygx1.lc",
+  "sha256": "8e823f51f9f73d082756974400dbd02ee1445854385b08abc7049291277b65c7"
+ },
+ "asm_grs1915+105": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_grs1915+105_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 12859200,
+  "date": "2026-12-30T11:49:32",
+  "file": "data/raw/xte/grs1915+105.lc",
+  "sha256": "dbeae16f79cddd11db315e4aad1b5d5b7487f7a901a52acd471e6076bfdd9db5"
+ },
+ "asm_exo0748-676": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_exo0748-676_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 10540800,
+  "date": "2026-12-30T11:49:33",
+  "file": "data/raw/xte/exo0748-676.lc",
+  "sha256": "e87ce6feaea1167adf7d6c8f240452553edc7cb78273bac598a476b7a124e794"
+ },
+ "asm_x1608-522": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_x1608-522_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 9025920,
+  "date": "2026-12-30T11:49:34",
+  "file": "data/raw/xte/x1608-522.lc",
+  "sha256": "5d7d3db97b52afba68f816f63dfd2b8c0d25af95d6474bbe45b23ec4d0f997a7"
+ },
+ "asm_x1636-536": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_x1636-536_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 9005760,
+  "date": "2026-12-30T11:49:37",
+  "file": "data/raw/xte/x1636-536.lc",
+  "sha256": "b3f072a3db40e3908bca76d7e68f0abe584c0ec985830e1ae9cb612a9bfd9b96"
+ },
+ "asm_x1702-429": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_x1702-429_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 8884800,
+  "date": "2026-12-30T11:49:39",
+  "file": "data/raw/xte/x1702-429.lc",
+  "sha256": "bd07d50bdf941a3710bae00462d40f1800664359699cb31eafa47285e7644ad1"
+ },
+ "asm_x1705-440": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_x1705-440_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 8867520,
+  "date": "2026-12-30T11:49:41",
+  "file": "data/raw/xte/x1705-440.lc",
+  "sha256": "2f1eaaeb95d2eca288fdc7672d8e36d889444d003c21158a675530c4961e4976"
+ },
+ "asm_gx354-0": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_gx354-0_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 9017280,
+  "date": "2026-12-30T11:49:41",
+  "file": "data/raw/xte/gx354-0.lc",
+  "sha256": "0620ed74ff606dc316c437c2a97810eed22529c2e03037d07318719a9c1991a0"
+ },
+ "asm_ks1731-260": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_ks1731-260_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 5814720,
+  "date": "2026-12-30T11:49:40",
+  "file": "data/raw/xte/ks1731-260.lc",
+  "sha256": "b552bb5769a65963dc7e99ff377107ed34fac2675b03d0d9c0b9db58541c67a4"
+ },
+ "asm_x1735-444": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_x1735-444_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 9452160,
+  "date": "2026-12-30T11:49:46",
+  "file": "data/raw/xte/x1735-444.lc",
+  "sha256": "98862b7178921dfeb8746ce429591bd4ac7dc0eaa2830e3b7173a1054a486ca8"
+ },
+ "asm_gx3+1": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_gx3+1_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 6854400,
+  "date": "2026-12-30T11:49:46",
+  "file": "data/raw/xte/gx3+1.lc",
+  "sha256": "084d9587c4f034ed17891ab3196e35b5a3b1946737e775f64c6dcf7afe8d49fe"
+ },
+ "asm_x1820-303": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_x1820-303_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 9046080,
+  "date": "2026-12-30T11:49:48",
+  "file": "data/raw/xte/x1820-303.lc",
+  "sha256": "0c1f34bf8e6bd668b7eab4faec0a4b400cd6146372aa17301942d918815aa14b"
+ },
+ "asm_serx1": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_serx1_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 12476160,
+  "date": "2026-12-30T11:49:52",
+  "file": "data/raw/xte/serx1.lc",
+  "sha256": "77adbf48fe7ea55e8dcdf5ca70535145f39cbaf24c8be7703bc8ee16b1ce3140"
+ },
+ "asm_aqlx1": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_aqlx1_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 12366720,
+  "date": "2026-12-30T11:49:51",
+  "file": "data/raw/xte/aqlx1.lc",
+  "sha256": "4715faeed157c691682164f74dc98e421b6fb88221e6c03ac98149065e1bb069"
+ },
+ "asm_x0614+091": {
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_x0614+091_d1.lc",
+  "what": "RXTE all-sky monitor, single dwells",
+  "http": "200",
+  "bytes": 12617280,
+  "date": "2026-12-30T11:49:57",
+  "file": "data/raw/xte/x0614+091.lc",
+  "sha256": "5978c869eedfd23632c8982523aa16b28d2c89bc0d0ff125db7ae6a318d478fd"
+ },
+ "xtemaster_xtej1118+480": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 11640,
+  "date": "2026-12-30T11:49:48",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 169.545, 48.0367, 0.3)) = 1",
+  "file": "data/raw/xte/xtej1118+480.vot",
+  "sha256": "06d919dbcba84dc30b8ede81203bd3260b63cf90c43a823aa610e0f0452fca12"
+ },
+ "xtemaster_x1354-644": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 4355,
+  "date": "2026-12-30T11:49:50",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 209.5426, -64.7331, 0.3)) = 1",
+  "file": "data/raw/xte/x1354-644.vot",
+  "sha256": "7aa2378a6e20e0b0909bfc70c37738d731024dac3c9a937c1e6c6866ea192cbc"
+ },
+ "xtemaster_x1543-475": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 12415,
+  "date": "2026-12-30T11:49:51",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 236.7857, -47.6692, 0.3)) = 1",
+  "file": "data/raw/xte/x1543-475.vot",
+  "sha256": "7a334edf9796a3f7d04e8c3341958425a99c40ba665e11bc0a0ce439dd72781e"
+ },
+ "xtemaster_xtej1550-564": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 41467,
+  "date": "2026-12-30T11:49:53",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 237.7449, -56.4764, 0.3)) = 1",
+  "file": "data/raw/xte/xtej1550-564.vot",
+  "sha256": "812c01fc356539c9ee59815efa2a13cc802c30ff26897bcefb4241979d75c73f"
+ },
+ "xtemaster_xtej1650-500": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 19088,
+  "date": "2026-12-30T11:49:54",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 252.5042, -49.9625, 0.3)) = 1",
+  "file": "data/raw/xte/xtej1650-500.vot",
+  "sha256": "84e30e4577135d303dfd466d49e474e7733a807c18fb5f803b1a4816a5488168"
+ },
+ "xtemaster_groj1655-40": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 56970,
+  "date": "2026-12-30T11:49:54",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 253.5, -39.8458, 0.3)) = 1",
+  "file": "data/raw/xte/groj1655-40.vot",
+  "sha256": "e6b8428963c9a20145855148c75b678e320342552918d4be2672fe262104d100"
+ },
+ "xtemaster_gx339-4": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 121323,
+  "date": "2026-12-30T11:49:57",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 255.706, -48.7896, 0.3)) = 1",
+  "file": "data/raw/xte/gx339-4.vot",
+  "sha256": "f450ab2b71dec8e533dc00f978d292c14dd39af23d8489ebdd2f2a54f5857dcd"
+ },
+ "xtemaster_v4641sgr": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 50060,
+  "date": "2026-12-30T11:49:58",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 274.8402, -25.4071, 0.3)) = 1",
+  "file": "data/raw/xte/v4641sgr.vot",
+  "sha256": "ecab2f0955a23b1d06aaf9c3ce060def32aa324a6797b3842b80837c6d96c31a"
+ },
+ "xtemaster_xtej1859+226": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 15074,
+  "date": "2026-12-30T11:49:57",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 284.6729, 22.6583, 0.3)) = 1",
+  "file": "data/raw/xte/xtej1859+226.vot",
+  "sha256": "a434bf6149db85096859bb1e0d1c746859198e62d1594759504a82d20ab328a2"
+ },
+ "xtemaster_h1743-322": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 48229,
+  "date": "2026-12-30T11:49:57",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 266.565, -32.2335, 0.3)) = 1",
+  "file": "data/raw/xte/h1743-322.vot",
+  "sha256": "6e9654e94d863adcd42dddac00d182189f0a3f4ddea537b3672c4144fe418d3b"
+ },
+ "xtemaster_cygx1": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 149758,
+  "date": "2026-12-30T11:49:59",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 299.5908, 35.2018, 0.3)) = 1",
+  "file": "data/raw/xte/cygx1.vot",
+  "sha256": "f9bcfda399dfe85e727d87ba0efd84320cc6c0dbb8ad2c10817194235f00597d"
+ },
+ "xtemaster_grs1915+105": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 162344,
+  "date": "2026-12-30T11:50:00",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 288.7982, 10.9458, 0.3)) = 1",
+  "file": "data/raw/xte/grs1915+105.vot",
+  "sha256": "47504218030899e8c23062501c042859ddf7e7e10aed5dc4a70ea2293f7026dd"
+ },
+ "xtemaster_exo0748-676": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 70751,
+  "date": "2026-12-30T11:50:05",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 117.1405, -67.7525, 0.3)) = 1",
+  "file": "data/raw/xte/exo0748-676.vot",
+  "sha256": "30fce491f005c1826a75222d1f829477459d5701dd439d8f0227aee0af881644"
+ },
+ "xtemaster_x1608-522": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 99855,
+  "date": "2026-12-30T11:50:00",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 243.1783, -52.423, 0.3)) = 1",
+  "file": "data/raw/xte/x1608-522.vot",
+  "sha256": "926c8f8b1d3f98ba162a8628dd4d35372a4dc820ffbbf9a5dc9ab666b2a7d449"
+ },
+ "xtemaster_x1636-536": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 138327,
+  "date": "2026-12-30T11:50:08",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 250.2316, -53.7513, 0.3)) = 1",
+  "file": "data/raw/xte/x1636-536.vot",
+  "sha256": "98849cc4cfb1c346cd1cfa78b4a934a159d7f8722cfb03b0a498047b530261c7"
+ },
+ "xtemaster_x1702-429": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 21016,
+  "date": "2026-12-30T11:50:02",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 256.5645, -43.0303, 0.3)) = 1",
+  "file": "data/raw/xte/x1702-429.vot",
+  "sha256": "528a6d63ed94eac3f1d24e8a21812099acae1aa7d5dfac04c619ce966b9e7b8e"
+ },
+ "xtemaster_x1705-440": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 48838,
+  "date": "2026-12-30T11:50:07",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 257.227, -44.102, 0.3)) = 1",
+  "file": "data/raw/xte/x1705-440.vot",
+  "sha256": "30a3f5a0c1adc358fa6113a771a7fa9462b597d8d3bd12f0f5d6a84736cd9455"
+ },
+ "xtemaster_gx354-0": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 38912,
+  "date": "2026-12-30T11:50:03",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 262.991, -33.8329, 0.3)) = 1",
+  "file": "data/raw/xte/gx354-0.vot",
+  "sha256": "937888380461f737f2ae198ff488d202379dfe97b7a51f6b8ff5c40c5ca7fc85"
+ },
+ "xtemaster_ks1731-260": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 9772,
+  "date": "2026-12-30T11:50:08",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 263.5547, -26.0859, 0.3)) = 1",
+  "file": "data/raw/xte/ks1731-260.vot",
+  "sha256": "76cd86c1c321cf9f685b50e4f32cae913bb677bebc03c599e973b0e7bf8c211a"
+ },
+ "xtemaster_x1735-444": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 23023,
+  "date": "2026-12-30T11:50:07",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 264.7426, -44.45, 0.3)) = 1",
+  "file": "data/raw/xte/x1735-444.vot",
+  "sha256": "167bc493832093be2f7b5553eb1039af102f57ffc09215b2bc27866fa408b752"
+ },
+ "xtemaster_gx3+1": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 12658,
+  "date": "2026-12-30T11:50:08",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 266.9844, -26.564, 0.3)) = 1",
+  "file": "data/raw/xte/gx3+1.vot",
+  "sha256": "10ccc3dd7c075473a4f21d44df80c7ac771bcb7cbf73e1a491fe202d0612dbfe"
+ },
+ "xtemaster_x1820-303": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 26246,
+  "date": "2026-12-30T11:50:09",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 275.9179, -30.3607, 0.3)) = 1",
+  "file": "data/raw/xte/x1820-303.vot",
+  "sha256": "a4c912cebf1b43b98264b20dee643208068fd3f0d743f66cf65816a9a0a1ba86"
+ },
+ "xtemaster_serx1": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 11577,
+  "date": "2026-12-30T11:50:12",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 279.99, 5.0356, 0.3)) = 1",
+  "file": "data/raw/xte/serx1.vot",
+  "sha256": "c9929ab06a6e6a678783284cbb3e5877222b637f25ab9ea70180549daff1c4e3"
+ },
+ "xtemaster_aqlx1": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 69963,
+  "date": "2026-12-30T11:50:11",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 287.816, 0.5851, 0.3)) = 1",
+  "file": "data/raw/xte/aqlx1.vot",
+  "sha256": "25c953c66d03f7e853b13833933a71e1e8511f3ec377cceefcf8c75af51eb2d6"
+ },
+ "xtemaster_x0614+091": {
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "what": "RXTE pointed observations within 0.3 degrees",
+  "http": "200",
+  "bytes": 47410,
+  "date": "2026-12-30T11:50:10",
+  "query": "SELECT target_name, obsid, time, exposure, ra, dec FROM xtemaster WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 94.2805, 9.1371, 0.3)) = 1",
+  "file": "data/raw/xte/x0614+091.vot",
+  "sha256": "01aa0a70bfb011886771c778e830726e06b8c3380e85c787f83b11b58c86dfd2"
+ },
+ "g08_source": {
+  "url": "https://arxiv.org/e-print/astro-ph/0608259",
+  "what": "source of the RXTE burst catalogue (tables, figure 16)",
+  "http": "200",
+  "bytes": 761433,
+  "date": "2026-12-30T11:50:08",
+  "file": "data/raw/g08/g08.tar",
+  "sha256": "90552e1537d2dc7c6e12d883e689445173fa90e4c224065dfdca266a97e4905e"
+ },
+ "qui_tomsick2003": {
+  "url": "https://arxiv.org/pdf/astro-ph/0309741",
+  "what": "quiescent luminosity of XTE J1859+226 and compilation, astro-ph/0309741",
+  "http": "200",
+  "date": "2026-12-30T11:51:24",
+  "bytes": 135162,
+  "file": "literature/pdf/qui_tomsick2003/paper.pdf",
+  "sha256": "964e2762e8c2c86a7f95edd2b30d2cce1ea44eff9f3e24106b3800b67cd423b9"
+ },
+ "qui_gallo2008": {
+  "url": "https://arxiv.org/pdf/0806.3491",
+  "what": "XTE J1650-500 in quiescence and the minimum luminosity, arXiv:0806.3491",
+  "http": "200",
+  "date": "2026-12-30T11:51:25",
+  "bytes": 136375,
+  "file": "literature/pdf/qui_gallo2008/paper.pdf",
+  "sha256": "a87816e3106d8a7a454e0582a6e36944320f352e2696e5cac289889b1318f533"
+ },
+ "qui_armas2014": {
+  "url": "https://arxiv.org/pdf/1404.2134",
+  "what": "Swift J1357.2-0933 the faintest black hole, arXiv:1404.2134",
+  "http": "200",
+  "date": "2026-12-30T11:51:26",
+  "bytes": 615413,
+  "file": "literature/pdf/qui_armas2014/paper.pdf",
+  "sha256": "07334e430a592f177e976765c1e3ce378592ee42922c6ffed6c2a80be6fd8200"
+ },
+ "qui_jonker2012": {
+  "url": "https://arxiv.org/pdf/1204.4832",
+  "what": "MAXI J1659-152 towards quiescence, arXiv:1204.4832",
+  "http": "200",
+  "date": "2026-12-30T11:51:28",
+  "bytes": 756089,
+  "file": "literature/pdf/qui_jonker2012/paper.pdf",
+  "sha256": "8cd97702324c8f5aa073eadf102dbf86c128ebda6252c1cd1f351c62589fcc96"
+ },
+ "qui_jonker2010": {
+  "url": "https://arxiv.org/pdf/0909.2632",
+  "what": "H 1743-322 outburst decay, arXiv:0909.2632",
+  "http": "200",
+  "date": "2026-12-30T11:51:30",
+  "bytes": 304018,
+  "file": "literature/pdf/qui_jonker2010/paper.pdf",
+  "sha256": "c253368e68ae2363576dd6680953e6216f2fb030b460a36c9693bee7795cf1bb"
+ },
+ "qui_reynolds2014": {
+  "url": "https://arxiv.org/pdf/1405.0474",
+  "what": "quiescent spectra of black-hole X-ray binaries (title to be checked), arXiv:1405.0474",
+  "http": "200",
+  "date": "2026-12-30T11:51:34",
+  "bytes": 1995065,
+  "file": "literature/pdf/qui_reynolds2014/paper.pdf",
+  "sha256": "408c073c1da4ff764e9087e15ec87c649e0165ca02b083537046a28fbc5325f4"
+ },
+ "qui_m22_xu2026": {
+  "url": "https://arxiv.org/pdf/2603.09228",
+  "what": "black-hole candidate in the globular cluster M22, arXiv:2603.09228",
+  "http": "200",
+  "date": "2026-12-30T11:51:32",
+  "bytes": 4123928,
+  "file": "literature/pdf/qui_m22_xu2026/paper.pdf",
+  "sha256": "1aa982c9576f485d77d337ec41434175b1bed54d8043152ed2130750e560446b"
+ },
+ "qui_ucxb2026": {
+  "url": "https://arxiv.org/pdf/2610.17618",
+  "what": "evidence of the event horizon from ultra-compact X-ray binaries, arXiv:2610.17618",
+  "http": "200",
+  "date": "2026-12-30T11:51:59",
+  "bytes": 1463695,
+  "file": "literature/pdf/qui_ucxb2026/paper.pdf",
+  "sha256": "f6707f6ac39b724052d36ab79dd768bbfbbb06a6c4b7603e78a8e34cd197e3f1"
+ },
+ "r06_source": {
+  "url": "https://arxiv.org/e-print/astro-ph/0509758",
+  "what": "source of Remillard et al. 2006 (figures 7 and 9: calculated burst rates)",
+  "http": "200",
+  "bytes": 167164,
+  "date": "2026-12-30T12:05:50",
+  "file": "data/raw/r06/r06.tar",
+  "sha256": "feeddf02efbb7fc6da0c1f6d0a3da9b1da3fc5724818cf0db76acb61c6349aaa"
+ },
+ "ap14_source": {
+  "url": "https://arxiv.org/e-print/1404.2134",
+  "what": "source of Armas Padilla et al. 2014 (figure 3: quiescent luminosities)",
+  "http": "200",
+  "bytes": 1086458,
+  "date": "2026-12-30T12:05:50",
+  "file": "data/raw/ap14/ap14.tar",
+  "sha256": "117d679694a33e33da3cea7715ce673cc7100f4b847adb0ff47627a48959b9f7"
+ },
+ "phil_elder2025": {
+  "url": "https://arxiv.org/pdf/2502.10541",
+  "what": "How theory-laden are observations of black holes, arXiv:2502.10541",
+  "http": "200",
+  "date": "2026-12-30T20:37:19",
+  "bytes": 272727,
+  "file": "literature/pdf/phil_elder2025/paper.pdf",
+  "sha256": "bdf09b572fbecaa4413c12f81925ea39b0950278bc78a14b679f01d857e38ea3"
+ },
+ "qui_campana2000": {
+  "url": "https://arxiv.org/pdf/astro-ph/0005118",
+  "what": "bolometric quiescent luminosity, arXiv:astro-ph/0005118",
+  "http": "200",
+  "date": "2026-12-30T20:37:22",
+  "bytes": 266375,
+  "file": "literature/pdf/qui_campana2000/paper.pdf",
+  "sha256": "ec9dd60eb3edf413cfea685fccc57c5890c260bde6f8ced7d5f5aa738a1fa514"
+ },
+ "qui_tetarenko2016": {
+  "url": "https://arxiv.org/pdf/1605.00270",
+  "what": "found in second search, quiescent black hole candidate, arXiv:1605.00270",
+  "http": "200",
+  "date": "2026-12-30T20:37:24",
+  "bytes": 1081726,
+  "file": "literature/pdf/qui_tetarenko2016/paper.pdf",
+  "sha256": "0d3dacbb9f8d74d91d92251c93f0f38f1fdf02f7c4cb75736fb16490196c9b4c"
+ },
+ "cat_ultracam2026": {
+  "url": "https://arxiv.org/pdf/2603.05665",
+  "what": "found in second search, counterparts of quiescent transients, arXiv:2603.05665",
+  "http": "200",
+  "date": "2026-12-30T20:37:29",
+  "bytes": 5806386,
+  "file": "literature/pdf/cat_ultracam2026/paper.pdf",
+  "sha256": "20f34ebbd83667d39fe4ebf327c663023b77aa3747f99c1d43995ef4b0e87cb2"
+ },
+ "obj_a0620_super2026": {
+  "url": "https://arxiv.org/pdf/2607.16397",
+  "what": "found in second search, A0620-00 superorbital, arXiv:2607.16397",
+  "http": "200",
+  "date": "2026-12-30T20:37:30",
+  "bytes": 1034309,
+  "file": "literature/pdf/obj_a0620_super2026/paper.pdf",
+  "sha256": "8ae108795c3e74519481d702d07b4803068f2f85b52f56c45b214745806f7248"
+ },
+ "gaia_dr3_mueller2026": {
+  "url": "https://arxiv.org/pdf/2510.05982",
+  "what": "Gaia DR3 candidates from summary statistics, arXiv:2510.05982",
+  "http": "200",
+  "date": "2026-12-30T20:37:20",
+  "bytes": 2284654,
+  "file": "literature/pdf/gaia_dr3_mueller2026/paper.pdf",
+  "sha256": "6bf4a57638da863b069b2ddcf10190b5a2ac2c8285ca995bf212419fd5d9901d"
+ },
+ "det_omegacen2026": {
+  "url": "https://arxiv.org/pdf/2606.18350",
+  "what": "black hole in omega Centauri, arXiv:2606.18350",
+  "http": "200",
+  "date": "2026-12-30T20:38:01",
+  "bytes": 9941967,
+  "file": "literature/pdf/det_omegacen2026/paper.pdf",
+  "sha256": "bc1c91892f4321a8a3e96b1dfa312e2376b52d452d034a37cd3feb21435ebe13"
+ },
+ "ns_freire2008": {
+  "url": "https://arxiv.org/pdf/0711.0925",
+  "what": "PSR J1748-2021B, eight new pulsars in NGC 6440, arXiv:0711.0925",
+  "http": "200",
+  "date": "2026-12-30T20:38:35",
+  "bytes": 534610,
+  "file": "literature/pdf/ns_freire2008/paper.pdf",
+  "sha256": "203f31055f2a0da97c0390cd31fce63347697caef6fe7ec018fd4dfcca2b7792"
+ },
+ "ns_vankerkwijk2011": {
+  "url": "https://arxiv.org/pdf/1009.5427",
+  "what": "PSR B1957+20 mass, arXiv:1009.5427",
+  "http": "200",
+  "date": "2026-12-30T20:38:36",
+  "bytes": 300419,
+  "file": "literature/pdf/ns_vankerkwijk2011/paper.pdf",
+  "sha256": "735cbf96c1f5c0a06e9006e769426ad27072347f1fb1a1b9ea75c11bd80f601b"
+ },
+ "ns_clark2023": {
+  "url": "https://arxiv.org/pdf/2301.10995",
+  "what": "gamma-ray eclipses of spider pulsars, arXiv:2301.10995",
+  "http": "200",
+  "date": "2026-12-30T20:38:38",
+  "bytes": 959032,
+  "file": "literature/pdf/ns_clark2023/paper.pdf",
+  "sha256": "a7719176e196515127055e190c733f206d31f3a4d9ee456b5e2a70629b3e059f"
+ },
+ "ns_jiang2020": {
+  "url": "https://arxiv.org/pdf/1912.07467",
+  "what": "quotes the updated mass of PSR J1748-2021B, arXiv:1912.07467",
+  "http": "200",
+  "date": "2026-12-30T20:39:41",
+  "bytes": 649760,
+  "file": "literature/pdf/ns_jiang2020/paper.pdf",
+  "sha256": "287366a96da9a14f430dc2fd742a4f12ea5ebdcff43ac0197c13a2f3c717f94f"
+ },
+ "src_g08": {
+  "url": "https://arxiv.org/pdf/astro-ph/0608259",
+  "what": "RXTE catalogue of thermonuclear bursts, arXiv:astro-ph/0608259",
+  "http": "200",
+  "date": "2026-12-30T20:46:12",
+  "bytes": 2841377,
+  "file": "literature/pdf/src_g08/paper.pdf",
+  "sha256": "86dc2efe329ad6bbca1cd4c4008d708d98ac5c8831dff631927908517666dd51"
+ },
+ "ns_cackett2008": {
+  "url": "https://arxiv.org/pdf/0806.1166",
+  "what": "crust cooling of MXB 1659-29, quiescent flux, arXiv:0806.1166",
+  "http": "200",
+  "date": "2026-12-31T00:29:43",
+  "bytes": 133388,
+  "file": "literature/pdf/ns_cackett2008/paper.pdf",
+  "sha256": "93f35930d51aedc50e5f92187c14f9abc2fc984091e69b7241658459fc7044d7"
+ },
+ "obj_gx339_munozdarias2008": {
+  "url": "https://arxiv.org/pdf/0801.3268",
+  "what": "mass of the companion of GX 339-4, arXiv:0801.3268",
+  "http": "200",
+  "date": "2026-12-31T00:29:44",
+  "bytes": 126325,
+  "file": "literature/pdf/obj_gx339_munozdarias2008/paper.pdf",
+  "sha256": "04d0aeffc8847d52bf09016242b60e400086c352fc09105966afc030b0107ee9"
+ }
+}

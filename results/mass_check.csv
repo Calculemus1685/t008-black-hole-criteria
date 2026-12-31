@@ -1,0 +1,62 @@
+object,way,recomputed,p16,p84,printed,source,ranges_overlap
+3A 1524-617,3K,6.81,4.46,11.9,5.8+3.0-2.4,obj_kytra_yanes2023,yes
+4U 1543-475,2i,8.17,6.53,10.34,8.45..10.39,obj_orosz2003_inventory,yes
+A0620-00,2i,6.61,6.36,6.88,6.6±0.25,obj_a0620_cantrell2010,yes
+Cyg X-1,2i,21.18,18.93,23.46,21.2±2.2,obj_cygx1_mj2021,yes
+G3425,2i,3.59,3.1,4.28,3.6+0.8-0.5,obj_g3425_wang2024,yes
+GRO J0422+32,3d,2.61,2.16,3.18,2.7+0.7-0.5,obj_casares2022_trough,yes
+GRO J1655-40,2i,6.86,6.37,7.37,5.4±0.3,obj_groj1655_beer2002,NO
+GRS 1009-45,2i,4.3,4.11,4.49,3.64..4.74,obj_grs1009_filippenko1999,yes
+GRS 1716-249,3K,6.3,4.04,11.7,6.4+3.2-2.0,obj_grs1716_casares2023,yes
+GRS 1915+105,3j,11.74,10.15,13.95,10.1±0.6,obj_grs1915_steeghs,yes
+GS 1124-684,2i,10.98,9.77,12.83,11.0+2.1-1.4,obj_gs1124_wu2016,yes
+GS 1354-64,2i,7.93,7.44,8.44,>=7.83±0.50,obj_gs1354_casares2004,yes
+GS 2000+251,2i,8.14,6.5,11.36,6.04..13.9,obj_gs2000_harlaftis1996,yes
+GX 339-4,2i,4.45,3.13,8.15,2.3..9.5,obj_gx339_heida2017,yes
+Gaia BH1,2i,9.28,9.18,9.38,9.27±0.10,obj_gaiabh1_nagarajan,yes
+Gaia BH10,2q,8.93,7.27,11.09,8.88+1.97-1.50,gaia_dr4_mazeh,yes
+Gaia BH11,2q,7.88,6.93,8.97,7.87+1.05-0.92,gaia_dr4_mazeh,yes
+Gaia BH12,2q,10.11,9.96,10.27,9.40+0.42-0.41,gaia_dr4_mazeh,NO
+Gaia BH13,2q,6.03,4.95,7.52,6.03+1.54-1.10,gaia_dr4_mazeh,yes
+Gaia BH14,2q,9.76,9.02,10.59,9.74+0.83-0.73,gaia_dr4_mazeh,yes
+Gaia BH15,2q,39.19,33.96,45.37,37.4+1.7-1.7,gaia_dr4_mazeh,yes
+Gaia BH16,2q,7.58,6.74,8.5,7.59+0.98-0.88,gaia_dr4_mazeh,yes
+Gaia BH17,2q,9.5,8.91,10.12,7.82+1.47-1.29,gaia_dr4_mazeh,yes
+Gaia BH18,2q,17.24,16.49,18.03,17.23+0.71-0.68,gaia_dr4_mazeh,yes
+Gaia BH19,2q,7.07,6.43,7.8,7.05+0.76-0.66,gaia_dr4_mazeh,yes
+Gaia BH2,2i,8.93,8.59,9.27,8.9±0.3,gaia_bh2,yes
+Gaia BH20,2q,7.84,7.12,8.67,7.82+0.81-0.71,gaia_dr4_mazeh,yes
+Gaia BH21,2q,10.24,9.5,11.04,10.24+0.79-0.73,gaia_dr4_mazeh,yes
+Gaia BH22,2q,12.13,10.29,14.2,12.14+2.00-1.78,gaia_dr4_mazeh,yes
+Gaia BH23,2q,7.5,5.96,9.52,7.49+2.10-1.78,gaia_dr4_mazeh,yes
+Gaia BH24,2q,9.17,8.11,10.4,9.16+1.35-1.13,gaia_dr4_mazeh,yes
+Gaia BH25,2q,7.5,6.91,8.17,7.37+0.67-0.61,gaia_dr4_mazeh,yes
+Gaia BH26,2q,8.61,8.51,8.72,8.13+0.87-0.79,gaia_dr4_mazeh,yes
+Gaia BH3,2q,32.68,30.39,35.18,32.70±0.82,gaia_bh3,yes
+Gaia BH4,2q,7.63,4.47,12.25,8.89+0.71-0.28,gaia_dr4_mazeh,yes
+Gaia BH5,2q,12.81,8.11,20.09,12.84+7.58-4.80,gaia_dr4_mazeh,yes
+Gaia BH6,2q,9.92,6.85,14.14,9.80+1.67-1.57,gaia_dr4_mazeh,yes
+Gaia BH7,2q,14.33,12.74,16.23,14.30+1.92-1.57,gaia_dr4_mazeh,yes
+Gaia BH8,2q,11.01,10.31,11.76,11.01+0.64-0.61,gaia_dr4_mazeh,yes
+Gaia BH9,2q,10.24,7.89,13.75,10.23+3.39-2.32,gaia_dr4_mazeh,yes
+H 1705-250,2i,5.61,5.03,6.54,6±1,obj_h1705_remillard1996,yes
+HD 130298,3d,9.49,7.75,13.43,8.8+3.5-1.5,obj_hd130298_mahy2022,yes
+IC 10 X-1,3K,28.09,24.38,31.91,>=23.1±2.1,obj_ic10_silverman2008,yes
+LMC X-1,2i,10.91,9.99,11.89,10.91±1.41,obj_lmcx1_orosz2009,yes
+LMC X-3,2i,6.97,6.29,7.67,6.98±0.56,obj_lmcx3_orosz2014,yes
+M33 X-7,2i,10.86,8.78,14.19,11.4+3.3-1.7,obj_m33x7_rama2022,yes
+MAXI J1305-704,2i,9.02,8.13,10.64,8.9+1.6-1.0,obj_maxij1305_mata2021,yes
+MAXI J1659-152,3K,5.35,3.81,7.27,3.3..7.5,obj_maxij1659_torres2021,yes
+MAXI J1803-298,3K,4.97,3.18,7.42,3..10,obj_maxij1803_mata2022,yes
+MAXI J1820+070,2i,6.77,6.29,7.42,5.73..8.34,obj_maxij1820_torres2020,yes
+NGC 300 X-1,3K,19.32,16.91,22.11,17±4,obj_ngc300_binder2021,yes
+Swift J1357.2-0933,3K,11.81,9.9,13.97,10.9+1.7-1.6,obj_casares2022_trough,yes
+Swift J1727.8-1613,3j,3.11,3.02,3.21,>=3.12±0.10,obj_swj1727_mata2025,yes
+Swift J1753.5-0127,3K,8.67,7.52,9.98,8.8±1.3,obj_swj1753_yanes2025,yes
+V404 Cyg,2i,8.81,8.32,9.1,9.0+0.2-0.6,obj_v404_khargharia2010,yes
+V4641 Sgr,2i,6.76,6.15,7.51,6.4±0.6,obj_v4641_macdonald2014,yes
+VFTS 243,2i,8.7,8.19,9.21,10.1±2.0,det_vfts243,yes
+XTE J1118+480,2i,7.5,6.97,8.3,7.46+0.34-0.69,obj_a0620_1118_gh2014,yes
+XTE J1550-564,2i,9.12,8.53,9.82,9.10±0.61,obj_xtej1550_orosz2011,yes
+XTE J1650-500,2i,2.73,2.21,3.34,<=7.3,obj_xtej1650_orosz2004,yes
+XTE J1859+226,3d,7.11,5.0,9.8,7.8±1.9,obj_xtej1859_yanes2022,yes

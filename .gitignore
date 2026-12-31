@@ -1,0 +1,10 @@
+# third-party data and literature are fetched, not redistributed
+data/raw/
+data/*.fits
+data/desi/
+data/howlett/
+data/cache/
+literature/
+__pycache__/
+*.pyc
+.venv/

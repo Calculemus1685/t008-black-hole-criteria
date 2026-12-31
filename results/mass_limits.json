@@ -1,0 +1,260 @@
+{
+ "units": "masses in solar masses",
+ "chandrasekhar_free_neutrons_newton": 5.725537712483796,
+ "omega_n3": 2.0182359509968593,
+ "stars": [
+  {
+   "matter": "free",
+   "rho0_g_cm3": null,
+   "gravity": "general relativity",
+   "density_used": "energy",
+   "M_max": 0.7098588863517064,
+   "R_km": 9.351834426165883,
+   "M_at_highest_pressure": 0.42503794753865626,
+   "P0_over_rho0c2": null,
+   "2GM_over_Rc2": 0.22416894000575693
+  },
+  {
+   "matter": "free",
+   "rho0_g_cm3": null,
+   "gravity": "Newton",
+   "density_used": "rest",
+   "M_max": 5.725502209399748,
+   "R_km": 0.028892106621348647,
+   "M_at_highest_pressure": 5.725502209399748,
+   "P0_over_rho0c2": null,
+   "2GM_over_Rc2": 585.2408084850838
+  },
+  {
+   "matter": "free",
+   "rho0_g_cm3": null,
+   "gravity": "Newton",
+   "density_used": "energy",
+   "M_max": 1.6484326211587597,
+   "R_km": 7.227514257778216,
+   "M_at_highest_pressure": 1.0016314834817055,
+   "P0_over_rho0c2": null,
+   "2GM_over_Rc2": 0.6735695829730612
+  },
+  {
+   "matter": "matched",
+   "rho0_g_cm3": 270000000000000.0,
+   "gravity": "general relativity",
+   "density_used": "energy",
+   "M_max": 4.121462930901946,
+   "R_km": 17.737924423139937,
+   "M_at_highest_pressure": 3.236404466216331,
+   "P0_over_rho0c2": 0.02262002228732428,
+   "2GM_over_Rc2": 0.6861970107451154
+  },
+  {
+   "matter": "matched",
+   "rho0_g_cm3": 540000000000000.0,
+   "gravity": "general relativity",
+   "density_used": "energy",
+   "M_max": 2.934878322612833,
+   "R_km": 12.832081460583687,
+   "M_at_highest_pressure": 2.3045490152316344,
+   "P0_over_rho0c2": 0.03403871726996173,
+   "2GM_over_Rc2": 0.6754500162269581
+  },
+  {
+   "matter": "matched",
+   "rho0_g_cm3": 460000000000000.0,
+   "gravity": "general relativity",
+   "density_used": "energy",
+   "M_max": 3.1738001299843175,
+   "R_km": 13.817645917745219,
+   "M_at_highest_pressure": 2.4921619709046743,
+   "P0_over_rho0c2": 0.031027874982058556,
+   "2GM_over_Rc2": 0.6783373616946721
+  },
+  {
+   "matter": "matched",
+   "rho0_g_cm3": 100000000000000.0,
+   "gravity": "general relativity",
+   "density_used": "energy",
+   "M_max": 6.73220254167235,
+   "R_km": 28.58546910765462,
+   "M_at_highest_pressure": 5.286842595917806,
+   "P0_over_rho0c2": 0.012226948993742987,
+   "2GM_over_Rc2": 0.6955239249821791
+  },
+  {
+   "matter": "matched",
+   "rho0_g_cm3": 1000000000000000.0,
+   "gravity": "general relativity",
+   "density_used": "energy",
+   "M_max": 2.1769257316857065,
+   "R_km": 9.717954623536507,
+   "M_at_highest_pressure": 1.7093937759767102,
+   "P0_over_rho0c2": 0.0479593650680078,
+   "2GM_over_Rc2": 0.6615595907462439
+  },
+  {
+   "matter": "bare",
+   "rho0_g_cm3": 270000000000000.0,
+   "gravity": "general relativity",
+   "density_used": "energy",
+   "M_max": 4.070621823902976,
+   "R_km": 17.028334229133762,
+   "M_at_highest_pressure": 3.197069266617016,
+   "P0_over_rho0c2": 0.0,
+   "2GM_over_Rc2": 0.7059741752237646
+  },
+  {
+   "matter": "bare",
+   "rho0_g_cm3": 540000000000000.0,
+   "gravity": "general relativity",
+   "density_used": "energy",
+   "M_max": 2.8783668094141945,
+   "R_km": 12.040854426403461,
+   "M_at_highest_pressure": 2.260689562842648,
+   "P0_over_rho0c2": 0.0,
+   "2GM_over_Rc2": 0.7059745678396105
+  },
+  {
+   "matter": "bare",
+   "rho0_g_cm3": 460000000000000.0,
+   "gravity": "general relativity",
+   "density_used": "energy",
+   "M_max": 3.118627480361225,
+   "R_km": 13.04593283918686,
+   "M_at_highest_pressure": 2.449378737272523,
+   "P0_over_rho0c2": 0.0,
+   "2GM_over_Rc2": 0.7059738049002829
+  },
+  {
+   "matter": "bare",
+   "rho0_g_cm3": 100000000000000.0,
+   "gravity": "general relativity",
+   "density_used": "energy",
+   "M_max": 6.688719451809467,
+   "R_km": 27.980419616116134,
+   "M_at_highest_pressure": 5.253335276363859,
+   "P0_over_rho0c2": 0.0,
+   "2GM_over_Rc2": 0.7059744458360855
+  },
+  {
+   "matter": "bare",
+   "rho0_g_cm3": 1000000000000000.0,
+   "gravity": "general relativity",
+   "density_used": "energy",
+   "M_max": 2.1151657996840982,
+   "R_km": 8.848208427415033,
+   "M_at_highest_pressure": 1.6612506854144042,
+   "P0_over_rho0c2": 0.0,
+   "2GM_over_Rc2": 0.7059749565092318
+  },
+  {
+   "matter": "matched",
+   "rho0_g_cm3": 270000000000000.0,
+   "gravity": "Newton",
+   "density_used": "energy",
+   "M_max": 57.194587280140894,
+   "R_km": 35.18384636004226,
+   "M_at_highest_pressure": 35.41825988279165,
+   "P0_over_rho0c2": 0.02262002228732428,
+   "2GM_over_Rc2": 4.800780378927994
+  },
+  {
+   "matter": "matched",
+   "rho0_g_cm3": 540000000000000.0,
+   "gravity": "Newton",
+   "density_used": "energy",
+   "M_max": 40.68603270130549,
+   "R_km": 25.20140206476975,
+   "M_at_highest_pressure": 25.215477975992734,
+   "P0_over_rho0c2": 0.03403871726996173,
+   "2GM_over_Rc2": 4.767831126174387
+  },
+  {
+   "matter": "matched",
+   "rho0_g_cm3": 460000000000000.0,
+   "gravity": "Newton",
+   "density_used": "energy",
+   "M_max": 44.01213312346546,
+   "R_km": 27.211166470851296,
+   "M_at_highest_pressure": 27.270954874141154,
+   "P0_over_rho0c2": 0.031027874982058556,
+   "2GM_over_Rc2": 4.776672681528436
+  },
+  {
+   "matter": "matched",
+   "rho0_g_cm3": 100000000000000.0,
+   "gravity": "Newton",
+   "density_used": "energy",
+   "M_max": 93.48085216434951,
+   "R_km": 57.16238048662121,
+   "M_at_highest_pressure": 57.84669618478903,
+   "P0_over_rho0c2": 0.012226948993742987,
+   "2GM_over_Rc2": 4.82961576224664
+  },
+  {
+   "matter": "matched",
+   "rho0_g_cm3": 1000000000000000.0,
+   "gravity": "Newton",
+   "density_used": "energy",
+   "M_max": 30.1209768096418,
+   "R_km": 18.824824776614722,
+   "M_at_highest_pressure": 18.688102550589356,
+   "P0_over_rho0c2": 0.0479593650680078,
+   "2GM_over_Rc2": 4.725397347541759
+  },
+  {
+   "matter": "bare",
+   "rho0_g_cm3": 270000000000000.0,
+   "gravity": "Newton",
+   "density_used": "energy",
+   "M_max": 56.53743370645205,
+   "R_km": 34.34235233574546,
+   "M_at_highest_pressure": 34.96024048924098,
+   "P0_over_rho0c2": 0.0,
+   "2GM_over_Rc2": 4.861902841901359
+  },
+  {
+   "matter": "bare",
+   "rho0_g_cm3": 540000000000000.0,
+   "gravity": "Newton",
+   "density_used": "energy",
+   "M_max": 39.979051116364836,
+   "R_km": 24.28394922761357,
+   "M_at_highest_pressure": 24.7206267354931,
+   "P0_over_rho0c2": 0.0,
+   "2GM_over_Rc2": 4.861982483210651
+  },
+  {
+   "matter": "bare",
+   "rho0_g_cm3": 460000000000000.0,
+   "gravity": "Newton",
+   "density_used": "energy",
+   "M_max": 43.315940439652195,
+   "R_km": 26.31088930113957,
+   "M_at_highest_pressure": 26.78420331209978,
+   "P0_over_rho0c2": 0.0,
+   "2GM_over_Rc2": 4.861971898896118
+  },
+  {
+   "matter": "bare",
+   "rho0_g_cm3": 100000000000000.0,
+   "gravity": "Newton",
+   "density_used": "energy",
+   "M_max": 92.90316328974265,
+   "R_km": 56.43087069068335,
+   "M_at_highest_pressure": 57.446407695837415,
+   "P0_over_rho0c2": 0.0,
+   "2GM_over_Rc2": 4.861989027185019
+  },
+  {
+   "matter": "bare",
+   "rho0_g_cm3": 1000000000000000.0,
+   "gravity": "Newton",
+   "density_used": "energy",
+   "M_max": 29.37826042196115,
+   "R_km": 17.84494289183259,
+   "M_at_highest_pressure": 18.16575366576788,
+   "P0_over_rho0c2": 0.0,
+   "2GM_over_Rc2": 4.861957270724969
+  }
+ ]
+}

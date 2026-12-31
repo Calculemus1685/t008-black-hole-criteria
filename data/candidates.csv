@@ -1,0 +1,66 @@
+object,reason,source,pdf_page,remark
+1A 1742-289,similar to 4U 1543-475,cat_watchdog,16,
+1E 1740.7-2942,"spectrum like Cyg X-1, radio",cat_watchdog,15,
+4U 1630-472,"soft spectrum, timing",cat_watchdog,11,
+4U 1755-338,soft spectrum with hard tail,cat_watchdog,17,
+4U 1957+115,soft spectrum,cat_watchdog,22,
+AT 2019wey,radio and optical brightness relative to X-rays,cand_at2019wey_m,1,the X-ray paper leaves black hole or neutron star open
+CXOGC J174540.0-290031,bright radio outburst,cat_watchdog,16,
+Cen X-2,no argument found,blackcat_list,,"position uncertain, perhaps the same object as GS 1354-64"
+Cyg X-3,"state changes, radio",cat_watchdog,23,a neutron star is possible (arXiv:1208.5455)
+EP260531a,"soft spectrum, faint in quiescence",blackcat_list,,"reason given in the BlackCAT note, papers not read"
+EXO 1846-031,"soft spectrum with hard tail, timing",cat_watchdog,19,
+GRS 1730-312,state changes,cat_watchdog,14,
+GRS 1737-31,"hard spectrum, timing",cat_watchdog,15,
+GRS 1739-278,"state changes, timing",cat_watchdog,15,
+GRS 1758-258,"hard spectrum, timing, radio",cat_watchdog,17,
+GS 1734-275,soft spectrum,cat_watchdog,14,
+IGR J11321-5311,hard spectrum,cat_watchdog,9,
+IGR J17091-3624,"state changes, radio",cat_watchdog,13,
+IGR J17098-3628,change of the spectrum with time,cat_watchdog,13,
+IGR J17285-2922,"no bursts, hard spectrum",cat_watchdog,14,
+IGR J17379-3747,hard spectrum,cat_watchdog,14,"a pulsar since 2018 (lead of phase 1, arXiv:1807.08574)"
+IGR J17451-3022,spectrum rather points to a neutron star,cand_j17451,4,listed although the paper favours a neutron star
+IGR J17454-2919,"hard spectrum, timing, no bursts",cat_watchdog,16,
+IGR J17497-2821,"hard spectrum, light curve",cat_watchdog,16,
+IGR J18175-1530,no argument found,cat_watchdog,18,
+IGR J18539+0727,"hard spectrum, timing",cat_watchdog,19,
+MAXI J1348-630,spectrum and state changes,cand_j1348,5,
+MAXI J1543-564,"timing, state changes",cat_watchdog,10,
+MAXI J1631-479,"broad iron line, spin",cand_j1631,1,the spin uses general relativity
+MAXI J1744-294,"spectrum, timing, spin",cand_j1744,2,the spin uses general relativity
+MAXI J1750-327,"hard spectrum, timing",blackcat_list,,"reason given in the BlackCAT note, papers not read"
+MAXI J1810-222,"disc temperature, state changes, timing",cand_j1810,11,
+MAXI J1828-249,spectrum and variability,cand_j1828,12,
+MAXI J1836-194,"hard spectrum, iron line, state changes",cat_watchdog,19,
+MWC 656,orbit of the visible star,cat_watchdog,23,orbit withdrawn (arXiv:2208.12315)
+SAX J1711.6-3808,"no bursts, broad iron line",cat_watchdog,13,
+SLX 1746-331,soft spectrum,cat_watchdog,16,
+SS 433,uncertain,cat_watchdog,21,dropped by CatNoir
+Swift J151857.0-572147,spectrum and timing,cand_j151857,1,
+Swift J1539.2-6227,"state changes, timing, no bursts",cat_watchdog,10,
+Swift J1658.2-4242,"no bursts, hard state, timing, spin from the iron line",cand_j1658,1,the spin uses general relativity
+Swift J1713.4-4219,"hard spectrum, timing",cat_watchdog,13,
+Swift J1728.9-3613,"state changes, timing",cand_j1728,6,
+Swift J174510.8-262411,spectrum and timing,cat_watchdog,15,
+Swift J174540.2-290005,no argument found,blackcat_list,,"BlackCAT: neutron star, black hole or magnetar"
+Swift J1753.7-2544,no argument found,blackcat_list,,no paper found on arXiv
+Swift J1842.5-1124,"timing, light curve",cat_watchdog,19,
+Swift J1910.2-0546,state changes,cat_watchdog,21,
+XMMSL1 J171900.4-353217,no argument found,cat_watchdog,13,
+XTE J0421+560,X-ray properties like other candidates,cat_watchdog,7,a white dwarf is possible
+XTE J1637-498,weak: power-law spectrum,cat_watchdog,11,called uncertain
+XTE J1652-453,"soft spectrum, state changes",cat_watchdog,11,
+XTE J1719-291,no evidence either way,cat_watchdog,13,
+XTE J1720-318,"soft spectrum, luminosity",cat_watchdog,14,
+XTE J1726-476,soft spectrum,cat_watchdog,14,
+XTE J1748-288,"state changes, timing, radio",cat_watchdog,16,
+XTE J1752-223,"state changes, mass from X-ray scaling",cat_watchdog,17,
+XTE J1755-324,"soft spectrum, light curve, no bursts",cat_watchdog,17,
+XTE J1812-182,"soft spectrum, timing",cat_watchdog,18,"bursts seen later (lead of phase 1, arXiv:1904.10970)"
+XTE J1817-330,soft spectrum,cat_watchdog,18,
+XTE J1818-245,"soft spectrum, no bursts",cat_watchdog,18,
+XTE J1856+053,soft spectrum,cat_watchdog,19,
+XTE J1901+014,hard spectrum,cat_watchdog,20,
+XTE J1908+094,"hard spectrum, state changes, no bursts",cat_watchdog,20,
+XTE J2012+381,"soft spectrum, light curve, state changes",cat_watchdog,22,

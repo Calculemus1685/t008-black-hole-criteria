@@ -1,0 +1,343 @@
+# id | printed value | expression. One line per number that enters the paper.
+# --- sample and counts
+sample_main | 62 | CNT["counts"]["milky_way"]["L_M"]["n"]
+sample_old | 39 | CNT["counts"]["milky_way_without_new_gaia"]["L_M"]["n"]
+sample_new_gaia | 23 | CNT["counts"]["new_gaia"]["L_M"]["n"]
+sample_other_galaxies | 6 | CNT["counts"]["other_galaxies"]["L_M"]["n"]
+entries_all | 127 | CNT["O2_milky_way"]["all_entries"]
+candidates | 65 | CNT["candidates_without_mass_milky_way"]
+heavy_LM | 49 | h("all", "L_M")
+heavy_LM_old | 26 | h("old", "L_M")
+class1_LM | 42 | n("all", "L_M", 1)
+class1_LM_old | 21 | n("old", "L_M", 1)
+class1s | 19 | det("all", "1s")
+class1a | 23 | det("all", "1a")
+class2 | 7 | n("all", "L_M", 2)
+class2q | 5 | det("all", "2q")
+class2i | 2 | det("all", "2i")
+class3 | 10 | n("all", "L_M", 3)
+class3K | 6 | det("all", "3K")
+class3x | 3 | det("all", "3x")
+class3L | 1 | det("all", "3L")
+class4 | 2 | n("all", "L_M", 4)
+class5 | 1 | n("all", "L_M", 5)
+gaia_class1 | 21 | n("gaia", "L_M", 1)
+gaia_class2 | 2 | n("gaia", "L_M", 2)
+ext_class2 | 4 | n("ext", "L_M", 2)
+ext_class3 | 2 | n("ext", "L_M", 3)
+heavy_LT | 46 | h("all", "L_T")
+heavy_LT_old | 23 | h("old", "L_T")
+class1_LT | 35 | n("all", "L_T", 1)
+class1_LT_old | 14 | n("old", "L_T", 1)
+heavy_2.2 | 49 | h("all", "L_T_2.2")
+heavy_2.9 | 46 | h("all", "L_T_2.9")
+heavy_3.2 | 44 | h("all", "L_T_3.2")
+heavy_4.0 | 43 | h("all", "L_T_4.0")
+heavy_LN1 | 37 | h("all", "L_N1")
+heavy_LN1_old | 18 | h("old", "L_N1")
+class1_LN1 | 17 | n("all", "L_N1", 1)
+class1_LN1_old | 8 | n("old", "L_N1", 1)
+heavy_LN2_1 | 0 | h("all", "L_N2_1nuc")
+heavy_LN2_2 | 0 | h("all", "L_N2_2nuc")
+heavy_share | 0.79 | VER["S2"]["all"]["share"]
+heavy_share_old | 0.667 | VER["S2"]["without_new_gaia"]["share"]
+no_secure_mass | 78 | VER["O2"]["all_entries"]["classes_3_to_5_all"]
+no_secure_mass_share | 0.61 | VER["O2"]["all_entries"]["share_all"]
+no_secure_mass_share_old | 0.75 | VER["O2"]["all_entries_without_new_gaia"]["share_all"]
+no_secure_mass_main | 13 | VER["O2"]["all_entries"]["classes_3_to_5_main"]
+values_checked | 430 | len(VC)
+# --- limits
+LM | 2.53 | CNT["limits"]["L_M"]
+LM_0740 | 2.20 | CNT["limits"]["L_M_0740"]
+LN1 | 5.73 | LIM["chandrasekhar_free_neutrons_newton"]
+LN2_1 | 57.2 | NE(2.7e14)
+LN2_2 | 40.7 | NE(5.4e14)
+LN2_4.6 | 44.0 | NE(4.6e14)
+GR_free | 0.71 | st(matter="free", gravity="general relativity")["M_max"]
+GR_4.6 | 3.17 | GR(4.6e14)
+GR_2.7 | 4.12 | GR(2.7e14)
+GR_5.4 | 2.93 | GR(5.4e14)
+N_free_energy | 1.65 | st(matter="free", gravity="Newton", density_used="energy")["M_max"]
+LN2_compactness | 4.8 | st(matter="matched", gravity="Newton", rho0_g_cm3=2.7e14)["2GM_over_Rc2"]
+N3_2.7 | 8.7 | VN(2.7e14)["M_at_2GM_over_Rc2_1.0"]
+N3_5.4 | 6.5 | VN(5.4e14)["M_at_2GM_over_Rc2_1.0"]
+N3_free | 2.8 | VN(None)["M_at_2GM_over_Rc2_1.0"]
+N3_2.7_heavy | 11 | v("limit Newton, light can still leave the surface, stiffest matter from 2.7e+14")
+N3_2.7_heavy_old | 4 | v("limit Newton, light can still leave the surface, stiffest matter from 2.7e+14", "old")
+N3_5.4_heavy | 26 | v("limit Newton, light can still leave the surface, stiffest matter from 5.4e+14")
+N3_5.4_heavy_old | 12 | v("limit Newton, light can still leave the surface, stiffest matter from 5.4e+14", "old")
+N3_free_heavy | 46 | v("limit Newton, light can still leave the surface, free")
+# --- mass functions and masses
+f_compared | 29 | sum(r["agrees"] in ("yes", "NO") for r in MF)
+f_agree | 28 | sum(r["agrees"] == "yes" for r in MF)
+f_recomputed | 64 | len(MF)
+mass_compared | 61 | len(MC)
+mass_agree | 59 | sum(r["ranges_overlap"] == "yes" for r in MC)
+f_HD130298 | 0.394 | f("HD 130298")
+f_A0620 | 2.76 | f("A0620-00")
+M_A0620 | 6.61 | mc("A0620-00")
+f_GaiaBH1 | 3.94 | f("Gaia BH1")
+f_GX339 | 1.91 | f("GX 339-4")
+f_XTEJ1118 | 6.30 | f("XTE J1118+480")
+f_GaiaBH3 | 31.2 | f("Gaia BH3", "fa")
+f_XTEJ1650 | 2.73 | f("XTE J1650-500")
+f_J1727 | 2.77 | f("Swift J1727.8-1613")
+p_GX339 | 0.990 | pr("GX 339-4", "2i")
+# --- decision
+B2_meets | 10 | QUI["n_meets"]
+B2_heavy | 8 | QUI["n_meets_heavier_than_L_M"]
+B2_x1.5 | 9 | QUI["n_meets_x1.5"]
+any_horizon | 15 | VER["objects_with_horizon_evidence"]["any"]
+any_horizon_heavy | 12 | VER["objects_with_horizon_evidence"]["any_and_class_1_or_2"]
+none_horizon_heavy | 37 | VER["objects_with_horizon_evidence"]["class_1_or_2_with_none"]
+two_or_more | 6 | len(VER["objects_with_horizon_evidence"]["two_or_more"])
+# --- variations of the mass
+var_n | 34 | VM["summary"]["n_without_limits"]
+var_S2_met | 16 | VM["summary"]["S2"]["met"]
+var_S2_undecided | 17 | VM["summary"]["S2"]["undecided"]
+var_S2_not | 1 | VM["summary"]["S2"]["not met"]
+var_O2_met | 34 | VM["summary"]["O2"]["met"]
+var_heavy_lo | 42 | VM["summary"]["heavy_all_range"][0]
+var_heavy_hi | 59 | VM["summary"]["heavy_all_range"][1]
+var_old_lo | 21 | VM["summary"]["heavy_old_range"][0]
+var_old_hi | 36 | VM["summary"]["heavy_old_range"][1]
+var_62_two_thirds | 27 | VV["S2_all_objects_two_thirds_in"]
+var_62_of | 27 | VV["S2_all_objects_of"]
+var_39_two_thirds | 11 | VV["S2_old_two_thirds_in"]
+var_99 | 46 | v("share of draws 0.99")
+var_99_old | 24 | v("share of draws 0.99", "old")
+var_90 | 49 | v("share of draws 0.9")
+var_iso | 48 | v("isotropic")
+var_iso_old | 25 | v("isotropic", "old")
+var_noinc | 47 | v("no measured inclination")
+var_noinc_old | 24 | v("no measured inclination", "old")
+var_xinc | 48 | v("inclinations from X-ray")
+var_xinc_old | 25 | v("inclinations from X-ray", "old")
+var_inc10 | 47 | v("all inclinations +10")
+var_K95 | 47 | v("all velocities x 0.95")
+var_K90 | 45 | v("all velocities x 0.9")
+var_K90_old | 22 | v("all velocities x 0.9", "old")
+var_Kalt | 48 | v("smaller published velocity")
+var_err2 | 45 | v("all errors doubled")
+var_together | 46 | v("unfavourable together")
+var_together_old | 23 | v("unfavourable together", "old")
+var_together3 | 44 | v("the same with limit 3.0")
+var_together3_old | 21 | v("the same with limit 3.0", "old")
+var_3K | 55 | v("velocities from line widths accepted")
+var_class3 | 59 | v("all of class 3 accepted")
+var_xray_only | 19 | v("only X-ray sources")
+var_xray_only_n | 31 | v("only X-ray sources", "all", "n")
+var_blackcat | 18 | v("only objects BlackCAT")
+var_blackcat_n | 20 | v("only objects BlackCAT", "all", "n")
+pair_limit | 5.06 | 2 * CNT["limits"]["L_M"]
+pair_all | 40 | v("limit two of the heaviest neutron stars = 5.06")
+pair_detached | 45 | v("limit two of the heaviest neutron stars = 5.06, only")
+limit_two_thirds_39 | 2.63 | VM["limit"]["largest_limit_with_two_thirds_of_39"]
+limit_two_thirds_62 | 4.4 | VM["limit"]["largest_limit_with_two_thirds_of_62"]
+limit_half_39 | 4.8 | VM["limit"]["largest_limit_with_half_of_39"]
+limit_half_62 | 6.1 | VM["limit"]["largest_limit_with_half_of_62"]
+GX339_78_mass | 2.85 | VM["GX_339-4_share_and_median_mass_by_inclination"]["78"][1]
+GX339_78_share | 0.89 | VM["GX_339-4_share_and_median_mass_by_inclination"]["78"][0]
+GX339_74_share | 0.96 | VM["GX_339-4_share_and_median_mass_by_inclination"]["74"][0]
+GX339_37_mass | 12.2 | VM["GX_339-4_share_and_median_mass_by_inclination"]["37"][1]
+O2_noC_entries | 101 | VM["O2_other_lists"]["without WATCHDOG class C"]["entries"]
+O2_noC | 52 | VM["O2_other_lists"]["without WATCHDOG class C"]["without_secure_mass"]
+O2_noC_share | 0.51 | VM["O2_other_lists"]["without WATCHDOG class C"]["share"]
+O2_noC_class3 | 0.42 | VM["O2_other_lists"]["without WATCHDOG class C and all of class 3 accepted"]["share"]
+# --- bursts
+burst_A | 123 | BUR["candidates"]["expected_A"]
+burst_B | 113 | BUR["candidates"]["expected_B"]
+burst_meet_A | 8 | BUR["candidates"]["meet_A"]
+burst_meet_B | 8 | BUR["candidates"]["meet_B"]
+burst_ns_seen | 606 | BUR["test_neutron_stars"]["seen"]
+burst_ns_A | 484 | BUR["test_neutron_stars"]["expected_A"]
+burst_ns_B | 228 | BUR["test_neutron_stars"]["expected_B"]
+burst_scatter | 6.6 | 10 ** BUR["test_neutron_stars"]["log10_seen_over_A_sd"]
+burst_0614_A | 122 | b("4U 0614+09", "expected_A")
+burst_0614_B | 34 | b("4U 0614+09", "expected_B")
+tournear_expected | 103 | BUR["published"]["tournear_expected_all"]
+burst_A_heavy | 18.9 | sb("A, rate x 1.4/M")["sum"]
+burst_B_heavy | 16.6 | sb("B, rate x 1.4/M")["sum"]
+burst_A_heavy_n | 2 | sb("A, rate x 1.4/M")["n_at_least_3"]
+burst_B_heavy_n | 1 | sb("B, rate x 1.4/M")["n_at_least_3"]
+burst_A_tenth | 12.3 | sb("A, rate divided by ten")["sum"]
+burst_B_tenth | 11.3 | sb("B, rate divided by ten")["sum"]
+burst_A_half | 61 | sb("A, rate halved")["sum"]
+burst_B_half | 57 | sb("B, rate halved")["sum"]
+burst_A_half_n | 6 | sb("A, rate halved")["n_at_least_3"]
+burst_B_half_n | 5 | sb("B, rate halved")["n_at_least_3"]
+burst_th_98 | 108 | th("9/8")["sum"]
+burst_th_2 | 95 | th("2")["sum"]
+burst_th_3 | 33 | th("3")["sum"]
+burst_th_98_n | 6 | th("9/8")["n_at_least_3"]
+burst_th_2_n | 4 | th("2")["n_at_least_3"]
+burst_th_3_n | 4 | th("3")["n_at_least_3"]
+burst_th_3_dim | 7.9 | th("3", "lowest", "0.5")["sum"]
+burst_th_3_dim_n | 1 | th("3", "lowest", "0.5")["n_at_least_3"]
+burst_allowed_A | 0.024 | sm("A")["largest_allowed_fraction_95"]
+burst_allowed_B | 0.026 | sm("B")["largest_allowed_fraction_95"]
+burst_scatter_chance_A | 2e-8 | sm("A")["chance_of_none_with_scatter_and_silent_ones"]
+burst_scatter_chance_Bheavy | 3e-4 | sm("B, rate x 1.4/M")["chance_of_none_with_scatter_and_silent_ones"]
+burst_scatter_chance_th3 | 5e-4 | sm("calculated for a surface at 3")["chance_of_none_with_scatter_and_silent_ones"]
+burst_B_without_two | 51 | sm("B")["without_Cyg_X-1_and_GRS_1915+105"]
+burst_th3_without_two | 13.5 | sm("calculated for a surface at 3")["without_Cyg_X-1_and_GRS_1915+105"]
+burst_always_n | 1 | len(VV["B1_always"])
+burst_heavybody_n | 4 | len(VV["B1_heavy_body"])
+read_3_fig | 14.3 | VB["check_of_reading"]["BHB, R/R_S 3"]["expected_from_figure"][0]
+read_3_print | 16.1 | VB["check_of_reading"]["BHB, R/R_S 3"]["expected_from_printed_chance"][0]
+read_98_fig | 33.5 | VB["check_of_reading"]["BHB, R/R_S 9/8"]["expected_from_figure"][0]
+read_98_print | 35.5 | VB["check_of_reading"]["BHB, R/R_S 9/8"]["expected_from_printed_chance"][0]
+# --- faintness
+q_1118 | 1.45 | q("XTE J1118+480")
+q_1859 | 0.45 | q("XTE J1859+226")
+q14_fainter | 11 | jq("2014; periods within a factor 2.0; without")["fainter"]
+q14_heavy | 8 | jq("2014; periods within a factor 2.0; without")["fainter_class_1_2"]
+q_both | 13 | jq("both, every neutron star, brighter value, largest distance; periods within a factor 2.0; without")["fainter"]
+q_both_heavy | 9 | jq("both, every neutron star, brighter value, largest distance; periods within a factor 2.0; without")["fainter_class_1_2"]
+q_both_gap | 0.12 | jq("both, every neutron star, brighter value, largest distance; periods within a factor 2.0; without")["smallest_gap_dex"]
+q_both_x3lim | 11 | jq("both, every neutron star, brighter value, largest distance; periods within a factor 3.0; with ")["fainter"]
+q_both_x3lim_n | 13 | jq("both, every neutron star, brighter value, largest distance; periods within a factor 3.0; with ")["compared"]
+q_median_gap | 1.85 | VQ["without_periods"]["rank_test_2_to_20_h"]["median_gap_dex"]
+q_rank_p | 6e-6 | VQ["without_periods"]["rank_test_2_to_20_h"]["p_one_sided"]
+q_rank_bh | 11 | VQ["without_periods"]["rank_test_2_to_20_h"]["candidates"]
+q_rank_ns | 9 | VQ["without_periods"]["rank_test_2_to_20_h"]["neutron_stars"]
+q_noperiod | 10 | len(VQ["without_periods"]["fainter_than_every_measured_neutron_star"])
+q_noperiod_limits | 0 | len(VQ["without_periods"]["fainter_than_every_neutron_star_with_limits"])
+q_tenfold | 7 | VQ["without_periods"]["ten_times_brighter_still_fainter"]
+horizon_both | 18 | VV["horizon_evidence"]["everything, faintness from both compilations"]["objects"]
+horizon_both_heavy | 13 | VV["horizon_evidence"]["everything, faintness from both compilations"]["class_1_or_2"]
+horizon_strict | 14 | VV["horizon_evidence"]["bursts only where every rate gives 3 or more"]["objects"]
+horizon_none_both | 36 | VV["heavy_without_any_horizon_evidence"]
+# --- sizes
+size_xray_min | 9.2e4 | SIZ["xray_closest_approach_rg"]["min"]
+size_xray_n | 30 | SIZ["xray_closest_approach_rg"]["n"]
+size_xray_max | 4.1e6 | SIZ["xray_closest_approach_rg"]["max"]
+size_xray_Rsun_min | 1.6 | SIZ["xray_closest_approach_Rsun"]["min"]
+size_xray_Rsun_max | 101 | SIZ["xray_closest_approach_Rsun"]["max"]
+size_lobe_min | 6.05e4 | SIZ["xray_roche_lobe_rg"]["min"]
+size_det_min | 7.9e5 | SIZ["no_light_closest_approach_rg"]["min"]
+size_det_n | 31 | SIZ["no_light_closest_approach_rg"]["n"]
+osc_1655 | 4.8 | osc("GRO J1655-40")[2]
+osc_1550 | 5.5 | osc("XTE J1550-564")[2]
+osc_1915 | 6.45 | osc("GRS 1915+105")[2]
+osc_1743 | 5.2 | osc("H 1743-322")[2]
+# --- dated lists
+d98o_n | 10 | dl("1998 orbit")["n"]
+d98o_ok | 9 | dl("1998 orbit")["states"]["mass, class 1 or 2"]
+d98x_n | 18 | dl("1998 X-ray")["n"]
+d98x_ok | 5 | dl("1998 X-ray")["states"]["mass, class 1 or 2"]
+d98x_surface | 1 | dl("1998 X-ray")["states"]["surface"]
+d98x_open | 12 | dl("1998 X-ray")["not_decided"]
+dWA_ok | 18 | dl("2016 WATCHDOG A")["states"]["mass, class 1 or 2"]
+dWB_n | 30 | dl("2016 WATCHDOG B")["n"]
+dWB_open | 21 | dl("2016 WATCHDOG B")["states"]["open"]
+dWC_n | 26 | dl("2016 WATCHDOG C")["n"]
+dWC_surface | 2 | dl("2016 WATCHDOG C")["states"]["surface"]
+dWC_open | 24 | dl("2016 WATCHDOG C")["states"]["open"]
+gaia_list | 126 | DAT["gaia_dr4"]["candidates"]
+gaia_refuted | 72 | DAT["gaia_dr4"]["refuted"]
+# --- examples
+sgr_theta | 5.12 | EXA["Sgr A*"]["theta_g_uas"]
+sgr_S2_rg | 2819 | EXA["Sgr A*"]["S2"]["R_over_rg"]
+sgr_S2_au | 119.5 | EXA["Sgr A*"]["S2"]["R_au"]
+sgr_S29_rg | 2381 | EXA["Sgr A*"]["S29"]["R_over_rg"]
+sgr_ring_rg | 5.0 | EXA["Sgr A*"]["ring"]["R_over_rg"]
+sgr_cluster_S2 | 0.92 | EXA["Sgr A*"]["S2"]["cluster"]["lifetime_yr"] / 1e6
+sgr_cluster_S29 | 0.71 | EXA["Sgr A*"]["S29"]["cluster"]["lifetime_yr"] / 1e6
+sgr_cluster_ring | 5 | EXA["Sgr A*"]["ring"]["cluster"]["lifetime_yr"]
+m87_stars_rg | 5.8 | EXA["M87"]["stars"]["R_over_rg"]
+m87_gas_rg | 10.9 | EXA["M87"]["gas"]["R_over_rg"]
+m87_stars_d | 11.5 | EXA["M87"]["stars"]["diameter_over_theta_g"]
+m87_stars_d_err | 1.1 | EXA["M87"]["stars"]["diameter_error"]
+m87_gas_d | 21.8 | EXA["M87"]["gas"]["diameter_over_theta_g"]
+m87_gas_d_err | 5.8 | EXA["M87"]["gas"]["diameter_error"]
+m87_resolved | 2.2e4 | EXA["M87"]["stars_only"]["R_over_rg"]
+m87_agree | 1.04 | EXA["M87"]["theta_g_from_ring_over_stars"]
+m87_shadow | 10.4 | EXA["M87"]["schwarzschild_shadow_diameter"]
+gw_m | 34.5 | EXA["GW150914"]["mass_ratio_1"]["m1"]
+gw_sep | 345 | EXA["GW150914"]["mass_ratio_1"]["separation_km"]
+gw_ratio1 | 1.70 | EXA["GW150914"]["mass_ratio_1"]["separation_over_sum_of_schwarzschild_radii"]
+gw_ratio4 | 1.42 | EXA["GW150914"]["mass_ratio_4"]["separation_over_sum_of_schwarzschild_radii"]
+gw_ratio13 | 1.00 | EXA["GW150914"]["mass_ratio_13"]["separation_over_sum_of_schwarzschild_radii"]
+gw_65 | 2.26 | EXA["GW150914"]["chirp_mass_65pct"]["separation_over_sum_of_schwarzschild_radii"]
+GX339_78_verdict | 0.89 | VER["edge_cases"]["GX 339-4 at its largest inclination (78 deg)"]["prob"][-1][1]
+# --- heavier pulsars that were not used, second search
+hns_1957_L | 2.60 | HNS["B1957+20 2.4"]["limit"]
+hns_1957_n | 49 | HNS["B1957+20 2.4"]["heavy_all"]
+hns_1748new_L | 2.63 | HNS["J1748-2021B 2.548"]["limit"]
+hns_1748new_n | 49 | HNS["J1748-2021B 2.548"]["heavy_all"]
+hns_1748_L | 3.09 | HNS["J1748-2021B 2.74"]["limit"]
+hns_1748_n | 44 | HNS["J1748-2021B 2.74"]["heavy_all"]
+hns_1748_old | 22 | HNS["J1748-2021B 2.74"]["heavy_old"]
+# --- figures
+rv_n | 41 | FIG["gaia_bh1"]["n"]
+rv_K | 66.5 | FIG["gaia_bh1"]["K"]
+rv_f | 4.04 | FIG["gaia_bh1"]["f"]
+rv_Kmax0 | 56.9 | FIG["gaia_bh1"]["K_max_massless"]
+rv_Kmax | 46.1 | FIG["gaia_bh1"]["K_max_star"]
+rv_rms | 0.07 | FIG["gaia_bh1"]["rms_hires"]
+ns_listed | 125 | FIG["neutron_stars"]["listed"]
+ns_drawn | 74 | FIG["neutron_stars"]["drawn"]
+# --- more variations printed in the paper
+var_noM2 | 46 | v("mass from the star's velocity only")
+var_catnoir | 47 | v("only objects of CatNoir")
+var_catnoir_n | 58 | v("only objects of CatNoir", "all", "n")
+var_nambena | 26 | v("only objects of Nambena")
+var_nambena_n | 34 | v("only objects of Nambena", "all", "n")
+var_GX78 | 48 | v("GX 339-4 at 78")
+var_GX78_old | 25 | v("GX 339-4 at 78", "old")
+var_J0422 | 50 | v("GRO J0422+32 at 45")
+var_J0422_old | 27 | v("GRO J0422+32 at 45", "old")
+pair_all_old | 19 | v("limit two of the heaviest neutron stars = 5.06", "old")
+f_J0422 | 1.19 | f("GRO J0422+32")
+f_CygX1 | 0.25 | f("Cyg X-1")
+M_GRO1655 | 6.86 | mc("GRO J1655-40")
+B1_n | 8 | len(VER["objects_with_horizon_evidence"]["B1"])
+B3_n | 5 | len(VER["objects_with_horizon_evidence"]["B3"])
+O2_class3_share | 0.54 | next(x for a, x in VM["variations"].items() if a.startswith("all of class 3 accepted"))["O2_share"]
+gaia_solid | 26 | DAT["gaia_dr4"]["solid"]
+gaia_uncertain | 28 | DAT["gaia_dr4"]["uncertain"]
+gw_two_ns | 5.06 | 2 * CNT["limits"]["L_M"]
+# --- revision after the review of 31 December 2026
+q08_strict | 2 | QP["tally"]["2008"]["of_these_no_open_pair"]
+q08_open | 8 | QP["tally"]["2008"]["pairs_open"]
+q14_strict | 11 | QP["tally"]["2014"]["of_these_no_open_pair"]
+q14_strict_heavy | 8 | QP["tally"]["2014"]["no_open_pair_heavy"]
+q14_pairs | 55 | QP["tally"]["2014, largest distances"]["pairs_decided"]
+q_rest | 2 | QP["tally"]["only in 2008, against neutron stars of 2014"]["of_these_no_open_pair"]
+horizon_strict08 | 9 | QP["any_evidence_2008_no_open_pair"]["objects"]
+horizon_strictboth | 18 | QP["any_evidence_both_no_open_pair"]
+mxb_low | 31.88 | QP["mxb_1659"]["log10_L_0.5_10_lowest_10kpc"]
+mxb_top | 31.5 | QP["mxb_1659"]["brightest_candidate_compared"]
+mxb_equal | 6.5 | QP["mxb_1659"]["distance_kpc_at_which_equal"]
+q_err_mean | 12.0 | QP["independent_errors_dex"]["0.3"]["mean_fainter"]
+q_err_p05 | 10 | QP["independent_errors_dex"]["0.3"]["p05"]
+gx_even | 0.99 | gx("as in masses.py")
+gx_joint_lo | 0.983 | min(joint)
+gx_joint_hi | 0.987 | max(joint)
+gx_edge | 0.90 | gx("companion at most 1.1, always")
+gx_star37 | 2.2 | GX["central_values"]["companion_at_37_deg"]
+gx_angle11 | 49 | GX["central_values"]["smallest_angle_for_1.1"]
+gx_mass11 | 6.1 | GX["central_values"]["mass_there"]
+gx_ecl | 76 | GX["central_values"]["largest_angle_without_eclipse"]
+ge_heavy_lo | 23 | min(v["heavy"] for k, v in GE["variations"].items() if k != "errors doubled")
+ge_heavy_dbl | 22 | GE["variations"]["errors doubled"]["heavy"]
+ge_class1_lo | 21 | min(v["class_1"] for k, v in GE["variations"].items() if k != "errors doubled")
+ge_class1_hi | 22 | max(v["class_1"] for k, v in GE["variations"].items() if k != "errors doubled")
+ge_sigma | 2.1 | GE["smallest"][1]
+N_energy_heavy | 50 | v("limit Newton, free neutrons, all energy")
+N_energy_heavy_old | 27 | v("limit Newton, free neutrons, all energy", "old")
+N_energy_check | 50 | nl(None, "energy")["heavy"][0]
+N_rest_light_1 | 9.0 | nl(2.7e14, "rest")["largest_mass_light_escapes"]
+N_rest_light_1_heavy | 11 | nl(2.7e14, "rest")["heavy_light"][0]
+bs_lo | 8 | BS["sum_stress"][0]
+bs_grs_lo | 3.6 | min(v for k, v in BS["GRS_1915+105"].items() if BS["rates"][k]["set"] == "main")
+bs_grs_tenth | 2.6 | BS["GRS_1915+105"]["A, rate divided by ten"]
+bs_every_main | 1 | len(BS["every_main_rate"])
+bs_every_all | 0 | len(BS["every_rate"])
+bs_mix_stress | 0.012 | BS["chance_mixture_stress"][1]
+bs_mix_main_lo | 2e-8 | BS["chance_mixture_main"][0]
+bs_mix_main_hi | 5e-4 | BS["chance_mixture_main"][1]
+bs_one3 | 0.32 | BS["single_object"]["chance_mixture_expected_3"]
+bs_one_best | 0.10 | BS["single_object"]["chance_mixture_largest"]
+bs_silent | 0.08 | BS["single_object"]["silent_share"]
