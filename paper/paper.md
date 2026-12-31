@@ -61,10 +61,8 @@ reproducibility:
       what: burst searches and calculated rates
     - url: https://arxiv.org/abs/0803.0322
       what: quiescent luminosities, 2008
-    - url: https://arxiv.org/abs/1404.2134
-      what: quiescent luminosities, 2014
-    - url: https://heasarc.gsfc.nasa.gov/
-      what: RXTE all-sky monitor and observation lists
+    - url: https://github.com/Calculemus1685/t008-black-hole-criteria/blob/main/paper.json
+      what: "the other 2 sources, with addresses, under \"data\""
   code:
     - url: https://github.com/Calculemus1685/t008-black-hole-criteria
       what: the analysis code that produced every number and figure here
