@@ -575,15 +575,15 @@ independent repetition and criticism are welcome.
 
 # References
 
-1. M. A. Abramowicz, W. Kluzniak and J.-P. Lasota, No observational proof of the black-hole event-horizon, Astron.Astrophys. 396 (2002) L31-L34, \doi{10.1051/0004-6361:20021645}, arXiv:astro-ph/0207270.
-2. B. E. Tetarenko et al., WATCHDOG: A Comprehensive All-Sky Database of Galactic Black Hole X-ray Binaries (2015), \doi{10.3847/0067-0049/222/2/15}, arXiv:1512.00778.
-3. J. M. Corral-Santana et al., BlackCAT: A catalogue of stellar-mass black holes in X-ray transients, A&A 587, A61 (2016), \doi{10.1051/0004-6361/201527130}, arXiv:1510.08869.
+1. M. A. Abramowicz, W. Kluzniak and J.-P. Lasota, No observational proof of the black-hole event-horizon, Astron.Astrophys. 396 (2002) L31-L34, [doi:10.1051/0004-6361:20021645](https://doi.org/10.1051/0004-6361:20021645), arXiv:astro-ph/0207270.
+2. B. E. Tetarenko et al., WATCHDOG: A Comprehensive All-Sky Database of Galactic Black Hole X-ray Binaries (2015), [doi:10.3847/0067-0049/222/2/15](https://doi.org/10.3847/0067-0049/222/2/15), arXiv:1512.00778.
+3. J. M. Corral-Santana et al., BlackCAT: A catalogue of stellar-mass black holes in X-ray transients, A&A 587, A61 (2016), [doi:10.1051/0004-6361/201527130](https://doi.org/10.1051/0004-6361/201527130), arXiv:1510.08869.
 4. J. van Paradijs, Neutron Stars and Black Holes in X-Ray Binaries (1998), arXiv:astro-ph/9802177.
 5. J. E. McClintock and R. A. Remillard, Black Hole Binaries (2003), arXiv:astro-ph/0306213.
-6. A. Celotti, J. C. Miller and D. W. Sciama, Astrophysical evidence for the existence of black holes, Class.Quant.Grav.16:A3,1999, \doi{10.1088/0264-9381/16/12A/301}, arXiv:astro-ph/9912186.
-7. D. Tournear et al., X-ray Bursts in Neutron Star and Black Hole Binaries from USA and RXTE Data: Detections and Upper Limits, Astrophys.J. 595 (2003) 1058-1065, \doi{10.1086/377431}, arXiv:astro-ph/0303480.
-8. R. A. Remillard et al., The Rates of type I X-ray Bursts from Transients Observed with RXTE: Evidence for Black Hole Event Horizons, Astrophys.J.646:407-419,2006, \doi{10.1086/504862}, arXiv:astro-ph/0509758.
-9. A. Mitra, On the non-occurrence of Type I X-ray bursts from the Black Hole Candidates, Adv.Space Res.38:2917-2919,2006, \doi{10.1016/j.asr.2006.02.074}, arXiv:astro-ph/0510162.
+6. A. Celotti, J. C. Miller and D. W. Sciama, Astrophysical evidence for the existence of black holes, Class.Quant.Grav.16:A3,1999, [doi:10.1088/0264-9381/16/12A/301](https://doi.org/10.1088/0264-9381/16/12A/301), arXiv:astro-ph/9912186.
+7. D. Tournear et al., X-ray Bursts in Neutron Star and Black Hole Binaries from USA and RXTE Data: Detections and Upper Limits, Astrophys.J. 595 (2003) 1058-1065, [doi:10.1086/377431](https://doi.org/10.1086/377431), arXiv:astro-ph/0303480.
+8. R. A. Remillard et al., The Rates of type I X-ray Bursts from Transients Observed with RXTE: Evidence for Black Hole Event Horizons, Astrophys.J.646:407-419,2006, [doi:10.1086/504862](https://doi.org/10.1086/504862), arXiv:astro-ph/0509758.
+9. A. Mitra, On the non-occurrence of Type I X-ray bursts from the Black Hole Candidates, Adv.Space Res.38:2917-2919,2006, [doi:10.1016/j.asr.2006.02.074](https://doi.org/10.1016/j.asr.2006.02.074), arXiv:astro-ph/0510162.
 10. J. Doboszewski and J. Elder, How Theory-laden are Observations of Black Holes? (2025), arXiv:2502.10541.
 11. L. S. Rocha et al., The Galactic Black Hole mass distribution (2026), arXiv:2609.14154.
 12. A. S. Nambena et al., Revisiting the electromagnetic perspective on the black hole mass distribution (2026), arXiv:2611.36596.
@@ -591,113 +591,113 @@ independent repetition and criticism are welcome.
 14. W. Tenachi et al., Gaia's Eleven: A 1.31-Day Black Hole Binary and Ten Further Dormant Black Holes discovered through Joint Astrometric and Spectroscopic Modeling of Gaia DR4 (2026), arXiv:2612.33435.
 15. K. El-Badry et al., Twelve long-period black hole binaries from Gaia DR4 and archival astrometry (2026), arXiv:2612.41239.
 16. R. W. Romani et al., PSR J0952-0607: Tightening a Record-High Neutron Star Mass (2025), arXiv:2512.05099.
-17. P. C. C. Freire et al., Eight New Millisecond Pulsars in NGC 6440 and NGC 6441 (2007), \doi{10.1086/526338}, arXiv:0711.0925.
+17. P. C. C. Freire et al., Eight New Millisecond Pulsars in NGC 6440 and NGC 6441 (2007), [doi:10.1086/526338](https://doi.org/10.1086/526338), arXiv:0711.0925.
 18. N. Clifford and S. Ransom, Long-term timing of pulsars in NGC 6440: an updated mass limit of millisecond pulsar J1748\(-\)2021B, Bachelor thesis, University of Virginia, Department of Astronomy (2019). [not openly accessible, not read]
-19. J.-L. Jiang et al., PSR J0030+0451, GW170817 and the nuclear data: joint constraints on equation of state and bulk properties of neutron stars, 2020, ApJ, 892, 1, \doi{10.3847/1538-4357/ab77cf}, arXiv:1912.07467.
-20. M. H. van Kerkwijk, R. Breton and S. R. Kulkarni, Evidence for a Massive Neutron Star from a Radial-Velocity Study of the Companion to the Black Widow Pulsar PSR B1957+20, Astrophys. J. 728:95 (2011), \doi{10.1088/0004-637X/728/2/95}, arXiv:1009.5427.
-21. C. J. Clark et al., Neutron star mass estimates from gamma-ray eclipses in spider millisecond pulsar binaries (2023), \doi{10.1038/s41550-022-01874-x}, arXiv:2301.10995.
-22. L. Mahy et al., Identifying quiescent compact objects in massive Galactic single-lined spectroscopic binaries (2022), \doi{10.1051/0004-6361/202243147}, arXiv:2207.07752.
-23. K. El-Badry et al., A Sun-like star orbiting a black hole (2022), \doi{10.1093/mnras/stac3140}, arXiv:2209.06833.
-24. P. Nagarajan et al., ESPRESSO observations of Gaia BH1: high-precision orbital constraints and no evidence for an inner binary (2023), \doi{10.1088/1538-3873/ad1ba7}, arXiv:2312.05313.
-25. L. S. Rocha et al., Mass Distribution and Maximum Mass of Neutron Stars: Effects of Orbital Inclination Angle (2023), \doi{10.3390/universe10010003}, arXiv:2312.13244.
-26. E. Fonseca et al., Refined Mass and Geometric Measurements of the High-Mass PSR J0740+6620 (2021), \doi{10.3847/2041-8213/ac03b8}, arXiv:2104.00880.
-27. V. Kalogera and G. Baym, The Maximum Mass of a Neutron Star (1996), \doi{10.1086/310296}, arXiv:astro-ph/9608059.
-28. M. Heida et al., The mass function of GX 339-4 from spectroscopic observations of its donor star (2017), \doi{10.3847/1538-4357/aa85df}, arXiv:1708.04667.
-29. T. Muñoz-Darias, J. Casares and I. G. Martinez-Pais, On the masses and evolutionary status of the black hole binary GX 339-4. A twin system of XTE J1550-564? (2008), \doi{10.1111/j.1365-2966.2008.12987.x}, arXiv:0801.3268.
-30. A. A. Zdziarski, J. Ziółkowski and J. Mikołajewska, The X-ray binary GX 339-4/V821 Ara: the distance, inclination, evolutionary status and mass transfer (2019), \doi{10.1093/mnras/stz1787}, arXiv:1904.07803.
-31. C. E. Rhoades and R. Ruffini, Maximum mass of a neutron star, Phys. Rev. Lett. 32, 324 (1974), \doi{10.1103/PhysRevLett.32.324}. [not openly accessible, not read]
+19. J.-L. Jiang et al., PSR J0030+0451, GW170817 and the nuclear data: joint constraints on equation of state and bulk properties of neutron stars, 2020, ApJ, 892, 1, [doi:10.3847/1538-4357/ab77cf](https://doi.org/10.3847/1538-4357/ab77cf), arXiv:1912.07467.
+20. M. H. van Kerkwijk, R. Breton and S. R. Kulkarni, Evidence for a Massive Neutron Star from a Radial-Velocity Study of the Companion to the Black Widow Pulsar PSR B1957+20, Astrophys. J. 728:95 (2011), [doi:10.1088/0004-637X/728/2/95](https://doi.org/10.1088/0004-637X/728/2/95), arXiv:1009.5427.
+21. C. J. Clark et al., Neutron star mass estimates from gamma-ray eclipses in spider millisecond pulsar binaries (2023), [doi:10.1038/s41550-022-01874-x](https://doi.org/10.1038/s41550-022-01874-x), arXiv:2301.10995.
+22. L. Mahy et al., Identifying quiescent compact objects in massive Galactic single-lined spectroscopic binaries (2022), [doi:10.1051/0004-6361/202243147](https://doi.org/10.1051/0004-6361/202243147), arXiv:2207.07752.
+23. K. El-Badry et al., A Sun-like star orbiting a black hole (2022), [doi:10.1093/mnras/stac3140](https://doi.org/10.1093/mnras/stac3140), arXiv:2209.06833.
+24. P. Nagarajan et al., ESPRESSO observations of Gaia BH1: high-precision orbital constraints and no evidence for an inner binary (2023), [doi:10.1088/1538-3873/ad1ba7](https://doi.org/10.1088/1538-3873/ad1ba7), arXiv:2312.05313.
+25. L. S. Rocha et al., Mass Distribution and Maximum Mass of Neutron Stars: Effects of Orbital Inclination Angle (2023), [doi:10.3390/universe10010003](https://doi.org/10.3390/universe10010003), arXiv:2312.13244.
+26. E. Fonseca et al., Refined Mass and Geometric Measurements of the High-Mass PSR J0740+6620 (2021), [doi:10.3847/2041-8213/ac03b8](https://doi.org/10.3847/2041-8213/ac03b8), arXiv:2104.00880.
+27. V. Kalogera and G. Baym, The Maximum Mass of a Neutron Star (1996), [doi:10.1086/310296](https://doi.org/10.1086/310296), arXiv:astro-ph/9608059.
+28. M. Heida et al., The mass function of GX 339-4 from spectroscopic observations of its donor star (2017), [doi:10.3847/1538-4357/aa85df](https://doi.org/10.3847/1538-4357/aa85df), arXiv:1708.04667.
+29. T. Muñoz-Darias, J. Casares and I. G. Martinez-Pais, On the masses and evolutionary status of the black hole binary GX 339-4. A twin system of XTE J1550-564? (2008), [doi:10.1111/j.1365-2966.2008.12987.x](https://doi.org/10.1111/j.1365-2966.2008.12987.x), arXiv:0801.3268.
+30. A. A. Zdziarski, J. Ziółkowski and J. Mikołajewska, The X-ray binary GX 339-4/V821 Ara: the distance, inclination, evolutionary status and mass transfer (2019), [doi:10.1093/mnras/stz1787](https://doi.org/10.1093/mnras/stz1787), arXiv:1904.07803.
+31. C. E. Rhoades and R. Ruffini, Maximum mass of a neutron star, Phys. Rev. Lett. 32, 324 (1974), [doi:10.1103/PhysRevLett.32.324](https://doi.org/10.1103/PhysRevLett.32.324). [not openly accessible, not read]
 32. D. Blaschke and A. Wojcik, Revisiting the Rhoades-Ruffini bound (2026), arXiv:2604.03204.
-33. K. Y. Ekşi, Neutron stars: compact objects with relativistic gravity, Turk J Phys (2016) 40: 127 -138, \doi{10.3906/fiz-1510-11}, arXiv:1511.04305.
-34. N. Chamel et al., On the Maximum Mass of Neutron Stars, Int. J. Mod. Phys. E22 (2013) 1330018, \doi{10.1142/S021830131330018X}, arXiv:1307.3995.
-35. J. E. McClintock and R. A. Remillard, The black hole binary A0620\(-\)00, Astrophys. J. 308, 110 (1986), \doi{10.1086/164482}, https://articles.adsabs.harvard.edu/pdf/1986ApJ...308..110M.
-36. N. E. White and F. E. Marshall, The unusually soft X-ray spectrum of LMC X-3, Astrophys. J. 281, 354 (1984), \doi{10.1086/162104}, https://articles.adsabs.harvard.edu/pdf/1984ApJ...281..354W.
-37. R. Narayan and J. S. Heyl, On the Lack of Type I X-ray Bursts in Black Hole X-ray Binaries: Evidence for the Event Horizon?, Astrophys.J. 574 (2002) L139-L142, \doi{10.1086/342502}, arXiv:astro-ph/0203089.
-38. R. Narayan, M. R. Garcia and J. E. McClintock, Advection-Dominated Accretion and Black Hole Event Horizons (1997), \doi{10.1086/310554}, arXiv:astro-ph/9701139.
-39. M. R. Garcia et al., New Evidence for Black Hole Event Horizons from Chandra (2000), \doi{10.1086/320494}, arXiv:astro-ph/0012452.
-40. S. Campana and L. Stella, On the bolometric quiescent luminosity and luminosity swing of black hole candidate and neutron star low mass X-ray transients (2000), \doi{10.1086/309493}, arXiv:astro-ph/0005118.
-41. C. Done and M. Gierlinski, Observing the effects of the event horizon in black holes, Mon.Not.Roy.Astron.Soc.342:1041,2003, \doi{10.1046/j.1365-8711.2003.06614.x}, arXiv:astro-ph/0211206.
-42. A. E. Broderick, A. Loeb and R. Narayan, The Event Horizon of Sagittarius A*, Astrophys.J.701:1357-1366,2009, \doi{10.1088/0004-637X/701/2/1357}, arXiv:0903.1105.
-43. A. E. Broderick et al., The Event Horizon of M87 (2015), \doi{10.1088/0004-637X/805/2/179}, arXiv:1503.03873.
-44. H. Falcke, F. Melia and E. Agol, Viewing the Shadow of the Black Hole at the Galactic Center (1999), \doi{10.1086/312423}, arXiv:astro-ph/9912263.
-45. The Event Horizon Telescope Collaboration, First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole, ApJ, 875, L1, 2019 (April 10), \doi{10.3847/2041-8213/ab0ec7}, arXiv:1906.11238.
-46. O. Dreyer et al., Black Hole Spectroscopy: Testing General Relativity through Gravitational Wave Observations, Class.Quant.Grav.21:787-804,2004, \doi{10.1088/0264-9381/21/4/003}, arXiv:gr-qc/0309007.
-47. V. Cardoso, E. Franzin and P. Pani, Is the gravitational-wave ringdown a probe of the event horizon?, Phys. Rev. Lett. 116, 171101 (2016), \doi{10.1103/PhysRevLett.116.171101}, arXiv:1602.07309.
-48. D. K. Galloway et al., Thermonuclear (type-I) X-ray bursts observed by the Rossi X-ray Timing Explorer (2006), \doi{10.1086/592044}, arXiv:astro-ph/0608259.
-49. Y.-F. Yuan, R. Narayan and M. J. Rees, Constraining Alternate Models of Black Holes: Type I X-ray Bursts on Accreting Fermion-Fermion and Boson-Fermion Stars, Astrophys.J.606:1112-1124,2004, \doi{10.1086/383185}, arXiv:astro-ph/0401549.
-50. R. Narayan and J. E. McClintock, Advection-Dominated Accretion and the Black Hole Event Horizon, New Astron.Rev.51:733-751,2008, \doi{10.1016/j.newar.2008.03.002}, arXiv:0803.0322.
-51. M. Armas Padilla et al., Swift J1357.2-0933: the faintest black hole? (2014), \doi{10.1093/mnras/stu1487}, arXiv:1404.2134.
-52. E. M. Cackett et al., Cooling of the crust in the neutron star low-mass X-ray binary MXB 1659-29 (2008), \doi{10.1086/593703}, arXiv:0806.1166.
-53. R. A. Remillard and J. E. McClintock, X-ray Properties of Black-Hole Binaries, Ann.Rev.Astron.Astrophys.44:49-92,2006, \doi{10.1146/annurev.astro.44.051905.092532}, arXiv:astro-ph/0606352.
-54. W. Song et al., A potential mass-gap black hole in a wide binary with a circular orbit (2024), \doi{10.1038/s41550-024-02359-9}, arXiv:2409.06352.
+33. K. Y. Ekşi, Neutron stars: compact objects with relativistic gravity, Turk J Phys (2016) 40: 127 -138, [doi:10.3906/fiz-1510-11](https://doi.org/10.3906/fiz-1510-11), arXiv:1511.04305.
+34. N. Chamel et al., On the Maximum Mass of Neutron Stars, Int. J. Mod. Phys. E22 (2013) 1330018, [doi:10.1142/S021830131330018X](https://doi.org/10.1142/S021830131330018X), arXiv:1307.3995.
+35. J. E. McClintock and R. A. Remillard, The black hole binary A0620\(-\)00, Astrophys. J. 308, 110 (1986), [doi:10.1086/164482](https://doi.org/10.1086/164482), https://articles.adsabs.harvard.edu/pdf/1986ApJ...308..110M.
+36. N. E. White and F. E. Marshall, The unusually soft X-ray spectrum of LMC X-3, Astrophys. J. 281, 354 (1984), [doi:10.1086/162104](https://doi.org/10.1086/162104), https://articles.adsabs.harvard.edu/pdf/1984ApJ...281..354W.
+37. R. Narayan and J. S. Heyl, On the Lack of Type I X-ray Bursts in Black Hole X-ray Binaries: Evidence for the Event Horizon?, Astrophys.J. 574 (2002) L139-L142, [doi:10.1086/342502](https://doi.org/10.1086/342502), arXiv:astro-ph/0203089.
+38. R. Narayan, M. R. Garcia and J. E. McClintock, Advection-Dominated Accretion and Black Hole Event Horizons (1997), [doi:10.1086/310554](https://doi.org/10.1086/310554), arXiv:astro-ph/9701139.
+39. M. R. Garcia et al., New Evidence for Black Hole Event Horizons from Chandra (2000), [doi:10.1086/320494](https://doi.org/10.1086/320494), arXiv:astro-ph/0012452.
+40. S. Campana and L. Stella, On the bolometric quiescent luminosity and luminosity swing of black hole candidate and neutron star low mass X-ray transients (2000), [doi:10.1086/309493](https://doi.org/10.1086/309493), arXiv:astro-ph/0005118.
+41. C. Done and M. Gierlinski, Observing the effects of the event horizon in black holes, Mon.Not.Roy.Astron.Soc.342:1041,2003, [doi:10.1046/j.1365-8711.2003.06614.x](https://doi.org/10.1046/j.1365-8711.2003.06614.x), arXiv:astro-ph/0211206.
+42. A. E. Broderick, A. Loeb and R. Narayan, The Event Horizon of Sagittarius A*, Astrophys.J.701:1357-1366,2009, [doi:10.1088/0004-637X/701/2/1357](https://doi.org/10.1088/0004-637X/701/2/1357), arXiv:0903.1105.
+43. A. E. Broderick et al., The Event Horizon of M87 (2015), [doi:10.1088/0004-637X/805/2/179](https://doi.org/10.1088/0004-637X/805/2/179), arXiv:1503.03873.
+44. H. Falcke, F. Melia and E. Agol, Viewing the Shadow of the Black Hole at the Galactic Center (1999), [doi:10.1086/312423](https://doi.org/10.1086/312423), arXiv:astro-ph/9912263.
+45. The Event Horizon Telescope Collaboration, First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole, ApJ, 875, L1, 2019 (April 10), [doi:10.3847/2041-8213/ab0ec7](https://doi.org/10.3847/2041-8213/ab0ec7), arXiv:1906.11238.
+46. O. Dreyer et al., Black Hole Spectroscopy: Testing General Relativity through Gravitational Wave Observations, Class.Quant.Grav.21:787-804,2004, [doi:10.1088/0264-9381/21/4/003](https://doi.org/10.1088/0264-9381/21/4/003), arXiv:gr-qc/0309007.
+47. V. Cardoso, E. Franzin and P. Pani, Is the gravitational-wave ringdown a probe of the event horizon?, Phys. Rev. Lett. 116, 171101 (2016), [doi:10.1103/PhysRevLett.116.171101](https://doi.org/10.1103/PhysRevLett.116.171101), arXiv:1602.07309.
+48. D. K. Galloway et al., Thermonuclear (type-I) X-ray bursts observed by the Rossi X-ray Timing Explorer (2006), [doi:10.1086/592044](https://doi.org/10.1086/592044), arXiv:astro-ph/0608259.
+49. Y.-F. Yuan, R. Narayan and M. J. Rees, Constraining Alternate Models of Black Holes: Type I X-ray Bursts on Accreting Fermion-Fermion and Boson-Fermion Stars, Astrophys.J.606:1112-1124,2004, [doi:10.1086/383185](https://doi.org/10.1086/383185), arXiv:astro-ph/0401549.
+50. R. Narayan and J. E. McClintock, Advection-Dominated Accretion and the Black Hole Event Horizon, New Astron.Rev.51:733-751,2008, [doi:10.1016/j.newar.2008.03.002](https://doi.org/10.1016/j.newar.2008.03.002), arXiv:0803.0322.
+51. M. Armas Padilla et al., Swift J1357.2-0933: the faintest black hole? (2014), [doi:10.1093/mnras/stu1487](https://doi.org/10.1093/mnras/stu1487), arXiv:1404.2134.
+52. E. M. Cackett et al., Cooling of the crust in the neutron star low-mass X-ray binary MXB 1659-29 (2008), [doi:10.1086/593703](https://doi.org/10.1086/593703), arXiv:0806.1166.
+53. R. A. Remillard and J. E. McClintock, X-ray Properties of Black-Hole Binaries, Ann.Rev.Astron.Astrophys.44:49-92,2006, [doi:10.1146/annurev.astro.44.051905.092532](https://doi.org/10.1146/annurev.astro.44.051905.092532), arXiv:astro-ph/0606352.
+54. W. Song et al., A potential mass-gap black hole in a wide binary with a circular orbit (2024), [doi:10.1038/s41550-024-02359-9](https://doi.org/10.1038/s41550-024-02359-9), arXiv:2409.06352.
 55. T. Rivinius et al., MWC656: A Be+BH or a Be+sdO? (2022), arXiv:2208.12315.
-56. S. G. T. Laycock, T. J. Maccarone and D. M. Christodoulou, Revisiting the Dynamical Case for a Massive Black Hole in IC10 X-1 (2015), \doi{10.1093/mnrasl/slv082}, arXiv:1506.03882.
-57. M. Linares et al., The return of the bursts: Thermonuclear flashes from Circinus X-1 (2010), \doi{10.1088/2041-8205/719/1/L84}, arXiv:1006.1379.
-58. D. J. K. Buisson et al., Discovery of thermonuclear (Type I) X-ray bursts in the X-ray binary Swift J1858.6-0814 observed with NICER and NuSTAR (2020), \doi{10.1093/mnras/staa2749}, arXiv:2009.03334.
-59. J. Hare et al., NuSTAR observations of the Transient Galactic Black Hole Binary Candidate Swift J1858.6-0814: A New Sibling of V404 Cyg and V4641 Sgr? (2020), \doi{10.3847/1538-4357/ab6a12}, arXiv:2001.03214.
+56. S. G. T. Laycock, T. J. Maccarone and D. M. Christodoulou, Revisiting the Dynamical Case for a Massive Black Hole in IC10 X-1 (2015), [doi:10.1093/mnrasl/slv082](https://doi.org/10.1093/mnrasl/slv082), arXiv:1506.03882.
+57. M. Linares et al., The return of the bursts: Thermonuclear flashes from Circinus X-1 (2010), [doi:10.1088/2041-8205/719/1/L84](https://doi.org/10.1088/2041-8205/719/1/L84), arXiv:1006.1379.
+58. D. J. K. Buisson et al., Discovery of thermonuclear (Type I) X-ray bursts in the X-ray binary Swift J1858.6-0814 observed with NICER and NuSTAR (2020), [doi:10.1093/mnras/staa2749](https://doi.org/10.1093/mnras/staa2749), arXiv:2009.03334.
+59. J. Hare et al., NuSTAR observations of the Transient Galactic Black Hole Binary Candidate Swift J1858.6-0814: A New Sibling of V404 Cyg and V4641 Sgr? (2020), [doi:10.3847/1538-4357/ab6a12](https://doi.org/10.3847/1538-4357/ab6a12), arXiv:2001.03214.
 60. M. Whitaker et al., A Long Period Stellar-Mass Black Hole Binary in \(\omega\) Centauri (2026), arXiv:2606.18350.
-61. GRAVITY Collaboration et al., The mass distribution in the Galactic Centre from interferometric astrometry of multiple stellar orbits, A&A, 2021, \doi{10.1051/0004-6361/202142465}, arXiv:2112.07478.
-62. E. Maoz, Dynamical Constraints On Alternatives To Massive Black Holes In Galactic Nuclei (1997), \doi{10.1086/311194}, arXiv:astro-ph/9710309.
-63. The Event Horizon Telescope Collaboration, First Sagittarius A* Event Horizon Telescope Results. VI: Testing the Black Hole Metric, The Astrophysical Journal Letters, Volume 930, Number 2, id L17, 44pp., 2022 May 12, \doi{10.3847/2041-8213/ac6756}, arXiv:2311.09484.
-64. K. Gebhardt et al., The Black-Hole Mass in M87 from Gemini/NIFS Adaptive Optics Observations (2011), \doi{10.1088/0004-637X/729/2/119}, arXiv:1101.1954.
-65. The Event Horizon Telescope Collaboration, First M87 Event Horizon Telescope Results. VI. The Shadow and Mass of the Central Black Hole, ApJ, 875, L6, 2019 (April 10), \doi{10.3847/2041-8213/ab1141}, arXiv:1906.11243.
-66. The LIGO Scientific Collaboration et al., The basic physics of the binary black hole merger GW150914, LIGO Scientific and Virgo Collaborations, Annalen der Physik, Volume 529, Issue 1-2, January 2017, 1600209, \doi{10.1002/andp.201600209}, arXiv:1608.01940.
-67. D. K. Galloway et al., The Multi-INstrument Burst ARchive (MINBAR), The Astrophysical Journal Supplement Series, Volume 249, Number 2, 2020, \doi{10.3847/1538-4365/ab9f2e}, arXiv:2003.00685.
+61. GRAVITY Collaboration et al., The mass distribution in the Galactic Centre from interferometric astrometry of multiple stellar orbits, A&A, 2021, [doi:10.1051/0004-6361/202142465](https://doi.org/10.1051/0004-6361/202142465), arXiv:2112.07478.
+62. E. Maoz, Dynamical Constraints On Alternatives To Massive Black Holes In Galactic Nuclei (1997), [doi:10.1086/311194](https://doi.org/10.1086/311194), arXiv:astro-ph/9710309.
+63. The Event Horizon Telescope Collaboration, First Sagittarius A* Event Horizon Telescope Results. VI: Testing the Black Hole Metric, The Astrophysical Journal Letters, Volume 930, Number 2, id L17, 44pp., 2022 May 12, [doi:10.3847/2041-8213/ac6756](https://doi.org/10.3847/2041-8213/ac6756), arXiv:2311.09484.
+64. K. Gebhardt et al., The Black-Hole Mass in M87 from Gemini/NIFS Adaptive Optics Observations (2011), [doi:10.1088/0004-637X/729/2/119](https://doi.org/10.1088/0004-637X/729/2/119), arXiv:1101.1954.
+65. The Event Horizon Telescope Collaboration, First M87 Event Horizon Telescope Results. VI. The Shadow and Mass of the Central Black Hole, ApJ, 875, L6, 2019 (April 10), [doi:10.3847/2041-8213/ab1141](https://doi.org/10.3847/2041-8213/ab1141), arXiv:1906.11243.
+66. The LIGO Scientific Collaboration et al., The basic physics of the binary black hole merger GW150914, LIGO Scientific and Virgo Collaborations, Annalen der Physik, Volume 529, Issue 1-2, January 2017, 1600209, [doi:10.1002/andp.201600209](https://doi.org/10.1002/andp.201600209), arXiv:1608.01940.
+67. D. K. Galloway et al., The Multi-INstrument Burst ARchive (MINBAR), The Astrophysical Journal Supplement Series, Volume 249, Number 2, 2020, [doi:10.3847/1538-4365/ab9f2e](https://doi.org/10.3847/1538-4365/ab9f2e), arXiv:2003.00685.
 68. I. V. Yanes-Rizo et al., Evidence for a black hole in the historical X-ray transient A 1524-61 (=KY TrA) (2023), arXiv:2311.08480.
-69. J. A. Orosz et al., Orbital Parameters for the Soft X-ray Transient 4U 1543-47: Evidence for a Black Hole (1997), \doi{10.1086/305620}, arXiv:astro-ph/9712018.
+69. J. A. Orosz et al., Orbital Parameters for the Soft X-ray Transient 4U 1543-47: Evidence for a Black Hole (1997), [doi:10.1086/305620](https://doi.org/10.1086/305620), arXiv:astro-ph/9712018.
 70. J. A. Orosz, Inventory of Black Hole Binaries (2002), arXiv:astro-ph/0209041.
-71. J. I. González Hernández, R. Rebolo and J. Casares, Fast orbital decays of black hole X-ray binaries: XTE J1118+480 and A0620–00 (2013), \doi{10.1093/mnrasl/slt150}, arXiv:1311.5412.
-72. A. G. Cantrell et al., The Inclination of the Soft X-ray Transient A0620–00 and the Mass of its Black Hole (2010), \doi{10.1088/0004-637X/710/2/1127}, arXiv:1001.0261.
-73. J. C. A. Miller-Jones et al., Cygnus X-1 contains a 21-solar mass black hole – implications for massive star winds (2021), \doi{10.1126/science.abb3363}, arXiv:2102.09091.
-74. J. A. Orosz et al., The Mass of the Black Hole in Cygnus X-1 (2011), \doi{10.1088/0004-637X/742/2/84}, arXiv:1106.3689.
-75. V. Ramachandran et al., Comprehensive UV and Optical spectral analysis of Cygnus X-1: Stellar and wind parameters, abundances, and evolutionary implications, A&A 698, A37 (2025), \doi{10.1051/0004-6361/202554184}, arXiv:2504.05885.
-76. J. Casares et al., A correlation between Ha trough depth and inclination in quiescent X-ray transients: evidence for a low-mass black hole in GRO J0422+32 (2022), \doi{10.1093/mnras/stac1881}, arXiv:2207.01628.
-77. A. V. Filippenko et al., The mass of the probable black hole in the X-ray nova GRO J0422+32, Astrophys. J. 455, 614 (1995), \doi{10.1086/176609}, https://articles.adsabs.harvard.edu/pdf/1995ApJ...455..614F.
-78. N. A. Webb et al., A TiO study of the black-hole binary GRO J0422+32 in a very low state, Mon.Not.Roy.Astron.Soc. 317 (2000) 528, \doi{10.1046/j.1365-8711.2000.03608.x}, arXiv:astro-ph/0004235.
-79. M. E. Beer and P. Podsiadlowski, The quiescent light curve and evolutionary state of GRO J1655-40, Mon.Not.Roy.Astron.Soc. 331 (2002) 351, \doi{10.1046/j.1365-8711.2002.05189.x}, arXiv:astro-ph/0109136.
-80. J. I. Gonzalez Hernandez, R. Rebolo and G. Israelian, The Black Hole Binary Nova Scorpii 1994 (GRO J1655-40): An improved chemical analysis (2007), \doi{10.1051/0004-6361:20077141}, arXiv:0705.2693.
-81. A. V. Filippenko et al., A Black Hole in the X-Ray Nova Velorum 1993 (1999), \doi{10.1086/316413}, arXiv:astro-ph/9904271.
+71. J. I. González Hernández, R. Rebolo and J. Casares, Fast orbital decays of black hole X-ray binaries: XTE J1118+480 and A0620–00 (2013), [doi:10.1093/mnrasl/slt150](https://doi.org/10.1093/mnrasl/slt150), arXiv:1311.5412.
+72. A. G. Cantrell et al., The Inclination of the Soft X-ray Transient A0620–00 and the Mass of its Black Hole (2010), [doi:10.1088/0004-637X/710/2/1127](https://doi.org/10.1088/0004-637X/710/2/1127), arXiv:1001.0261.
+73. J. C. A. Miller-Jones et al., Cygnus X-1 contains a 21-solar mass black hole – implications for massive star winds (2021), [doi:10.1126/science.abb3363](https://doi.org/10.1126/science.abb3363), arXiv:2102.09091.
+74. J. A. Orosz et al., The Mass of the Black Hole in Cygnus X-1 (2011), [doi:10.1088/0004-637X/742/2/84](https://doi.org/10.1088/0004-637X/742/2/84), arXiv:1106.3689.
+75. V. Ramachandran et al., Comprehensive UV and Optical spectral analysis of Cygnus X-1: Stellar and wind parameters, abundances, and evolutionary implications, A&A 698, A37 (2025), [doi:10.1051/0004-6361/202554184](https://doi.org/10.1051/0004-6361/202554184), arXiv:2504.05885.
+76. J. Casares et al., A correlation between Ha trough depth and inclination in quiescent X-ray transients: evidence for a low-mass black hole in GRO J0422+32 (2022), [doi:10.1093/mnras/stac1881](https://doi.org/10.1093/mnras/stac1881), arXiv:2207.01628.
+77. A. V. Filippenko et al., The mass of the probable black hole in the X-ray nova GRO J0422+32, Astrophys. J. 455, 614 (1995), [doi:10.1086/176609](https://doi.org/10.1086/176609), https://articles.adsabs.harvard.edu/pdf/1995ApJ...455..614F.
+78. N. A. Webb et al., A TiO study of the black-hole binary GRO J0422+32 in a very low state, Mon.Not.Roy.Astron.Soc. 317 (2000) 528, [doi:10.1046/j.1365-8711.2000.03608.x](https://doi.org/10.1046/j.1365-8711.2000.03608.x), arXiv:astro-ph/0004235.
+79. M. E. Beer and P. Podsiadlowski, The quiescent light curve and evolutionary state of GRO J1655-40, Mon.Not.Roy.Astron.Soc. 331 (2002) 351, [doi:10.1046/j.1365-8711.2002.05189.x](https://doi.org/10.1046/j.1365-8711.2002.05189.x), arXiv:astro-ph/0109136.
+80. J. I. Gonzalez Hernandez, R. Rebolo and G. Israelian, The Black Hole Binary Nova Scorpii 1994 (GRO J1655-40): An improved chemical analysis (2007), [doi:10.1051/0004-6361:20077141](https://doi.org/10.1051/0004-6361:20077141), arXiv:0705.2693.
+81. A. V. Filippenko et al., A Black Hole in the X-Ray Nova Velorum 1993 (1999), [doi:10.1086/316413](https://doi.org/10.1086/316413), arXiv:astro-ph/9904271.
 82. J. Casares et al., The orbital period, black hole mass and distance to the X-ray transient GRS 1716-249 (=N Oph 93) (2023), arXiv:2310.11561.
-83. M. J. Reid et al., A Parallax Distance to the Microquasar GRS 1915+105 and a Revised Estimate of its Black Hole Mass (2014), \doi{10.1088/0004-637X/796/1/2}, arXiv:1409.2453.
-84. D. Steeghs et al., The not-so-massive black hole in the microquasar GRS1915+105 (2013), \doi{10.1088/0004-637X/768/2/185}, arXiv:1304.1808.
-85. J. Wu et al., A Dynamical Study of the Black Hole X-ray Binary Nova Muscae 1991, 2015ApJ...806...92W, \doi{10.1088/0004-637X/806/1/92}, arXiv:1501.00982.
-86. J. Wu et al., The Mass of the Black Hole in the X-ray Binary Nova Muscae 1991 (2015), \doi{10.3847/0004-637X/825/1/46}, arXiv:1601.00616.
-87. J. Casares et al., Evidence for a Black Hole in the X-ray transient GS 1354-64 (=BW Cir), Astrophys.J. 613 (2004) L133-L136, \doi{10.1086/425145}, arXiv:astro-ph/0408331.
-88. E. T. Harlaftis, K. Horne and A. V. Filippenko, The mass ratio and the disk image of the X-ray nova GS 2000+251, Publ. Astron. Soc. Pac. 108, 762 (1996), \doi{10.1086/133799}, https://articles.adsabs.harvard.edu/pdf/1996PASP..108..762H.
-89. A. V. Filippenko et al., A black hole in the X-ray nova Ophiuchi 1977, Publ. Astron. Soc. Pac. 109, 461 (1997), \doi{10.1086/133902}, https://articles.adsabs.harvard.edu/pdf/1997PASP..109..461F.
-90. E. T. Harlaftis et al., A Doppler Map and Mass-ratio Constraint for the Black-Hole X-ray Nova Ophiuchi 1977 (1997), \doi{10.1086/118548}, arXiv:astro-ph/9707242.
-91. R. A. Remillard et al., Dynamical evidence for a black hole in X-ray Nova Ophiuchi 1977, Astrophys. J. 459, 226 (1996), \doi{10.1086/176885}, https://articles.adsabs.harvard.edu/pdf/1996ApJ...459..226R.
-92. A. A. Molla et al., Estimation of Mass of Compact Object in H 1743-322 from 2010 and 2011 Outbursts using TCAF Solution and Spectral Index - QPO Frequency Correlation (2016), \doi{10.3847/1538-4357/834/1/88}, arXiv:1611.01266.
-93. R. Soria et al., A 2-hr binary period for the black hole transient MAXI J0637-430 (2022), \doi{10.1093/mnras/stac1896}, arXiv:2207.01631.
-94. D. Mata Sánchez et al., Dynamical confirmation of a stellar-mass black hole in the transient X-ray dipping binary MAXI J1305-704 (2021), \doi{10.1093/mnras/stab1714}, arXiv:2104.07042.
-95. J. -R. Shang et al., Evolution of X-Ray Properties of MAXI J1535-571: Analysis with the TCAF Solution, 2019ApJ...875....4S, \doi{10.3847/1538-4357/ab0c1e}, arXiv:1806.07147.
-96. M. A. P. Torres et al., Delimiting the black hole mass in the X-ray transient MAXI J1659-152 with H\(\alpha\) spectroscopy (2020), \doi{10.1093/mnras/staa3786}, arXiv:2011.02383.
-97. D. Mata Sánchez et al., Hard-state optical wind during the discovery outburst of the black-hole X-ray dipper MAXI J1803-298 (2022), \doi{10.3847/2041-8213/ac502f}, arXiv:2201.09896.
-98. A. Jana et al., Accretion Properties of MAXI J1813-095 during its Failed Outburst in 2018 (2021), \doi{10.1088/1674-4527/21/5/125}, arXiv:2104.12924.
-99. M. A. P. Torres et al., Dynamical confirmation of a black hole in MAXI J1820+070 (2019), \doi{10.3847/2041-8213/ab39df}, arXiv:1907.00938.
-100. M. A. P. Torres et al., The binary mass ratio in the black hole transient MAXI J1820+070 (2020), \doi{10.3847/2041-8213/ab863a}, arXiv:2003.02360.
-101. B. Giesers et al., A stellar census in globular clusters with MUSE: Binaries in NGC 3201, A&A 632, A3 (2019), \doi{10.1051/0004-6361/201936203}, arXiv:1909.04050.
-102. K. C. Sahu et al., OGLE-2011-BLG-0462: An Isolated Stellar-Mass Black Hole Confirmed Using New HST Astrometry and Updated Photometry (2025), \doi{10.3847/1538-4357/adbe6e}, arXiv:2503.07820.
-103. D. Mata Sánchez et al., Swift J1357.2-0933: a massive black hole in the Galactic thick disc (2015), \doi{10.1093/mnras/stv2111}, arXiv:1509.05412.
-104. D. Mata Sanchez et al., Dynamical confirmation of a black hole in the X-ray transient Swift J1727.8-1613, A&A 693, A129 (2025), \doi{10.1051/0004-6361/202451960}, arXiv:2408.13310.
+83. M. J. Reid et al., A Parallax Distance to the Microquasar GRS 1915+105 and a Revised Estimate of its Black Hole Mass (2014), [doi:10.1088/0004-637X/796/1/2](https://doi.org/10.1088/0004-637X/796/1/2), arXiv:1409.2453.
+84. D. Steeghs et al., The not-so-massive black hole in the microquasar GRS1915+105 (2013), [doi:10.1088/0004-637X/768/2/185](https://doi.org/10.1088/0004-637X/768/2/185), arXiv:1304.1808.
+85. J. Wu et al., A Dynamical Study of the Black Hole X-ray Binary Nova Muscae 1991, 2015ApJ...806...92W, [doi:10.1088/0004-637X/806/1/92](https://doi.org/10.1088/0004-637X/806/1/92), arXiv:1501.00982.
+86. J. Wu et al., The Mass of the Black Hole in the X-ray Binary Nova Muscae 1991 (2015), [doi:10.3847/0004-637X/825/1/46](https://doi.org/10.3847/0004-637X/825/1/46), arXiv:1601.00616.
+87. J. Casares et al., Evidence for a Black Hole in the X-ray transient GS 1354-64 (=BW Cir), Astrophys.J. 613 (2004) L133-L136, [doi:10.1086/425145](https://doi.org/10.1086/425145), arXiv:astro-ph/0408331.
+88. E. T. Harlaftis, K. Horne and A. V. Filippenko, The mass ratio and the disk image of the X-ray nova GS 2000+251, Publ. Astron. Soc. Pac. 108, 762 (1996), [doi:10.1086/133799](https://doi.org/10.1086/133799), https://articles.adsabs.harvard.edu/pdf/1996PASP..108..762H.
+89. A. V. Filippenko et al., A black hole in the X-ray nova Ophiuchi 1977, Publ. Astron. Soc. Pac. 109, 461 (1997), [doi:10.1086/133902](https://doi.org/10.1086/133902), https://articles.adsabs.harvard.edu/pdf/1997PASP..109..461F.
+90. E. T. Harlaftis et al., A Doppler Map and Mass-ratio Constraint for the Black-Hole X-ray Nova Ophiuchi 1977 (1997), [doi:10.1086/118548](https://doi.org/10.1086/118548), arXiv:astro-ph/9707242.
+91. R. A. Remillard et al., Dynamical evidence for a black hole in X-ray Nova Ophiuchi 1977, Astrophys. J. 459, 226 (1996), [doi:10.1086/176885](https://doi.org/10.1086/176885), https://articles.adsabs.harvard.edu/pdf/1996ApJ...459..226R.
+92. A. A. Molla et al., Estimation of Mass of Compact Object in H 1743-322 from 2010 and 2011 Outbursts using TCAF Solution and Spectral Index - QPO Frequency Correlation (2016), [doi:10.3847/1538-4357/834/1/88](https://doi.org/10.3847/1538-4357/834/1/88), arXiv:1611.01266.
+93. R. Soria et al., A 2-hr binary period for the black hole transient MAXI J0637-430 (2022), [doi:10.1093/mnras/stac1896](https://doi.org/10.1093/mnras/stac1896), arXiv:2207.01631.
+94. D. Mata Sánchez et al., Dynamical confirmation of a stellar-mass black hole in the transient X-ray dipping binary MAXI J1305-704 (2021), [doi:10.1093/mnras/stab1714](https://doi.org/10.1093/mnras/stab1714), arXiv:2104.07042.
+95. J. -R. Shang et al., Evolution of X-Ray Properties of MAXI J1535-571: Analysis with the TCAF Solution, 2019ApJ...875....4S, [doi:10.3847/1538-4357/ab0c1e](https://doi.org/10.3847/1538-4357/ab0c1e), arXiv:1806.07147.
+96. M. A. P. Torres et al., Delimiting the black hole mass in the X-ray transient MAXI J1659-152 with H\(\alpha\) spectroscopy (2020), [doi:10.1093/mnras/staa3786](https://doi.org/10.1093/mnras/staa3786), arXiv:2011.02383.
+97. D. Mata Sánchez et al., Hard-state optical wind during the discovery outburst of the black-hole X-ray dipper MAXI J1803-298 (2022), [doi:10.3847/2041-8213/ac502f](https://doi.org/10.3847/2041-8213/ac502f), arXiv:2201.09896.
+98. A. Jana et al., Accretion Properties of MAXI J1813-095 during its Failed Outburst in 2018 (2021), [doi:10.1088/1674-4527/21/5/125](https://doi.org/10.1088/1674-4527/21/5/125), arXiv:2104.12924.
+99. M. A. P. Torres et al., Dynamical confirmation of a black hole in MAXI J1820+070 (2019), [doi:10.3847/2041-8213/ab39df](https://doi.org/10.3847/2041-8213/ab39df), arXiv:1907.00938.
+100. M. A. P. Torres et al., The binary mass ratio in the black hole transient MAXI J1820+070 (2020), [doi:10.3847/2041-8213/ab863a](https://doi.org/10.3847/2041-8213/ab863a), arXiv:2003.02360.
+101. B. Giesers et al., A stellar census in globular clusters with MUSE: Binaries in NGC 3201, A&A 632, A3 (2019), [doi:10.1051/0004-6361/201936203](https://doi.org/10.1051/0004-6361/201936203), arXiv:1909.04050.
+102. K. C. Sahu et al., OGLE-2011-BLG-0462: An Isolated Stellar-Mass Black Hole Confirmed Using New HST Astrometry and Updated Photometry (2025), [doi:10.3847/1538-4357/adbe6e](https://doi.org/10.3847/1538-4357/adbe6e), arXiv:2503.07820.
+103. D. Mata Sánchez et al., Swift J1357.2-0933: a massive black hole in the Galactic thick disc (2015), [doi:10.1093/mnras/stv2111](https://doi.org/10.1093/mnras/stv2111), arXiv:1509.05412.
+104. D. Mata Sanchez et al., Dynamical confirmation of a black hole in the X-ray transient Swift J1727.8-1613, A&A 693, A129 (2025), [doi:10.1051/0004-6361/202451960](https://doi.org/10.1051/0004-6361/202451960), arXiv:2408.13310.
 105. I. V. Yanes-Rizo et al., Revisiting the fundamental parameters for the black hole X-ray transient Swift J1753.5-0127 (2025), arXiv:2501.12463.
-106. J. Casares et al., Accretion and Outflow in V404 Cyg (2019), \doi{10.1093/mnras/stz1793}, arXiv:1907.00005.
-107. J. Khargharia, C. S. Froning and E. L. Robinson, Near-Infrared Spectroscopy of Low Mass X-ray Binaries : Accretion Disk Contamination and Compact Object Mass Determination in V404 Cyg and Cen X-4 (2010), \doi{10.1088/0004-637X/716/2/1105}, arXiv:1004.5358.
-108. R. K. D. MacDonald et al., The Black Hole Binary V4641 Sagitarii: Activity in Quiescence & Improved Mass Determinations (2014), \doi{10.1088/0004-637X/784/1/2}, arXiv:1401.4190.
-109. J. A. Orosz et al., A Black Hole in the Superluminal source SAX J1819.3-2525 (V4641 Sgr) (2001), \doi{10.1086/321442}, arXiv:astro-ph/0103045.
-110. J. A. Orosz et al., An Improved Dynamical Model for the Microquasar XTE J1550-564 (2011), \doi{10.1088/0004-637X/730/2/75}, arXiv:1101.2499.
-111. J. A. Orosz et al., Orbital Parameters for the Black Hole Binary XTE J1650-500, Astrophys.J. 616 (2004) 376-382, \doi{10.1086/424892}, arXiv:astro-ph/0404343.
-112. I. V. Yanes Rizo et al., A refined dynamical mass for the black hole in the X-ray transient XTE J1859+226 (2022), \doi{10.1093/mnras/stac2719}, arXiv:2209.10395.
-113. K. El-Badry et al., A red giant orbiting a black hole (2023), \doi{10.1093/mnras/stad799}, arXiv:2302.07880.
+106. J. Casares et al., Accretion and Outflow in V404 Cyg (2019), [doi:10.1093/mnras/stz1793](https://doi.org/10.1093/mnras/stz1793), arXiv:1907.00005.
+107. J. Khargharia, C. S. Froning and E. L. Robinson, Near-Infrared Spectroscopy of Low Mass X-ray Binaries : Accretion Disk Contamination and Compact Object Mass Determination in V404 Cyg and Cen X-4 (2010), [doi:10.1088/0004-637X/716/2/1105](https://doi.org/10.1088/0004-637X/716/2/1105), arXiv:1004.5358.
+108. R. K. D. MacDonald et al., The Black Hole Binary V4641 Sagitarii: Activity in Quiescence & Improved Mass Determinations (2014), [doi:10.1088/0004-637X/784/1/2](https://doi.org/10.1088/0004-637X/784/1/2), arXiv:1401.4190.
+109. J. A. Orosz et al., A Black Hole in the Superluminal source SAX J1819.3-2525 (V4641 Sgr) (2001), [doi:10.1086/321442](https://doi.org/10.1086/321442), arXiv:astro-ph/0103045.
+110. J. A. Orosz et al., An Improved Dynamical Model for the Microquasar XTE J1550-564 (2011), [doi:10.1088/0004-637X/730/2/75](https://doi.org/10.1088/0004-637X/730/2/75), arXiv:1101.2499.
+111. J. A. Orosz et al., Orbital Parameters for the Black Hole Binary XTE J1650-500, Astrophys.J. 616 (2004) 376-382, [doi:10.1086/424892](https://doi.org/10.1086/424892), arXiv:astro-ph/0404343.
+112. I. V. Yanes Rizo et al., A refined dynamical mass for the black hole in the X-ray transient XTE J1859+226 (2022), [doi:10.1093/mnras/stac2719](https://doi.org/10.1093/mnras/stac2719), arXiv:2209.10395.
+113. K. El-Badry et al., A red giant orbiting a black hole (2023), [doi:10.1093/mnras/stad799](https://doi.org/10.1093/mnras/stad799), arXiv:2302.07880.
 114. S. Wen and S. Liao, Gaia DR4 Orbital and Mass Constraints on 14 Binaries Proposed to Host Black Holes (2026), arXiv:2612.06390.
-115. Gaia Collaboration et al., Discovery of a dormant 33 solar-mass black hole in pre-release Gaia astrometry (2024), \doi{10.1051/0004-6361/202449763}, arXiv:2404.10486.
-116. J. M. Silverman and A. V. Filippenko, On IC 10 X-1, the Most Massive Known Stellar-Mass Black Hole (2008), \doi{10.1086/588096}, arXiv:0802.2716.
-117. J. A. Orosz et al., A New Dynamical Model for the Black Hole Binary LMC X-1, Astrophys.J.697:573-591,2009, \doi{10.1088/0004-637X/697/1/573}, arXiv:0810.3447.
-118. J. A. Orosz et al., The Mass of the Black Hole in LMC X-3 (2014), \doi{10.1088/0004-637X/794/2/154}, arXiv:1402.0085.
-119. J. A. Orosz et al., A 15.65 solar mass black hole in an eclipsing binary in the nearby spiral galaxy Messier 33 (2007), \doi{10.1038/nature06218}, arXiv:0710.3165.
-120. V. Ramachandran et al., Phase-resolved spectroscopic analysis of the eclipsing black hole X-ray binary M33 X-7: System properties, accretion, and evolution, A&A 667, A77 (2022), \doi{10.1051/0004-6361/202243683}, arXiv:2208.07773.
-121. B. A. Binder et al., The Wolf-Rayet + Black Hole Binary NGC 300 X-1: What is the Mass of the Black Hole? (2021), \doi{10.3847/1538-4357/abe6a9}, arXiv:2102.07065.
-122. P. A. Crowther et al., NGC 300 X-1 is a Wolf-Rayet/Black-Hole binary (2010), \doi{10.1111/j.1745-3933.2010.00811.x}, arXiv:1001.4616.
-123. T. Shenar et al., An X-ray quiet black hole born with a negligible kick in a massive binary within the Large Magellanic Cloud (2022), \doi{10.1038/s41550-022-01730-y}, arXiv:2207.07675.
-124. B. L. Webster and P. Murdin, Cygnus X-1: a spectroscopic binary with a heavy companion?, Nature 235, 37 (1972), \doi{10.1038/235037a0}. [not openly accessible, not read]
-125. C. T. Bolton, Identification of Cygnus X-1 with HDE 226868, Nature 235, 271 (1972), \doi{10.1038/235271b0}. [not openly accessible, not read]
-126. J. Casares et al., Refined orbital solution and quiescent variability in the black hole transient GS 1354\(-\)64 (= BW Cir), Astrophys. J. Suppl. Ser. 181, 238 (2009), \doi{10.1088/0067-0049/181/1/238}. [not openly accessible, not read]
+115. Gaia Collaboration et al., Discovery of a dormant 33 solar-mass black hole in pre-release Gaia astrometry (2024), [doi:10.1051/0004-6361/202449763](https://doi.org/10.1051/0004-6361/202449763), arXiv:2404.10486.
+116. J. M. Silverman and A. V. Filippenko, On IC 10 X-1, the Most Massive Known Stellar-Mass Black Hole (2008), [doi:10.1086/588096](https://doi.org/10.1086/588096), arXiv:0802.2716.
+117. J. A. Orosz et al., A New Dynamical Model for the Black Hole Binary LMC X-1, Astrophys.J.697:573-591,2009, [doi:10.1088/0004-637X/697/1/573](https://doi.org/10.1088/0004-637X/697/1/573), arXiv:0810.3447.
+118. J. A. Orosz et al., The Mass of the Black Hole in LMC X-3 (2014), [doi:10.1088/0004-637X/794/2/154](https://doi.org/10.1088/0004-637X/794/2/154), arXiv:1402.0085.
+119. J. A. Orosz et al., A 15.65 solar mass black hole in an eclipsing binary in the nearby spiral galaxy Messier 33 (2007), [doi:10.1038/nature06218](https://doi.org/10.1038/nature06218), arXiv:0710.3165.
+120. V. Ramachandran et al., Phase-resolved spectroscopic analysis of the eclipsing black hole X-ray binary M33 X-7: System properties, accretion, and evolution, A&A 667, A77 (2022), [doi:10.1051/0004-6361/202243683](https://doi.org/10.1051/0004-6361/202243683), arXiv:2208.07773.
+121. B. A. Binder et al., The Wolf-Rayet + Black Hole Binary NGC 300 X-1: What is the Mass of the Black Hole? (2021), [doi:10.3847/1538-4357/abe6a9](https://doi.org/10.3847/1538-4357/abe6a9), arXiv:2102.07065.
+122. P. A. Crowther et al., NGC 300 X-1 is a Wolf-Rayet/Black-Hole binary (2010), [doi:10.1111/j.1745-3933.2010.00811.x](https://doi.org/10.1111/j.1745-3933.2010.00811.x), arXiv:1001.4616.
+123. T. Shenar et al., An X-ray quiet black hole born with a negligible kick in a massive binary within the Large Magellanic Cloud (2022), [doi:10.1038/s41550-022-01730-y](https://doi.org/10.1038/s41550-022-01730-y), arXiv:2207.07675.
+124. B. L. Webster and P. Murdin, Cygnus X-1: a spectroscopic binary with a heavy companion?, Nature 235, 37 (1972), [doi:10.1038/235037a0](https://doi.org/10.1038/235037a0). [not openly accessible, not read]
+125. C. T. Bolton, Identification of Cygnus X-1 with HDE 226868, Nature 235, 271 (1972), [doi:10.1038/235271b0](https://doi.org/10.1038/235271b0). [not openly accessible, not read]
+126. J. Casares et al., Refined orbital solution and quiescent variability in the black hole transient GS 1354\(-\)64 (= BW Cir), Astrophys. J. Suppl. Ser. 181, 238 (2009), [doi:10.1088/0067-0049/181/1/238](https://doi.org/10.1088/0067-0049/181/1/238). [not openly accessible, not read]
